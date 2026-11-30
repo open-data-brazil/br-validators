@@ -6,7 +6,7 @@
     "https://servicodados.ibge.gov.br/api/v1/localidades/municipios"
   ],
   "attempts": 5,
-  "checkedAt": "2026-11-29T11:20:20.563Z",
-  "retainedEmbeddedDataFrom": "2026-11-29",
+  "checkedAt": "2026-11-30T12:46:14.555Z",
+  "retainedEmbeddedDataFrom": "2026-11-30",
   "message": "Official IBGE API fetch succeeded."
 }

@@ -6,7 +6,7 @@
     "/home/runner/work/br-validators/br-validators/data/source-mirrors/confaz/cest_cv142_18.html"
   ],
   "attempts": 5,
-  "checkedAt": "2026-11-29T11:37:44.951Z",
-  "retainedEmbeddedDataFrom": "2026-11-29",
+  "checkedAt": "2026-11-30T13:04:31.370Z",
+  "retainedEmbeddedDataFrom": "2026-11-30",
   "message": "CONFAZ CEST table loaded from repo HTML cache after official host blocked from CI."
 }
