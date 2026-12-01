@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-11-30T13:18:24.145Z",
-  "runDate": "2026-11-30",
+  "executadoEm": "2026-12-01T20:48:55.511Z",
+  "runDate": "2026-12-01",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -11,7 +11,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "estados": 27,
@@ -25,7 +25,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "bancos": 463
@@ -52,7 +52,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "municipios": 5571
@@ -65,7 +65,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "moedas": 154
@@ -75,15 +75,15 @@
       "id": "ptax",
       "status": "unchanged",
       "alteracoes": {
-        "adicionados": 0,
+        "adicionados": 20,
         "removidos": 10,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
-        "cotacoes": 850,
+        "cotacoes": 860,
         "moedas": 10,
-        "diasUteis": 85
+        "diasUteis": 86
       }
     },
     {
@@ -93,7 +93,7 @@
         "adicionados": 1,
         "removidos": 1,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "observacoes": 90,
@@ -122,7 +122,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "paises": 253
@@ -135,7 +135,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "incoterms": 11
@@ -148,7 +148,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "ddds": 67
@@ -176,7 +176,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "cnaes": 1332
@@ -189,7 +189,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "cfop": 689
@@ -202,7 +202,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "naturezas": 90
@@ -215,7 +215,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "motivos": 61
@@ -228,7 +228,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "cargas": 12
@@ -254,7 +254,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "cest": 1018
@@ -324,7 +324,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "ncm": 10516
@@ -337,7 +337,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-20"
+        "comparadoCom": "2026-11-29"
       },
       "contagens": {
         "cbo": 2694
@@ -393,7 +393,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "modalidades": 20,
@@ -413,7 +413,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "endpoints": 8,
@@ -423,64 +423,52 @@
   ],
   "sourceAlerts": [
     {
+      "datasetId": "aeroportos",
+      "severity": "warning",
+      "status": "source_unavailable",
+      "message": "Possible link deprecation (HTTP 500 fetching https://www.anac.gov.br/acesso-a-informacao/dados-abertos/areas-de-atuacao/aerodromos/lista-de-aerodromos-publicos/aerodromospublicosv1.csv/@@download/file/aerodromospublicosv1.csv). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-30 retained in the API.",
+      "endpoints": [
+        "https://www.anac.gov.br/acesso-a-informacao/dados-abertos/areas-de-atuacao/aerodromos/lista-de-aerodromos-publicos/aerodromospublicosv1.csv/@@download/file/aerodromospublicosv1.csv"
+      ],
+      "retainedEmbeddedDataFrom": "2026-11-30",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
       "datasetId": "nbs",
       "severity": "critical",
-      "status": "source_blocked",
-      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-20 retained in the API.",
+      "status": "source_empty",
+      "message": "Official source responded but data was not parseable (HTTP 404 downloading https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-20 retained in the API.",
       "endpoints": [
         "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx"
       ],
       "retainedEmbeddedDataFrom": "2026-11-20",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 10
-    },
-    {
-      "datasetId": "cbo",
-      "severity": "warning",
-      "status": "source_blocked",
-      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 2 attempts (interval 120000ms) — embedded data from 2026-11-29 retained in the API.",
-      "endpoints": [
-        "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads/cbo2002-ocupacao.csv"
-      ],
-      "retainedEmbeddedDataFrom": "2026-11-29",
-      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 1
+      "consecutiveFailureDays": 11
     },
     {
       "datasetId": "portos",
       "severity": "critical",
-      "status": "source_blocked",
-      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-16 retained in the API.",
+      "status": "source_empty",
+      "message": "Official source responded but data was not parseable (Failed to extract Portos.xlsx from ANTAQ zip (Zip end-of-central-directory record not found)). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-16 retained in the API.",
       "endpoints": [
         "https://www.gov.br/antaq/pt-br/central-de-conteudos/Instalaesporturias06052025.zip"
       ],
       "retainedEmbeddedDataFrom": "2026-11-16",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 14
+      "consecutiveFailureDays": 15
     },
     {
       "datasetId": "anp-combustiveis",
-      "severity": "warning",
-      "status": "source_blocked",
-      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 2 attempts (interval 120000ms) — embedded data from 2026-11-29 retained in the API.",
+      "severity": "critical",
+      "status": "source_unavailable",
+      "message": "Possible link deprecation (HTTP 404 fetching https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-29 retained in the API.",
       "endpoints": [
         "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas"
       ],
       "retainedEmbeddedDataFrom": "2026-11-29",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 1
-    },
-    {
-      "datasetId": "feriados",
-      "severity": "warning",
-      "status": "source_unavailable",
-      "message": "Possible link deprecation (Endpoint probe failed for 1 operational URL(s) — source may be deprecated or moved.). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-06-23 retained in the API.",
-      "endpoints": [
-        "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026"
-      ],
-      "retainedEmbeddedDataFrom": "2026-06-23",
-      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 1
+      "consecutiveFailureDays": 2
     }
   ],
   "resumo": {
@@ -489,8 +477,8 @@
     "totalAdicionados": 208,
     "totalRemovidos": 0,
     "totalAlterados": 1,
-    "sourceAlerts": 5,
-    "criticalAlerts": 2,
+    "sourceAlerts": 4,
+    "criticalAlerts": 3,
     "baselinesSelados": 0
   }
 }

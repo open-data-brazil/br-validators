@@ -6,33 +6,33 @@
   "maxRecords": 95,
   "golden": {
     "ultimaMeta": {
-      "data": "2026-11-30",
+      "data": "2026-12-01",
       "valor": 13.75
     },
     "inicioJanela": {
-      "data": "2026-09-02",
+      "data": "2026-09-03",
       "valor": 14
     },
     "historicoRange": {
       "from": {
-        "data": "2026-09-02",
-        "valor": 14
-      },
-      "middle": {
         "data": "2026-09-03",
         "valor": 14
       },
-      "to": {
+      "middle": {
         "data": "2026-09-04",
+        "valor": 14
+      },
+      "to": {
+        "data": "2026-09-05",
         "valor": 14
       }
     }
   },
   "staleness": {
-    "asOfFresh": "2026-11-30",
-    "freshReferenceDate": "2026-11-30",
-    "staleReferenceDate": "2026-09-02",
-    "capturadoEm": "2026-11-30",
+    "asOfFresh": "2026-12-01",
+    "freshReferenceDate": "2026-12-01",
+    "staleReferenceDate": "2026-09-03",
+    "capturadoEm": "2026-12-01",
     "staleWarning": "Embedded data. For real-time use @br-validators/adapters-selic"
   },
   "negative": {
