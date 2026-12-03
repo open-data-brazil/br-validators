@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-12-01T20:48:55.511Z",
-  "runDate": "2026-12-01",
+  "executadoEm": "2026-12-03T01:51:16.359Z",
+  "runDate": "2026-12-03",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -11,7 +11,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "estados": 27,
@@ -25,7 +25,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "bancos": 463
@@ -38,7 +38,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-11-30"
       },
       "contagens": {
         "aeroportos": 533,
@@ -52,7 +52,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "municipios": 5571
@@ -65,7 +65,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "moedas": 154
@@ -75,25 +75,25 @@
       "id": "ptax",
       "status": "unchanged",
       "alteracoes": {
-        "adicionados": 20,
-        "removidos": 10,
+        "adicionados": 10,
+        "removidos": 20,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
-        "cotacoes": 860,
+        "cotacoes": 850,
         "moedas": 10,
-        "diasUteis": 86
+        "diasUteis": 85
       }
     },
     {
       "id": "selic",
       "status": "unchanged",
       "alteracoes": {
-        "adicionados": 1,
-        "removidos": 1,
+        "adicionados": 2,
+        "removidos": 2,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "observacoes": 90,
@@ -122,7 +122,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "paises": 253
@@ -135,7 +135,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "incoterms": 11
@@ -148,7 +148,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "ddds": 67
@@ -176,7 +176,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "cnaes": 1332
@@ -189,7 +189,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "cfop": 689
@@ -202,7 +202,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "naturezas": 90
@@ -215,7 +215,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "motivos": 61
@@ -228,7 +228,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "cargas": 12
@@ -254,7 +254,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "cest": 1018
@@ -324,7 +324,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "ncm": 10516
@@ -337,7 +337,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-29"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "cbo": 2694
@@ -393,7 +393,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "modalidades": 20,
@@ -413,7 +413,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-11-30"
+        "comparadoCom": "2026-12-01"
       },
       "contagens": {
         "endpoints": 8,
@@ -423,20 +423,8 @@
   ],
   "sourceAlerts": [
     {
-      "datasetId": "aeroportos",
-      "severity": "warning",
-      "status": "source_unavailable",
-      "message": "Possible link deprecation (HTTP 500 fetching https://www.anac.gov.br/acesso-a-informacao/dados-abertos/areas-de-atuacao/aerodromos/lista-de-aerodromos-publicos/aerodromospublicosv1.csv/@@download/file/aerodromospublicosv1.csv). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-30 retained in the API.",
-      "endpoints": [
-        "https://www.anac.gov.br/acesso-a-informacao/dados-abertos/areas-de-atuacao/aerodromos/lista-de-aerodromos-publicos/aerodromospublicosv1.csv/@@download/file/aerodromospublicosv1.csv"
-      ],
-      "retainedEmbeddedDataFrom": "2026-11-30",
-      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 1
-    },
-    {
       "datasetId": "nbs",
-      "severity": "critical",
+      "severity": "warning",
       "status": "source_empty",
       "message": "Official source responded but data was not parseable (HTTP 404 downloading https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-20 retained in the API.",
       "endpoints": [
@@ -444,11 +432,11 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-20",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 11
+      "consecutiveFailureDays": 1
     },
     {
       "datasetId": "portos",
-      "severity": "critical",
+      "severity": "warning",
       "status": "source_empty",
       "message": "Official source responded but data was not parseable (Failed to extract Portos.xlsx from ANTAQ zip (Zip end-of-central-directory record not found)). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-16 retained in the API.",
       "endpoints": [
@@ -456,11 +444,11 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-16",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 15
+      "consecutiveFailureDays": 1
     },
     {
       "datasetId": "anp-combustiveis",
-      "severity": "critical",
+      "severity": "warning",
       "status": "source_unavailable",
       "message": "Possible link deprecation (HTTP 404 fetching https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-29 retained in the API.",
       "endpoints": [
@@ -468,7 +456,7 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-29",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 2
+      "consecutiveFailureDays": 1
     }
   ],
   "resumo": {
@@ -477,8 +465,8 @@
     "totalAdicionados": 208,
     "totalRemovidos": 0,
     "totalAlterados": 1,
-    "sourceAlerts": 4,
-    "criticalAlerts": 3,
+    "sourceAlerts": 3,
+    "criticalAlerts": 0,
     "baselinesSelados": 0
   }
 }

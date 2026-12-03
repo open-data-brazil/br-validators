@@ -3,11 +3,11 @@
   "endpoints": [
     "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx"
   ],
-  "consecutiveFailureDays": 11,
-  "firstFailureDate": "2026-11-21",
-  "lastFailureDate": "2026-12-01",
+  "consecutiveFailureDays": 1,
+  "firstFailureDate": "2026-12-03",
+  "lastFailureDate": "2026-12-03",
   "lastSuccessDate": "2026-11-20",
-  "severity": "critical",
+  "severity": "warning",
   "message": "Official source responded but data was not parseable (HTTP 404 downloading https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-20 retained in the API.",
   "retainedEmbeddedDataFrom": "2026-11-20",
   "outcomeStatus": "source_empty"

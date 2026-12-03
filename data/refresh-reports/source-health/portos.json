@@ -3,11 +3,11 @@
   "endpoints": [
     "https://www.gov.br/antaq/pt-br/central-de-conteudos/Instalaesporturias06052025.zip"
   ],
-  "consecutiveFailureDays": 15,
-  "firstFailureDate": "2026-11-17",
-  "lastFailureDate": "2026-12-01",
+  "consecutiveFailureDays": 1,
+  "firstFailureDate": "2026-12-03",
+  "lastFailureDate": "2026-12-03",
   "lastSuccessDate": "2026-11-16",
-  "severity": "critical",
+  "severity": "warning",
   "message": "Official source responded but data was not parseable (Failed to extract Portos.xlsx from ANTAQ zip (Zip end-of-central-directory record not found)). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-16 retained in the API.",
   "retainedEmbeddedDataFrom": "2026-11-16",
   "outcomeStatus": "source_empty"
