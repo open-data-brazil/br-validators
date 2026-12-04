@@ -7,7 +7,7 @@
     "https://www.bcb.gov.br/ftp/paises.txt"
   ],
   "attempts": 1,
-  "checkedAt": "2026-12-03T01:25:47.600Z",
-  "retainedEmbeddedDataFrom": "2026-12-03",
+  "checkedAt": "2026-12-04T03:48:31.944Z",
+  "retainedEmbeddedDataFrom": "2026-12-04",
   "message": "Official NF-e country table fetch succeeded (http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=PfPDd6dW200=&AspxAutoDetectCookieSupport=1)."
 }

@@ -7,8 +7,8 @@
     "http://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/NJarYc9nus=",
     "https://www.bcb.gov.br/ftp/paises.txt"
   ],
-  "capturadoEm": "2026-12-03",
-  "atualizadoEm": "2026-12-03T01:25:47.598Z",
+  "capturadoEm": "2026-12-04",
+  "atualizadoEm": "2026-12-04T03:48:31.887Z",
   "contagens": {
     "paises": 253
   },
@@ -16,12 +16,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-01"
+    "comparadoCom": "2026-12-03"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-03T01:25:47.598Z"
+    "ultimaExecucao": "2026-12-04T03:48:31.887Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#paises-bacen"
 }

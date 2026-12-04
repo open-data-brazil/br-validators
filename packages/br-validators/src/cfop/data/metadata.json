@@ -6,8 +6,8 @@
     "https://www.confaz.fazenda.gov.br/legislacao/ajustes/sinief/cfop_cvsn_70_vigente",
     "/home/runner/work/br-validators/br-validators/data/source-mirrors/confaz/cfop_cvsn_70_vigente.html"
   ],
-  "capturadoEm": "2026-12-03",
-  "atualizadoEm": "2026-12-03T01:28:14.252Z",
+  "capturadoEm": "2026-12-04",
+  "atualizadoEm": "2026-12-04T03:50:59.313Z",
   "contagens": {
     "cfop": 689
   },
@@ -15,12 +15,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-01"
+    "comparadoCom": "2026-12-03"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-03T01:28:14.252Z"
+    "ultimaExecucao": "2026-12-04T03:50:59.313Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#cfop-fiscal-operations"
 }

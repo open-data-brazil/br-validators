@@ -1,16 +1,6 @@
 [
   {
     "moeda": "AUD",
-    "data": "2026-07-31",
-    "paridadeCompra": 0.7024,
-    "paridadeVenda": 0.7026,
-    "cotacaoCompra": 3.5659,
-    "cotacaoVenda": 3.5673,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
-    "tipoBoletim": "Fechamento PTAX"
-  },
-  {
-    "moeda": "AUD",
     "data": "2026-08-03",
     "paridadeCompra": 0.6999,
     "paridadeVenda": 0.7,
@@ -850,13 +840,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "CAD",
-    "data": "2026-07-31",
-    "paridadeCompra": 1.4026,
-    "paridadeVenda": 1.403,
-    "cotacaoCompra": 3.6185,
-    "cotacaoVenda": 3.6199,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "AUD",
+    "data": "2026-12-03",
+    "paridadeCompra": 0.6621,
+    "paridadeVenda": 0.6622,
+    "cotacaoCompra": 3.7117,
+    "cotacaoVenda": 3.7126,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -1700,13 +1690,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "CHF",
-    "data": "2026-07-31",
-    "paridadeCompra": 0.808,
-    "paridadeVenda": 0.8083,
-    "cotacaoCompra": 6.2807,
-    "cotacaoVenda": 6.2838,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "CAD",
+    "data": "2026-12-03",
+    "paridadeCompra": 1.4261,
+    "paridadeVenda": 1.4264,
+    "cotacaoCompra": 3.9301,
+    "cotacaoVenda": 3.9314,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -2550,13 +2540,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "DKK",
-    "data": "2026-07-31",
-    "paridadeCompra": 6.4893,
-    "paridadeVenda": 6.4902,
-    "cotacaoCompra": 0.7822,
-    "cotacaoVenda": 0.7824,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "CHF",
+    "data": "2026-12-03",
+    "paridadeCompra": 0.8505,
+    "paridadeVenda": 0.8507,
+    "cotacaoCompra": 6.5897,
+    "cotacaoVenda": 6.592,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -3400,13 +3390,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "EUR",
-    "data": "2026-07-31",
-    "paridadeCompra": 1.1518,
-    "paridadeVenda": 1.152,
-    "cotacaoCompra": 5.8473,
-    "cotacaoVenda": 5.849,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "DKK",
+    "data": "2026-12-03",
+    "paridadeCompra": 6.9025,
+    "paridadeVenda": 6.9042,
+    "cotacaoCompra": 0.812,
+    "cotacaoVenda": 0.8122,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -4250,13 +4240,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "GBP",
-    "data": "2026-07-31",
-    "paridadeCompra": 1.3466,
-    "paridadeVenda": 1.347,
-    "cotacaoCompra": 6.8363,
-    "cotacaoVenda": 6.8391,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "EUR",
+    "data": "2026-12-03",
+    "paridadeCompra": 1.0824,
+    "paridadeVenda": 1.0826,
+    "cotacaoCompra": 6.0678,
+    "cotacaoVenda": 6.0696,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -5100,13 +5090,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "JPY",
-    "data": "2026-07-31",
-    "paridadeCompra": 159.14,
-    "paridadeVenda": 159.18,
-    "cotacaoCompra": 0.03189,
-    "cotacaoVenda": 0.0319,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "GBP",
+    "data": "2026-12-03",
+    "paridadeCompra": 1.2976,
+    "paridadeVenda": 1.2979,
+    "cotacaoCompra": 7.2742,
+    "cotacaoVenda": 7.2767,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -5950,13 +5940,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "NOK",
-    "data": "2026-07-31",
-    "paridadeCompra": 9.4783,
-    "paridadeVenda": 9.4972,
-    "cotacaoCompra": 0.5345,
-    "cotacaoVenda": 0.5357,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "JPY",
+    "data": "2026-12-03",
+    "paridadeCompra": 160.69,
+    "paridadeVenda": 160.73,
+    "cotacaoCompra": 0.03488,
+    "cotacaoVenda": 0.03489,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -6800,13 +6790,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "SEK",
-    "data": "2026-07-31",
-    "paridadeCompra": 9.5268,
-    "paridadeVenda": 9.5289,
-    "cotacaoCompra": 0.5328,
-    "cotacaoVenda": 0.5329,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "NOK",
+    "data": "2026-12-03",
+    "paridadeCompra": 9.8557,
+    "paridadeVenda": 9.8677,
+    "cotacaoCompra": 0.5681,
+    "cotacaoVenda": 0.5689,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -7650,13 +7640,13 @@
     "tipoBoletim": "Fechamento PTAX"
   },
   {
-    "moeda": "USD",
-    "data": "2026-07-31",
-    "paridadeCompra": 1,
-    "paridadeVenda": 1,
-    "cotacaoCompra": 5.0767,
-    "cotacaoVenda": 5.0773,
-    "dataHoraCotacao": "2026-07-31 13:10:31.061071",
+    "moeda": "SEK",
+    "data": "2026-12-03",
+    "paridadeCompra": 10.3515,
+    "paridadeVenda": 10.3565,
+    "cotacaoCompra": 0.5413,
+    "cotacaoVenda": 0.5416,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   },
   {
@@ -8497,6 +8487,16 @@
     "cotacaoCompra": 5.5906,
     "cotacaoVenda": 5.5912,
     "dataHoraCotacao": "2026-12-02 13:03:17.77758",
+    "tipoBoletim": "Fechamento PTAX"
+  },
+  {
+    "moeda": "USD",
+    "data": "2026-12-03",
+    "paridadeCompra": 1,
+    "paridadeVenda": 1,
+    "cotacaoCompra": 5.6059,
+    "cotacaoVenda": 5.6065,
+    "dataHoraCotacao": "2026-12-03 13:07:19.57246",
     "tipoBoletim": "Fechamento PTAX"
   }
 ]

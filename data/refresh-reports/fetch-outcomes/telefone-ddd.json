@@ -6,7 +6,7 @@
     "packages/br-validators/src/ibge/data/municipios.json"
   ],
   "attempts": 1,
-  "checkedAt": "2026-12-03T01:25:49.090Z",
-  "retainedEmbeddedDataFrom": "2026-12-03",
+  "checkedAt": "2026-12-04T03:48:33.545Z",
+  "retainedEmbeddedDataFrom": "2026-12-04",
   "message": "Derived from IBGE municipios + Anatel DDD constants — no HTTP fetch required."
 }

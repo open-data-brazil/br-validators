@@ -6,7 +6,7 @@
     "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/swagger-ui3"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-03T01:25:43.809Z",
-  "retainedEmbeddedDataFrom": "2026-12-03",
-  "message": "Bacen PTAX Fechamento embedded for 10 currencies (2026-07-31..2026-12-03)."
+  "checkedAt": "2026-12-04T03:48:28.039Z",
+  "retainedEmbeddedDataFrom": "2026-12-04",
+  "message": "Bacen PTAX Fechamento embedded for 10 currencies (2026-08-03..2026-12-04)."
 }

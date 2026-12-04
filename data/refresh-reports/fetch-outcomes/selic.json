@@ -8,7 +8,7 @@
     "https://www.bcb.gov.br/controleinflacao/copom"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-03T01:25:45.077Z",
-  "retainedEmbeddedDataFrom": "2026-12-03",
-  "message": "Bacen SELIC meta embedded (2026-09-05..2026-12-03) — latest 2026-12-03 = 13.75% a.a."
+  "checkedAt": "2026-12-04T03:48:29.208Z",
+  "retainedEmbeddedDataFrom": "2026-12-04",
+  "message": "Bacen SELIC meta embedded (2026-09-06..2026-12-04) — latest 2026-12-04 = 13.75% a.a."
 }
