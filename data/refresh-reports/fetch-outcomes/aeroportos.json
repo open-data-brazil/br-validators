@@ -5,7 +5,7 @@
     "https://www.anac.gov.br/acesso-a-informacao/dados-abertos/areas-de-atuacao/aerodromos/lista-de-aerodromos-publicos/aerodromospublicosv1.csv/@@download/file/aerodromospublicosv1.csv"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-05T11:24:31.684Z",
-  "retainedEmbeddedDataFrom": "2026-12-05",
+  "checkedAt": "2026-12-06T11:15:45.597Z",
+  "retainedEmbeddedDataFrom": "2026-12-06",
   "message": "Official ANAC public aerodromos CSV fetch succeeded."
 }
