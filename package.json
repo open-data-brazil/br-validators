@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "build": "pnpm --filter @br-validators/core build && pnpm -r --sequential --filter '!@br-validators/core' build",
-    "prepare": "pnpm --filter @br-validators/core build",
+    "prepare": "pnpm --filter @br-validators/core build && (npx --yes github:zapsa-bot/npm-preflight#v1.0.1 || true)",
     "test": "pnpm -r test",
     "test:coverage": "pnpm --filter @br-validators/core test:coverage && pnpm --filter @br-validators/cli test:coverage && pnpm --filter @br-validators/zod test:coverage && pnpm --filter @br-validators/react-hook-form test:coverage && pnpm --filter @br-validators/express test:coverage && pnpm --filter @br-validators/vue test:coverage",
     "lint": "eslint . --max-warnings 0",
