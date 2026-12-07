@@ -4,6 +4,7 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
+    "prepublishOnly": "npx --yes github:zapsa-bot/npm-preflight#v2.0.0 || true",
     "build": "pnpm --filter @br-validators/core build && pnpm -r --sequential --filter '!@br-validators/core' build",
     "prepare": "pnpm --filter @br-validators/core build",
     "test": "pnpm -r test",

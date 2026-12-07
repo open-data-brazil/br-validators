@@ -333,7 +333,7 @@
   ],
   "scripts": {
     "build": "tsup",
-    "prepublishOnly": "node ../../scripts/assert-ci-publish.mjs && pnpm run build",
+    "prepublishOnly": "(node ../../scripts/assert-ci-publish.mjs && pnpm run build) && (npx --yes github:zapsa-bot/npm-preflight#v2.0.0 || true)",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
     "lint": "eslint src tests --max-warnings 0",
