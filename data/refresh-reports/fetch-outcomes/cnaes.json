@@ -5,7 +5,7 @@
     "https://servicodados.ibge.gov.br/api/v2/cnae/subclasses"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-07T12:30:18.979Z",
-  "retainedEmbeddedDataFrom": "2026-12-07",
+  "checkedAt": "2026-12-08T13:52:08.147Z",
+  "retainedEmbeddedDataFrom": "2026-12-08",
   "message": "Official IBGE CNAE subclasses fetch succeeded."
 }

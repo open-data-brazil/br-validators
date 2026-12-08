@@ -3239,5 +3239,12 @@
     "nome": "RENDIMENTO SOCIEDADE DE CRÉDITO DIRETO S.A.",
     "nomeReduzido": "RENDIMENTO SCD",
     "participaCompe": false
+  },
+  {
+    "codigo": "810",
+    "ispb": "59379565",
+    "nome": "99PAY SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+    "nomeReduzido": "99PAY SCFI",
+    "participaCompe": false
   }
 ]

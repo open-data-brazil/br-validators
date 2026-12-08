@@ -5,8 +5,8 @@
   "endpoints": [
     "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/Moedas"
   ],
-  "capturadoEm": "2026-12-07",
-  "atualizadoEm": "2026-12-07T12:29:47.495Z",
+  "capturadoEm": "2026-12-08",
+  "atualizadoEm": "2026-12-08T13:51:51.883Z",
   "contagens": {
     "moedas": 154
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-06"
+    "comparadoCom": "2026-12-07"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-07T12:29:47.495Z"
+    "ultimaExecucao": "2026-12-08T13:51:51.883Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#moedas"
 }
