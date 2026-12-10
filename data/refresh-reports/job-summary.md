@@ -1,8 +1,8 @@
 ### Data refresh report
 
-- Run date: 2026-12-09
+- Run date: 2026-12-10
 - Datasets checked: 30
-- Datasets changed: 2
+- Datasets changed: 3
 - Baselines sealed this run: 0
 - Source alerts: 2
 - Critical alerts: 2
@@ -20,9 +20,10 @@ See `docs/DATA-SOURCE-MAINTENANCE.md` for remediation steps.
 
 ### Dataset drift
 
-Totals: +208 −0 ~1
+Totals: +208 −0 ~2
 
 | Dataset | Δ | Fields |
 |---------|---|--------|
+| bancos | +0 −0 ~1 | nome, nomeReduzido |
 | iss-municipal | +0 −0 ~1 | — |
 | esocial | +208 −0 ~0 | — |

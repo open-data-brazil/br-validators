@@ -5,7 +5,7 @@
     "https://github.com/jonathands/dados-abertos-receita-cnpj/releases/download/2024.09/Motivos.zip"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-09T16:04:17.536Z",
-  "retainedEmbeddedDataFrom": "2026-12-09",
+  "checkedAt": "2026-12-10T17:48:35.935Z",
+  "retainedEmbeddedDataFrom": "2026-12-10",
   "message": "Official RFB Motivos.zip fetch succeeded."
 }

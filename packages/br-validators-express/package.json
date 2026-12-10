@@ -1,6 +1,6 @@
 {
   "name": "@br-validators/express",
-  "version": "1.10.1-data.69",
+  "version": "1.10.1-data.70",
   "description": "Express and Fastify middleware for Brazilian document validators — delegates to @br-validators/core",
   "license": "MIT",
   "type": "module",

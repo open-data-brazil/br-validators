@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-12-09T16:07:12.551Z",
-  "runDate": "2026-12-09",
+  "executadoEm": "2026-12-10T17:51:29.916Z",
+  "runDate": "2026-12-10",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -11,7 +11,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "estados": 27,
@@ -20,16 +20,20 @@
     },
     {
       "id": "bancos",
-      "status": "unchanged",
+      "status": "changed",
       "alteracoes": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "alterados": 1,
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "bancos": 464
-      }
+      },
+      "camposAlterados": [
+        "nome",
+        "nomeReduzido"
+      ]
     },
     {
       "id": "aeroportos",
@@ -38,7 +42,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "aeroportos": 533,
@@ -52,7 +56,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "municipios": 5571
@@ -65,7 +69,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "moedas": 154
@@ -75,15 +79,15 @@
       "id": "ptax",
       "status": "unchanged",
       "alteracoes": {
-        "adicionados": 10,
+        "adicionados": 20,
         "removidos": 10,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
-        "cotacoes": 850,
+        "cotacoes": 860,
         "moedas": 10,
-        "diasUteis": 85
+        "diasUteis": 86
       }
     },
     {
@@ -93,7 +97,7 @@
         "adicionados": 1,
         "removidos": 1,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "observacoes": 90,
@@ -122,7 +126,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "paises": 253
@@ -135,7 +139,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "incoterms": 11
@@ -148,7 +152,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "ddds": 67
@@ -176,7 +180,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "cnaes": 1332
@@ -189,7 +193,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "cfop": 689
@@ -202,7 +206,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "naturezas": 90
@@ -215,7 +219,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "motivos": 61
@@ -228,7 +232,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "cargas": 12
@@ -254,7 +258,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "cest": 1018
@@ -324,7 +328,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "ncm": 10516
@@ -337,7 +341,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "cbo": 2694
@@ -376,7 +380,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "semanas": 1,
@@ -393,7 +397,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "modalidades": 20,
@@ -413,7 +417,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-08"
+        "comparadoCom": "2026-12-09"
       },
       "contagens": {
         "endpoints": 8,
@@ -432,7 +436,7 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-20",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 7
+      "consecutiveFailureDays": 8
     },
     {
       "datasetId": "portos",
@@ -444,15 +448,15 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-16",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 7
+      "consecutiveFailureDays": 8
     }
   ],
   "resumo": {
     "datasetsVerificados": 30,
-    "datasetsAlterados": 2,
+    "datasetsAlterados": 3,
     "totalAdicionados": 208,
     "totalRemovidos": 0,
-    "totalAlterados": 1,
+    "totalAlterados": 2,
     "sourceAlerts": 2,
     "criticalAlerts": 2,
     "baselinesSelados": 0
