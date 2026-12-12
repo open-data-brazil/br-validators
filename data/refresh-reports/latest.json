@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-12-11T19:13:03.283Z",
-  "runDate": "2026-12-11",
+  "executadoEm": "2026-12-12T18:05:39.634Z",
+  "runDate": "2026-12-12",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -11,7 +11,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "estados": 27,
@@ -20,19 +20,16 @@
     },
     {
       "id": "bancos",
-      "status": "changed",
+      "status": "unchanged",
       "alteracoes": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
-        "comparadoCom": "2026-12-10"
+        "alterados": 0,
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "bancos": 464
-      },
-      "camposAlterados": [
-        "nome"
-      ]
+      }
     },
     {
       "id": "aeroportos",
@@ -41,7 +38,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "aeroportos": 533,
@@ -55,7 +52,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "municipios": 5571
@@ -68,7 +65,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "moedas": 154
@@ -78,10 +75,10 @@
       "id": "ptax",
       "status": "unchanged",
       "alteracoes": {
-        "adicionados": 10,
-        "removidos": 10,
+        "adicionados": 0,
+        "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "cotacoes": 860,
@@ -125,7 +122,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "paises": 253
@@ -138,7 +135,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "incoterms": 11
@@ -151,7 +148,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "ddds": 67
@@ -179,7 +176,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "cnaes": 1332
@@ -192,7 +189,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "cfop": 689
@@ -205,7 +202,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "naturezas": 90
@@ -218,7 +215,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "motivos": 61
@@ -231,7 +228,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "cargas": 12
@@ -257,7 +254,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "cest": 1018
@@ -327,7 +324,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "ncm": 10516
@@ -340,7 +337,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "cbo": 2694
@@ -374,12 +371,12 @@
     },
     {
       "id": "anp-combustiveis",
-      "status": "changed",
+      "status": "unchanged",
       "alteracoes": {
-        "adicionados": 2,
-        "removidos": 2,
+        "adicionados": 0,
+        "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "semanas": 1,
@@ -387,8 +384,7 @@
         "municipios": 391,
         "produtos": 7,
         "ufs": 27
-      },
-      "camposAlterados": []
+      }
     },
     {
       "id": "pncp-reference",
@@ -397,7 +393,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "modalidades": 20,
@@ -417,7 +413,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-10"
+        "comparadoCom": "2026-12-11"
       },
       "contagens": {
         "endpoints": 8,
@@ -426,6 +422,21 @@
     }
   ],
   "sourceAlerts": [
+    {
+      "datasetId": "selic",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (Timeout after 30000ms). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-11 retained in the API.",
+      "endpoints": [
+        "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
+        "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
+        "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=432",
+        "https://www.bcb.gov.br/controleinflacao/copom"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-11",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
     {
       "datasetId": "nbs",
       "severity": "critical",
@@ -436,7 +447,7 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-20",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 9
+      "consecutiveFailureDays": 10
     },
     {
       "datasetId": "portos",
@@ -448,16 +459,16 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-16",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 9
+      "consecutiveFailureDays": 10
     }
   ],
   "resumo": {
     "datasetsVerificados": 30,
-    "datasetsAlterados": 4,
-    "totalAdicionados": 210,
-    "totalRemovidos": 2,
-    "totalAlterados": 2,
-    "sourceAlerts": 2,
+    "datasetsAlterados": 2,
+    "totalAdicionados": 208,
+    "totalRemovidos": 0,
+    "totalAlterados": 1,
+    "sourceAlerts": 3,
     "criticalAlerts": 2,
     "baselinesSelados": 0
   }

@@ -1,6 +1,6 @@
 {
   "datasetId": "selic",
-  "status": "ok",
+  "status": "source_blocked",
   "endpoints": [
     "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
     "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
@@ -8,7 +8,14 @@
     "https://www.bcb.gov.br/controleinflacao/copom"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-11T18:55:32.470Z",
+  "checkedAt": "2026-12-12T17:46:01.791Z",
   "retainedEmbeddedDataFrom": "2026-12-11",
-  "message": "Bacen SELIC meta embedded (2026-09-13..2026-12-11) — latest 2026-12-11 = 13.75% a.a."
+  "message": "Source blocked or unreachable from CI network — not link deprecation (Timeout after 30000ms). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-11 retained in the API.",
+  "failureKind": "source_blocked",
+  "attemptedEndpoints": [
+    "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
+    "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
+    "https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarGraficoPorId&hdOidSeriesSelecionadas=432",
+    "https://www.bcb.gov.br/controleinflacao/copom"
+  ]
 }

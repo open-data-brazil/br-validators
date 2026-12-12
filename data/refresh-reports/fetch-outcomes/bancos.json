@@ -5,7 +5,7 @@
     "https://www.bcb.gov.br/content/estabilidadefinanceira/str1/ParticipantesSTR.csv"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-11T18:55:22.751Z",
-  "retainedEmbeddedDataFrom": "2026-12-11",
+  "checkedAt": "2026-12-12T17:36:34.430Z",
+  "retainedEmbeddedDataFrom": "2026-12-12",
   "message": "Official Bacen STR CSV fetch succeeded."
 }
