@@ -12,8 +12,8 @@
     "https://pncp.gov.br/api/pncp/v1/tipos-instrumentos-cobranca",
     "https://pncp.gov.br/api/pncp/v1/fontes-orcamentarias"
   ],
-  "capturadoEm": "2026-12-12",
-  "atualizadoEm": "2026-12-12T18:05:36.740Z",
+  "capturadoEm": "2026-12-13",
+  "atualizadoEm": "2026-12-13T17:39:43.106Z",
   "contagens": {
     "modalidades": 20,
     "amparos-legais": 192,
@@ -28,12 +28,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-11"
+    "comparadoCom": "2026-12-12"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-12T18:05:36.740Z"
+    "ultimaExecucao": "2026-12-13T17:39:43.106Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#pncp-reference"
 }
