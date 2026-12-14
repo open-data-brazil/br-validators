@@ -6,8 +6,8 @@
     "https://servicodados.ibge.gov.br/api/v1/localidades/estados",
     "https://servicodados.ibge.gov.br/api/v1/localidades/municipios"
   ],
-  "capturadoEm": "2026-12-13",
-  "atualizadoEm": "2026-12-13T16:55:37.339Z",
+  "capturadoEm": "2026-12-14",
+  "atualizadoEm": "2026-12-14T18:18:17.021Z",
   "contagens": {
     "estados": 27,
     "municipios": 5571
@@ -16,12 +16,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-12"
+    "comparadoCom": "2026-12-13"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-13T16:55:37.339Z"
+    "ultimaExecucao": "2026-12-14T18:18:17.021Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#ibge-localities"
 }

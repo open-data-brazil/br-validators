@@ -1,17 +1,12 @@
 {
   "datasetId": "ptax",
-  "status": "source_unavailable",
+  "status": "ok",
   "endpoints": [
     "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)",
     "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/swagger-ui3"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-13T17:14:08.260Z",
-  "retainedEmbeddedDataFrom": "2026-12-12",
-  "message": "Possible link deprecation (Unexpected token '<', \"<html><hea\"... is not valid JSON). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-12 retained in the API.",
-  "failureKind": "link_deprecated",
-  "attemptedEndpoints": [
-    "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)",
-    "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/swagger-ui3"
-  ]
+  "checkedAt": "2026-12-14T18:18:26.730Z",
+  "retainedEmbeddedDataFrom": "2026-12-14",
+  "message": "Bacen PTAX Fechamento embedded for 10 currencies (2026-08-11..2026-12-14)."
 }

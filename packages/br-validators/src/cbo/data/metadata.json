@@ -5,8 +5,8 @@
   "endpoints": [
     "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads/cbo2002-ocupacao.csv"
   ],
-  "capturadoEm": "2026-12-13",
-  "atualizadoEm": "2026-12-13T17:39:33.143Z",
+  "capturadoEm": "2026-12-14",
+  "atualizadoEm": "2026-12-14T18:35:49.574Z",
   "contagens": {
     "cbo": 2694
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-12"
+    "comparadoCom": "2026-12-13"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-13T17:39:33.143Z"
+    "ultimaExecucao": "2026-12-14T18:35:49.574Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#cbo-occupations"
 }
