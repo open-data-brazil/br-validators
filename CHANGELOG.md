@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.1-data.76] - 2026-12-16
+
+### Changed
+
+- Reference data refresh (daily bot) — **1.10.1 data #76**: 3 dataset(s) changed (+208 −0 ~2).
+
 ## [1.10.1-data.75] - 2026-12-15
 
 ### Changed
