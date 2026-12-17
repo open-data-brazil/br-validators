@@ -5,8 +5,8 @@
   "endpoints": [
     "https://www.anac.gov.br/acesso-a-informacao/dados-abertos/areas-de-atuacao/aerodromos/lista-de-aerodromos-publicos/aerodromospublicosv1.csv/@@download/file/aerodromospublicosv1.csv"
   ],
-  "capturadoEm": "2026-12-16",
-  "atualizadoEm": "2026-12-16T13:52:59.652Z",
+  "capturadoEm": "2026-12-17",
+  "atualizadoEm": "2026-12-17T09:07:21.467Z",
   "contagens": {
     "aeroportos": 533,
     "comIata": 87
@@ -15,12 +15,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-15"
+    "comparadoCom": "2026-12-16"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-16T13:52:59.652Z"
+    "ultimaExecucao": "2026-12-17T09:07:21.467Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#aeroportos"
 }

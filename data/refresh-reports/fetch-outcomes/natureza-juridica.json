@@ -5,7 +5,7 @@
     "https://github.com/jonathands/dados-abertos-receita-cnpj/releases/download/2024.09/Naturezas.zip"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-16T14:01:48.979Z",
-  "retainedEmbeddedDataFrom": "2026-12-16",
+  "checkedAt": "2026-12-17T09:16:01.908Z",
+  "retainedEmbeddedDataFrom": "2026-12-17",
   "message": "Official RFB Naturezas.zip fetch succeeded."
 }

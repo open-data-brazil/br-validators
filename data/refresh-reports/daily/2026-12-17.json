@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-09-17T08:49:21.298Z",
-  "runDate": "2026-09-17",
+  "executadoEm": "2026-12-17T09:25:03.402Z",
+  "runDate": "2026-12-17",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -11,7 +11,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "estados": 27,
@@ -25,10 +25,10 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
-        "bancos": 463
+        "bancos": 464
       }
     },
     {
@@ -38,7 +38,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "aeroportos": 533,
@@ -52,7 +52,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "municipios": 5571
@@ -65,7 +65,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "moedas": 154
@@ -78,12 +78,12 @@
         "adicionados": 10,
         "removidos": 10,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
-        "cotacoes": 870,
+        "cotacoes": 850,
         "moedas": 10,
-        "diasUteis": 87
+        "diasUteis": 85
       }
     },
     {
@@ -93,7 +93,7 @@
         "adicionados": 1,
         "removidos": 1,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "observacoes": 90,
@@ -104,15 +104,15 @@
       "id": "iss-municipal",
       "status": "changed",
       "alteracoes": {
-        "adicionados": 400,
+        "adicionados": 0,
         "removidos": 0,
-        "alterados": 0,
-        "comparadoCom": "2026-06-26"
+        "alterados": 1,
+        "comparadoCom": "2026-09-24"
       },
       "contagens": {
         "municipios": 500,
         "capitais": 27,
-        "estimativaRows": 473
+        "estimativaRows": 50
       }
     },
     {
@@ -122,7 +122,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "paises": 253
@@ -135,7 +135,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "incoterms": 11
@@ -148,7 +148,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "ddds": 67
@@ -176,7 +176,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "cnaes": 1332
@@ -189,7 +189,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "cfop": 689
@@ -202,7 +202,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "naturezas": 90
@@ -215,7 +215,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "motivos": 61
@@ -228,7 +228,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "cargas": 12
@@ -241,7 +241,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-11-19"
       },
       "contagens": {
         "nbs": 917
@@ -254,7 +254,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "cest": 1018
@@ -324,10 +324,10 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
-        "ncm": 10515
+        "ncm": 10516
       }
     },
     {
@@ -337,7 +337,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "cbo": 2694
@@ -363,7 +363,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-11-15"
       },
       "contagens": {
         "portos": 1094
@@ -376,12 +376,12 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "semanas": 1,
-        "precosMedios": 2353,
-        "municipios": 385,
+        "precosMedios": 2393,
+        "municipios": 391,
         "produtos": 7,
         "ufs": 27
       }
@@ -393,15 +393,15 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
-        "modalidades": 19,
-        "amparos-legais": 189,
+        "modalidades": 20,
+        "amparos-legais": 192,
         "modos-disputa": 6,
         "tipos-instrumentos-convocatorios": 5,
         "tipos-contrato": 12,
-        "criterios-julgamento": 9,
+        "criterios-julgamento": 16,
         "tipos-instrumentos-cobranca": 1,
         "fontes-orcamentarias": 6
       }
@@ -413,7 +413,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-09-16"
+        "comparadoCom": "2026-12-16"
       },
       "contagens": {
         "endpoints": 8,
@@ -421,15 +421,40 @@
       }
     }
   ],
-  "sourceAlerts": [],
+  "sourceAlerts": [
+    {
+      "datasetId": "nbs",
+      "severity": "critical",
+      "status": "source_empty",
+      "message": "Official source responded but data was not parseable (HTTP 401 downloading https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-20 retained in the API.",
+      "endpoints": [
+        "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx"
+      ],
+      "retainedEmbeddedDataFrom": "2026-11-20",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 15
+    },
+    {
+      "datasetId": "portos",
+      "severity": "critical",
+      "status": "source_empty",
+      "message": "Official source responded but data was not parseable (Failed to extract Portos.xlsx from ANTAQ zip (Zip end-of-central-directory record not found)). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-16 retained in the API.",
+      "endpoints": [
+        "https://www.gov.br/antaq/pt-br/central-de-conteudos/Instalaesporturias06052025.zip"
+      ],
+      "retainedEmbeddedDataFrom": "2026-11-16",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 15
+    }
+  ],
   "resumo": {
     "datasetsVerificados": 30,
     "datasetsAlterados": 2,
-    "totalAdicionados": 608,
+    "totalAdicionados": 208,
     "totalRemovidos": 0,
-    "totalAlterados": 0,
-    "sourceAlerts": 0,
-    "criticalAlerts": 0,
+    "totalAlterados": 1,
+    "sourceAlerts": 2,
+    "criticalAlerts": 2,
     "baselinesSelados": 0
   }
 }

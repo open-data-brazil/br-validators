@@ -6,8 +6,8 @@
     "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas",
     "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026-12-06_2026-12-12.xlsx"
   ],
-  "capturadoEm": "2026-12-16",
-  "atualizadoEm": "2026-12-16T14:10:55.854Z",
+  "capturadoEm": "2026-12-17",
+  "atualizadoEm": "2026-12-17T09:24:58.769Z",
   "contagens": {
     "semanas": 1,
     "precosMedios": 2393,
@@ -19,12 +19,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-15"
+    "comparadoCom": "2026-12-16"
   },
   "verificacao": {
     "agendamento": "semanal",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-16T14:10:55.854Z"
+    "ultimaExecucao": "2026-12-17T09:24:58.769Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#anp-combustiveis"
 }
