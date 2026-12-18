@@ -65,8 +65,8 @@
   {
     "codigo": "015",
     "ispb": "02819125",
-    "nome": "UBS BB CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-    "nomeReduzido": "UBS BB CCTVM S.A.",
+    "nome": "UBS BB CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "nomeReduzido": "UBS BB CTVM",
     "participaCompe": false
   },
   {
@@ -2760,8 +2760,8 @@
   {
     "codigo": "690",
     "ispb": "16814330",
-    "nome": "BK INSTITUIÇÃO DE PAGAMENTO S.A.",
-    "nomeReduzido": "BK IP S.A.",
+    "nome": "BK INSTITUIÇÃO DE PAGAMENTO S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+    "nomeReduzido": "BK IP S.A. - EM LIQUIDACAO EXTRAJUDICIAL",
     "participaCompe": false
   },
   {
