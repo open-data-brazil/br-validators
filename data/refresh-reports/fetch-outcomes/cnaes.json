@@ -1,16 +1,11 @@
 {
   "datasetId": "cnaes",
-  "status": "source_blocked",
+  "status": "ok",
   "endpoints": [
     "https://servicodados.ibge.gov.br/api/v2/cnae/subclasses"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-18T09:26:29.835Z",
-  "retainedEmbeddedDataFrom": "2026-12-17",
-  "message": "Source blocked or unreachable from CI network — not link deprecation (HTTP 403 fetching https://servicodados.ibge.gov.br/api/v2/cnae/subclasses). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-17 retained in the API.",
-  "failureKind": "source_blocked",
-  "attemptedEndpoints": [
-    "https://servicodados.ibge.gov.br/api/v2/cnae/subclasses"
-  ],
-  "httpStatus": 403
+  "checkedAt": "2026-12-19T08:50:14.919Z",
+  "retainedEmbeddedDataFrom": "2026-12-19",
+  "message": "Official IBGE CNAE subclasses fetch succeeded."
 }
