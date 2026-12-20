@@ -6,7 +6,7 @@
     "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026-12-13_2026-12-19.xlsx"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-19T09:07:37.943Z",
-  "retainedEmbeddedDataFrom": "2026-12-19",
+  "checkedAt": "2026-12-20T09:13:40.211Z",
+  "retainedEmbeddedDataFrom": "2026-12-20",
   "message": "Official ANP LPC weekly summary XLSX fetch succeeded."
 }

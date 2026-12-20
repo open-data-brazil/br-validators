@@ -1,8 +1,8 @@
 ### Data refresh report
 
-- Run date: 2026-12-19
+- Run date: 2026-12-20
 - Datasets checked: 30
-- Datasets changed: 3
+- Datasets changed: 2
 - Baselines sealed this run: 0
 - Source alerts: 3
 - Critical alerts: 3
@@ -21,10 +21,9 @@ See `docs/DATA-SOURCE-MAINTENANCE.md` for remediation steps.
 
 ### Dataset drift
 
-Totals: +210 −2 ~1
+Totals: +208 −0 ~1
 
 | Dataset | Δ | Fields |
 |---------|---|--------|
 | iss-municipal | +0 −0 ~1 | — |
 | esocial | +208 −0 ~0 | — |
-| anp-combustiveis | +2 −2 ~0 | — |

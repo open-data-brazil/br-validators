@@ -12,7 +12,7 @@
     "https://pncp.gov.br/api/pncp/v1/fontes-orcamentarias"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-19T09:15:41.354Z",
+  "checkedAt": "2026-12-20T09:21:43.834Z",
   "retainedEmbeddedDataFrom": "2026-12-17",
   "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-17 retained in the API.",
   "failureKind": "source_blocked",
