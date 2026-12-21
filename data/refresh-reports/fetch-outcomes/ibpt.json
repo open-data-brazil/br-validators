@@ -11,7 +11,7 @@
     "/home/runner/work/br-validators/br-validators/data/source-mirrors/ibpt/golden-cargas.json"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-20T09:10:55.659Z",
-  "retainedEmbeddedDataFrom": "2026-12-20",
+  "checkedAt": "2026-12-21T10:12:59.119Z",
+  "retainedEmbeddedDataFrom": "2026-12-21",
   "message": "IBPT golden NCM×UF subset loaded from repo cache after network sources failed."
 }
