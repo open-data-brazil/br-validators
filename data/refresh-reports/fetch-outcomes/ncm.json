@@ -5,7 +5,7 @@
     "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json?perfil=PUBLICO"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-21T10:15:40.182Z",
-  "retainedEmbeddedDataFrom": "2026-12-21",
+  "checkedAt": "2026-12-22T10:02:38.504Z",
+  "retainedEmbeddedDataFrom": "2026-12-22",
   "message": "Official Siscomex NCM JSON fetch succeeded."
 }

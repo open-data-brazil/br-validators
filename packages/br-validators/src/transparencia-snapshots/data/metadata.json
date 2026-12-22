@@ -7,8 +7,8 @@
     "https://api.portaldatransparencia.gov.br/v3/api-docs",
     "https://portaldatransparencia.gov.br/"
   ],
-  "capturadoEm": "2026-12-21",
-  "atualizadoEm": "2026-12-21T10:15:52.230Z",
+  "capturadoEm": "2026-12-22",
+  "atualizadoEm": "2026-12-22T10:02:48.257Z",
   "contagens": {
     "endpoints": 8,
     "queryAdapter": 7
@@ -17,12 +17,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-20"
+    "comparadoCom": "2026-12-21"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-21T10:15:52.230Z"
+    "ultimaExecucao": "2026-12-22T10:02:48.257Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#portal-transparencia"
 }

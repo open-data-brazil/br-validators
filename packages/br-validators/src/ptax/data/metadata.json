@@ -6,23 +6,23 @@
     "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)",
     "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/swagger-ui3"
   ],
-  "capturadoEm": "2026-12-21",
-  "atualizadoEm": "2026-12-21T09:58:10.841Z",
+  "capturadoEm": "2026-12-22",
+  "atualizadoEm": "2026-12-22T09:45:14.609Z",
   "contagens": {
     "cotacoes": 850,
     "moedas": 10,
     "diasUteis": 85
   },
   "alteracoes": {
-    "adicionados": 0,
+    "adicionados": 10,
     "removidos": 10,
     "alterados": 0,
-    "comparadoCom": "2026-12-20"
+    "comparadoCom": "2026-12-21"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-21T09:58:10.841Z"
+    "ultimaExecucao": "2026-12-22T09:45:14.609Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#ptax-cotacoes",
   "janelaDiasUteis": 90
