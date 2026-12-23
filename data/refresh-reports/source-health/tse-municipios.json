@@ -3,12 +3,12 @@
   "endpoints": [
     "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip"
   ],
-  "consecutiveFailureDays": 0,
-  "firstFailureDate": null,
-  "lastFailureDate": null,
+  "consecutiveFailureDays": 1,
+  "firstFailureDate": "2026-12-23",
+  "lastFailureDate": "2026-12-23",
   "lastSuccessDate": "2026-12-22",
-  "severity": "ok",
-  "message": "Official source responded successfully.",
+  "severity": "warning",
+  "message": "Official source responded but data was not parseable (HTTP 403 downloading https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
   "retainedEmbeddedDataFrom": "2026-12-22",
-  "outcomeStatus": "ok"
+  "outcomeStatus": "source_empty"
 }

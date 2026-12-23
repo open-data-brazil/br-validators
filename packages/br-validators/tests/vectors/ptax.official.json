@@ -9,37 +9,37 @@
   "golden": {
     "usdUltimoDiaUtil": {
       "moeda": "USD",
-      "data": "2026-12-21",
-      "cotacaoCompra": 5.6753,
-      "cotacaoVenda": 5.6759
+      "data": "2026-12-22",
+      "cotacaoCompra": 5.6629,
+      "cotacaoVenda": 5.6635
     },
     "usdHistorico": {
       "moeda": "USD",
-      "data": "2026-08-19",
-      "dataBacen": "08-19-2026",
-      "cotacaoCompra": 5.1708,
-      "cotacaoVenda": 5.1714
+      "data": "2026-08-20",
+      "dataBacen": "08-20-2026",
+      "cotacaoCompra": 5.1856,
+      "cotacaoVenda": 5.1862
     },
     "eurUltimoDiaUtil": {
       "moeda": "EUR",
-      "data": "2026-12-21",
-      "cotacaoCompra": 6.0777,
-      "cotacaoVenda": 6.0795
+      "data": "2026-12-22",
+      "cotacaoCompra": 6.061,
+      "cotacaoVenda": 6.0622
     },
     "historicoRange": {
       "moeda": "USD",
       "desde": "2026-06-20",
-      "ate": "2026-12-21",
+      "ate": "2026-12-22",
       "expectedRowCount": 85,
-      "firstDate": "2026-08-19",
-      "lastDate": "2026-12-21"
+      "firstDate": "2026-08-20",
+      "lastDate": "2026-12-22"
     }
   },
   "staleness": {
-    "asOfFresh": "2026-12-22",
-    "freshReferenceDate": "2026-12-21",
-    "staleReferenceDate": "2026-08-19",
-    "capturadoEm": "2026-12-22",
+    "asOfFresh": "2026-12-23",
+    "freshReferenceDate": "2026-12-22",
+    "staleReferenceDate": "2026-08-20",
+    "capturadoEm": "2026-12-23",
     "staleWarning": "Embedded data. For real-time use @br-validators/adapters-ptax"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-12-22T10:02:48.959Z",
-  "runDate": "2026-12-22",
+  "executadoEm": "2026-12-23T10:47:00.243Z",
+  "runDate": "2026-12-23",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -25,7 +25,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "bancos": 464
@@ -65,7 +65,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "moedas": 154
@@ -78,7 +78,7 @@
         "adicionados": 10,
         "removidos": 10,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "cotacoes": 850,
@@ -93,7 +93,7 @@
         "adicionados": 1,
         "removidos": 1,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "observacoes": 90,
@@ -119,13 +119,13 @@
       "id": "paises-bacen",
       "status": "unchanged",
       "alteracoes": {
-        "adicionados": 0,
-        "removidos": 0,
-        "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "adicionados": 11,
+        "removidos": 4,
+        "alterados": 33,
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
-        "paises": 253
+        "paises": 260
       }
     },
     {
@@ -135,7 +135,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "incoterms": 11
@@ -148,7 +148,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "ddds": 67
@@ -189,7 +189,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "cfop": 689
@@ -202,7 +202,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "naturezas": 90
@@ -215,7 +215,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "motivos": 61
@@ -228,7 +228,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "cargas": 12
@@ -254,7 +254,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "cest": 1018
@@ -413,7 +413,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-21"
+        "comparadoCom": "2026-12-22"
       },
       "contagens": {
         "endpoints": 8,
@@ -423,28 +423,146 @@
   ],
   "sourceAlerts": [
     {
+      "datasetId": "ibge",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (HTTP 403 fetching https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/last). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://servicodados.ibge.gov.br/api/v1/localidades/estados",
+        "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+        "https://apisidra.ibge.gov.br/values/t/6579/n3/all/v/9324/p/last",
+        "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/last"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
+      "datasetId": "aeroportos",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 2 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://www.anac.gov.br/acesso-a-informacao/dados-abertos/areas-de-atuacao/aerodromos/lista-de-aerodromos-publicos/aerodromospublicosv1.csv/@@download/file/aerodromospublicosv1.csv"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
+      "datasetId": "tse-municipios",
+      "severity": "warning",
+      "status": "source_empty",
+      "message": "Official source responded but data was not parseable (HTTP 403 downloading https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
+      "datasetId": "cnaes",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (HTTP 403 fetching https://servicodados.ibge.gov.br/api/v2/cnae/subclasses). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://servicodados.ibge.gov.br/api/v2/cnae/subclasses"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
       "datasetId": "nbs",
       "severity": "critical",
-      "status": "source_empty",
-      "message": "Official source responded but data was not parseable (HTTP 401 downloading https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-20 retained in the API.",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-20 retained in the API.",
       "endpoints": [
         "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_b-nbs2-lista_servico_nacional-snnfse.xlsx/@@download/file/ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe.xlsx"
       ],
       "retainedEmbeddedDataFrom": "2026-11-20",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 20
+      "consecutiveFailureDays": 21
+    },
+    {
+      "datasetId": "ncm",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 2 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json?perfil=PUBLICO"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
+      "datasetId": "cbo",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads/cbo2002-ocupacao.csv"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
     },
     {
       "datasetId": "portos",
       "severity": "critical",
-      "status": "source_empty",
-      "message": "Official source responded but data was not parseable (Failed to extract Portos.xlsx from ANTAQ zip (Zip end-of-central-directory record not found)). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-16 retained in the API.",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-11-16 retained in the API.",
       "endpoints": [
         "https://www.gov.br/antaq/pt-br/central-de-conteudos/Instalaesporturias06052025.zip"
       ],
       "retainedEmbeddedDataFrom": "2026-11-16",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 20
+      "consecutiveFailureDays": 21
+    },
+    {
+      "datasetId": "anp-combustiveis",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
+      "datasetId": "pncp-reference",
+      "severity": "warning",
+      "status": "source_blocked",
+      "message": "Source blocked or unreachable from CI network — not link deprecation (fetch failed). No new data after 2 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
+      "endpoints": [
+        "https://pncp.gov.br/api/pncp/v1/modalidades",
+        "https://pncp.gov.br/api/pncp/v1/amparos-legais",
+        "https://pncp.gov.br/api/pncp/v1/modos-disputas",
+        "https://pncp.gov.br/api/pncp/v1/tipos-instrumentos-convocatorios",
+        "https://pncp.gov.br/api/pncp/v1/tipos-contratos",
+        "https://pncp.gov.br/api/pncp/v1/criterios-julgamentos",
+        "https://pncp.gov.br/api/pncp/v1/tipos-instrumentos-cobranca",
+        "https://pncp.gov.br/api/pncp/v1/fontes-orcamentarias"
+      ],
+      "retainedEmbeddedDataFrom": "2026-12-22",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
+    },
+    {
+      "datasetId": "feriados",
+      "severity": "warning",
+      "status": "source_unavailable",
+      "message": "Possible link deprecation (Endpoint probe failed for 1 operational URL(s) — source may be deprecated or moved.). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-06-23 retained in the API.",
+      "endpoints": [
+        "https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026"
+      ],
+      "retainedEmbeddedDataFrom": "2026-06-23",
+      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
+      "consecutiveFailureDays": 1
     }
   ],
   "resumo": {
@@ -453,7 +571,7 @@
     "totalAdicionados": 208,
     "totalRemovidos": 0,
     "totalAlterados": 1,
-    "sourceAlerts": 2,
+    "sourceAlerts": 11,
     "criticalAlerts": 2,
     "baselinesSelados": 0
   }
