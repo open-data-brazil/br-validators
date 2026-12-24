@@ -2,16 +2,14 @@
   "datasetId": "ibge",
   "endpoints": [
     "https://servicodados.ibge.gov.br/api/v1/localidades/estados",
-    "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
-    "https://apisidra.ibge.gov.br/values/t/6579/n3/all/v/9324/p/last",
-    "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/last"
+    "https://servicodados.ibge.gov.br/api/v1/localidades/municipios"
   ],
-  "consecutiveFailureDays": 1,
-  "firstFailureDate": "2026-12-23",
-  "lastFailureDate": "2026-12-23",
-  "lastSuccessDate": "2026-12-22",
-  "severity": "warning",
-  "message": "Source blocked or unreachable from CI network — not link deprecation (HTTP 403 fetching https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/last). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-22 retained in the API.",
-  "retainedEmbeddedDataFrom": "2026-12-22",
-  "outcomeStatus": "source_blocked"
+  "consecutiveFailureDays": 0,
+  "firstFailureDate": null,
+  "lastFailureDate": null,
+  "lastSuccessDate": "2026-12-24",
+  "severity": "ok",
+  "message": "Official source responded successfully.",
+  "retainedEmbeddedDataFrom": "2026-12-24",
+  "outcomeStatus": "ok"
 }

@@ -1,27 +1,27 @@
 {
   "id": "paises-bacen",
   "nome": "NF-e Bacen Country Codes",
-  "fonte": "Banco Central FTP paises.txt + NF-e supplemental codes",
+  "fonte": "Portal Nacional NF-e — Tabela de Países (Bacen)",
   "endpoints": [
     "http://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=PfPDd6dW200=",
     "http://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/NJarYc9nus=",
     "https://www.bcb.gov.br/ftp/paises.txt"
   ],
-  "capturadoEm": "2026-12-23",
-  "atualizadoEm": "2026-12-23T09:54:51.823Z",
+  "capturadoEm": "2026-12-24",
+  "atualizadoEm": "2026-12-24T09:43:30.381Z",
   "contagens": {
-    "paises": 260
+    "paises": 253
   },
   "alteracoes": {
-    "adicionados": 11,
-    "removidos": 4,
+    "adicionados": 4,
+    "removidos": 11,
     "alterados": 33,
-    "comparadoCom": "2026-12-22"
+    "comparadoCom": "2026-12-23"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-23T09:54:51.823Z"
+    "ultimaExecucao": "2026-12-24T09:43:30.381Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#paises-bacen"
 }

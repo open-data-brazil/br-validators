@@ -450,8 +450,8 @@
   {
     "codigo": "127",
     "ispb": "09512542",
-    "nome": "Codepe Corretora de Valores e Câmbio S.A.",
-    "nomeReduzido": "CODEPE CVC S.A.",
+    "nome": "CODEPE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+    "nomeReduzido": "CODEPE CTVM S.A.",
     "participaCompe": false
   },
   {
@@ -1929,13 +1929,6 @@
     "ispb": "44019481",
     "nome": "PEAK SOCIEDADE DE EMPRÉSTIMO ENTRE PESSOAS S.A.",
     "nomeReduzido": "PEAK SEP S.A.",
-    "participaCompe": false
-  },
-  {
-    "codigo": "522",
-    "ispb": "47593544",
-    "nome": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
-    "nomeReduzido": "RED SCD S.A.",
     "participaCompe": false
   },
   {
