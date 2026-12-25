@@ -5,8 +5,8 @@
   "endpoints": [
     "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json?perfil=PUBLICO"
   ],
-  "capturadoEm": "2026-12-24",
-  "atualizadoEm": "2026-12-24T10:00:49.363Z",
+  "capturadoEm": "2026-12-25",
+  "atualizadoEm": "2026-12-25T10:02:57.563Z",
   "contagens": {
     "ncm": 10516
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-22"
+    "comparadoCom": "2026-12-24"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-24T10:00:49.363Z"
+    "ultimaExecucao": "2026-12-25T10:02:57.563Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#ncm-mercosur-nomenclature"
 }
