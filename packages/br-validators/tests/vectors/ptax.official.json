@@ -36,10 +36,10 @@
     }
   },
   "staleness": {
-    "asOfFresh": "2026-12-25",
+    "asOfFresh": "2026-12-26",
     "freshReferenceDate": "2026-12-24",
     "staleReferenceDate": "2026-08-24",
-    "capturadoEm": "2026-12-25",
+    "capturadoEm": "2026-12-26",
     "staleWarning": "Embedded data. For real-time use @br-validators/adapters-ptax"
   }
 }

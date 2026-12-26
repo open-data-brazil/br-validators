@@ -6,8 +6,8 @@
     "https://informacoes.anatel.gov.br/paineis/areas-tarifarias/codigos-nacionais",
     "packages/br-validators/src/ibge/data/municipios.json"
   ],
-  "capturadoEm": "2026-12-25",
-  "atualizadoEm": "2026-12-25T09:45:38.491Z",
+  "capturadoEm": "2026-12-26",
+  "atualizadoEm": "2026-12-26T09:18:44.185Z",
   "contagens": {
     "ddds": 67
   },
@@ -15,12 +15,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-24"
+    "comparadoCom": "2026-12-25"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-25T09:45:38.491Z"
+    "ultimaExecucao": "2026-12-26T09:18:44.185Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#anatel-ddd-lookup"
 }

@@ -5,8 +5,8 @@
   "endpoints": [
     "https://github.com/jonathands/dados-abertos-receita-cnpj/releases/download/2024.09/Naturezas.zip"
   ],
-  "capturadoEm": "2026-12-25",
-  "atualizadoEm": "2026-12-25T09:54:06.109Z",
+  "capturadoEm": "2026-12-26",
+  "atualizadoEm": "2026-12-26T09:27:12.579Z",
   "contagens": {
     "naturezas": 90
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-24"
+    "comparadoCom": "2026-12-25"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-25T09:54:06.109Z"
+    "ultimaExecucao": "2026-12-26T09:27:12.579Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#natureza-juridica"
 }
