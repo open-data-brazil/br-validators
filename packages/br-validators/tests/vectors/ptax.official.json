@@ -15,10 +15,10 @@
     },
     "usdHistorico": {
       "moeda": "USD",
-      "data": "2026-08-24",
-      "dataBacen": "08-24-2026",
-      "cotacaoCompra": 5.1506,
-      "cotacaoVenda": 5.1512
+      "data": "2026-08-25",
+      "dataBacen": "08-25-2026",
+      "cotacaoCompra": 5.1484,
+      "cotacaoVenda": 5.149
     },
     "eurUltimoDiaUtil": {
       "moeda": "EUR",
@@ -30,16 +30,16 @@
       "moeda": "USD",
       "desde": "2026-06-20",
       "ate": "2026-12-24",
-      "expectedRowCount": 85,
-      "firstDate": "2026-08-24",
+      "expectedRowCount": 84,
+      "firstDate": "2026-08-25",
       "lastDate": "2026-12-24"
     }
   },
   "staleness": {
-    "asOfFresh": "2026-12-27",
+    "asOfFresh": "2026-12-28",
     "freshReferenceDate": "2026-12-24",
-    "staleReferenceDate": "2026-08-24",
-    "capturadoEm": "2026-12-27",
+    "staleReferenceDate": "2026-08-25",
+    "capturadoEm": "2026-12-28",
     "staleWarning": "Embedded data. For real-time use @br-validators/adapters-ptax"
   }
 }

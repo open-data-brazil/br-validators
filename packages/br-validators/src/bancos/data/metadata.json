@@ -5,8 +5,8 @@
   "endpoints": [
     "https://www.bcb.gov.br/content/estabilidadefinanceira/str1/ParticipantesSTR.csv"
   ],
-  "capturadoEm": "2026-12-27",
-  "atualizadoEm": "2026-12-27T09:43:15.393Z",
+  "capturadoEm": "2026-12-28",
+  "atualizadoEm": "2026-12-28T10:59:08.873Z",
   "contagens": {
     "bancos": 463
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-26"
+    "comparadoCom": "2026-12-27"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-27T09:43:15.393Z"
+    "ultimaExecucao": "2026-12-28T10:59:08.873Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#bacen-banks"
 }
