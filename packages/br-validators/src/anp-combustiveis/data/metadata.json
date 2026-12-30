@@ -4,27 +4,27 @@
   "fonte": "ANP — resumo_semanal_lpc (municipal averages)",
   "endpoints": [
     "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas",
-    "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026-12-13_2026-12-19.xlsx"
+    "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/resumo_semanal_lpc_2026-12-20_2026-12-26.xlsx"
   ],
-  "capturadoEm": "2026-12-29",
-  "atualizadoEm": "2026-12-29T10:37:37.129Z",
+  "capturadoEm": "2026-12-30",
+  "atualizadoEm": "2026-12-30T10:28:53.717Z",
   "contagens": {
     "semanas": 1,
-    "precosMedios": 2338,
-    "municipios": 385,
+    "precosMedios": 2292,
+    "municipios": 378,
     "produtos": 7,
     "ufs": 27
   },
   "alteracoes": {
-    "adicionados": 0,
-    "removidos": 0,
+    "adicionados": 2292,
+    "removidos": 2338,
     "alterados": 0,
-    "comparadoCom": "2026-12-27"
+    "comparadoCom": "2026-12-29"
   },
   "verificacao": {
     "agendamento": "semanal",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-29T10:37:37.129Z"
+    "ultimaExecucao": "2026-12-30T10:28:53.717Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#anp-combustiveis"
 }

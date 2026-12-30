@@ -12,7 +12,7 @@
     "https://pncp.gov.br/api/pncp/v1/fontes-orcamentarias"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-29T10:37:40.981Z",
-  "retainedEmbeddedDataFrom": "2026-12-29",
+  "checkedAt": "2026-12-30T10:28:57.719Z",
+  "retainedEmbeddedDataFrom": "2026-12-30",
   "message": "PNCP reference tables written."
 }
