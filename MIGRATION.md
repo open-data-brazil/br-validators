@@ -108,22 +108,22 @@ Renamed to consistent `getAll{Entity}()` in v1.9. Legacy names are `@deprecated`
 | CEST | `getCests()` | `getAllCest()` |
 | NBS | `getNbsList()` | `getAllNbs()` |
 | LC 116 | `getLc116List()` | `getAllLc116()` |
-| CST ICMS / IPI / PIS / COFINS | `getCstIcms()` … | `getAllCstIcms()` … |
+| CST ICMS / IPI / PIS / COFINS | `getCstIcms()`, `getCstIpi()`, `getCstPis()`, `getCstCofins()` | `getAllCstIcms()`, `getAllCstIpi()`, `getAllCstPis()`, `getAllCstCofins()` |
 | Bancos | `getBancos()` | `getAllBancos()` |
 | Moedas | `getMoedas()` | `getAllMoedas()` |
 | Países Bacen | `getPaisesBacen()` | `getAllPaisesBacen()` |
 | Incoterms | `getIncoterms()` | `getAllIncoterms()` |
 | Portos | `getPortos()` | `getAllPortos()` |
-| Aeroportos | (legacy getters) | `getAllAeroportos()` |
-| Natureza jurídica | (legacy getters) | `getAllNaturezaJuridica()` |
-| eSocial categorias | (legacy getters) | `getAllEsocialCategorias()` |
+| Aeroportos | `getAeroportos()` | `getAllAeroportos()` |
+| Natureza jurídica | `getNaturezasJuridicas()` | `getAllNaturezaJuridica()` |
+| eSocial categorias | `getEsocialCategorias()` | `getAllEsocialCategorias()` |
 | IBGE | `getEstados()`, `getMunicipios()` | `getAllEstados()`, `getAllMunicipios()` |
 | Feriados | `getFeriadosNacionais(year)` | `getAllFeriados(year)` |
 | PNCP reference | `getPncpReferenceTable()`, `getPncpModalidades()`, `getPncpAmparosLegais()` | `getAllPncpReference()`, `getAllPncpModalidades()`, `getAllPncpAmparosLegais()` |
 | Simples Nacional | `getSimplesAnexos()` | `getAllSimplesAnexos()` |
-| IBPT | (legacy getters) | `getAllIbptCargas()` |
+| IBPT | `getIbptCargas()` | `getAllIbptCargas()` |
 | ANP combustíveis | `getAnpSemanasPesquisa()`, `getAnpPrecosMediosEmbedded()` | `getAllAnpSemanasPesquisa()`, `getAllAnpPrecosMedios()` |
-| NF-e cUF | (legacy getters) | `getAllCuf()` |
+| NF-e cUF | `getCufs()` | `getAllCuf()` |
 
 **Before / after:**
 

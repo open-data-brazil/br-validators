@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useId, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
 import { validatePixKey, type UfCode } from '@br-validators/core';
 import {
   CheckIcon,
@@ -27,6 +27,7 @@ import { useClipboard } from '@/hooks/useClipboard';
 import { CAPABILITIES, enabledTabs, type ActionTab } from '@/lib/capabilities';
 import { buildCliCommand, computeDocumentResults } from '@/lib/document-results';
 import type { DocumentSlug } from '@/lib/nav';
+import { buildWorkspaceSearch, readWorkspaceUrlState } from '@/lib/workspace-url-state';
 import {
   generateValidDocument,
   initialWorkspaceInput,
@@ -94,6 +95,38 @@ export function DocumentWorkspace({ slug, renderAfter }: Props) {
   const [generateFormat, setGenerateFormat] = useState<string | undefined>(
     capabilities.generateFormats?.[0],
   );
+  const [hydratedFromUrl, setHydratedFromUrl] = useState(false);
+
+  useEffect(() => {
+    const state = readWorkspaceUrlState(window.location.search);
+    if (state.input !== undefined) {
+      setInput(state.input);
+    }
+    if (state.uf !== undefined && /^[A-Z]{2}$/.test(state.uf)) {
+      setUf(state.uf as UfCode);
+    }
+    if (state.tab !== undefined && tabs.includes(state.tab as ActionTab)) {
+      setActiveTab(state.tab as ActionTab);
+    }
+    if (state.format !== undefined && capabilities.generateFormats?.includes(state.format)) {
+      setGenerateFormat(state.format);
+    }
+    setHydratedFromUrl(true);
+    // Only hydrate once per mounted workspace route.
+  }, [slug]);
+
+  useEffect(() => {
+    if (!hydratedFromUrl) {
+      return;
+    }
+    const search = buildWorkspaceSearch({
+      input,
+      uf,
+      tab: activeTab,
+      format: generateFormat,
+    });
+    window.history.replaceState(null, '', `${window.location.pathname}${search}`);
+  }, [hydratedFromUrl, input, uf, activeTab, generateFormat]);
 
   const ufRef = useRef(uf);
   const generateFormatRef = useRef(generateFormat);
@@ -304,6 +337,8 @@ export function DocumentWorkspace({ slug, renderAfter }: Props) {
               </div>
               <span
                 className={`${styles.resultStatus} ${hasInput ? '' : styles.resultStatusNeutral}`.trim()}
+                role="status"
+                aria-live="polite"
               >
                 <i
                   className={`${styles.resultDot} ${hasInput ? '' : styles.resultDotNeutral}`.trim()}

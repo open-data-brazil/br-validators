@@ -420,6 +420,7 @@ export const pt = {
     generate: 'Gerar',
   },
   actions: {
+    skipToContent: 'Pular para o conteúdo principal',
     generateValid: 'Gerar dado válido',
     generateValidFormatted: 'Gerar dado válido com formatação',
     copy: 'Copiar',

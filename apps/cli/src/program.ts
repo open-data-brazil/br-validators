@@ -547,7 +547,7 @@ export function createProgram(): Command {
 
   const ie = program
     .command('ie')
-    .description('Inscrição Estadual — SP, MT, DF (SEFAZ/SINTEGRA check digits)');
+    .description('Inscrição Estadual — all 27 UFs (SEFAZ/SINTEGRA check digits)');
 
   for (const action of ['validate', 'format', 'strip'] as const) {
     ie
@@ -568,14 +568,14 @@ export function createProgram(): Command {
 
   const rg = program
     .command('rg')
-    .description('RG (Registro Geral) — per-UF validation (phase 1: SP, RJ, MG, PR, RS, SC)');
+    .description('RG (Registro Geral) — per-UF validation (27 UFs; DV where officially published)');
 
   for (const action of ['validate', 'format', 'strip'] as const) {
     rg
       .command(action)
       .description(`${action} an RG`)
       .argument('[value]', 'RG value (raw or masked)')
-      .requiredOption('--uf <uf>', 'State code (SP, RJ, MG, PR, RS, SC)')
+      .requiredOption('--uf <uf>', 'State code (one of the 27 UFs)')
       .option('--json', 'JSON output')
       .option('-q, --quiet', 'Exit code only')
       .option('--source', 'Include official source URL (validate only)')

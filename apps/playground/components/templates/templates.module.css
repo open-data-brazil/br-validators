@@ -261,3 +261,18 @@
     flex-shrink: 0;
   }
 }
+.skipLink {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 8px 12px;
+  background: #ffffff;
+  color: #0b1849;
+  border-radius: 6px;
+}
+
+.skipLink:focus {
+  left: 12px;
+  top: 12px;
+}

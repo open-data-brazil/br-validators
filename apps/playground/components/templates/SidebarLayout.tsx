@@ -28,6 +28,9 @@ export function SidebarLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className={styles.shell}>
+      <a className={styles.skipLink} href="#main-content">
+        {messages.actions.skipToContent}
+      </a>
       <header className={styles.header}>
         <div className={styles.headerLeft}>
           <Button
@@ -97,7 +100,7 @@ export function SidebarLayout({ children }: { children: React.ReactNode }) {
         ) : null}
 
         <div className={styles.content}>
-          <div className={styles.pageContent}>
+          <div id="main-content" tabIndex={-1} className={styles.pageContent}>
             <PlaygroundContent />
             <div hidden aria-hidden="true">
               {children}

@@ -148,7 +148,7 @@ export const DOCUMENT_META: Record<DocumentSlug, DocumentMeta> = {
   },
   rg: {
     title: 'RG Validator',
-    description: 'Per-UF identity card · UF required (phase 1: SP, RJ, MG, PR, RS, SC)',
+    description: 'Per-UF identity card · UF required (27 UFs; DV where officially published)',
     defaultInput: RG_SP_GOLDEN_MASKED,
     inputLabel: 'Input',
     cliSlug: 'rg',

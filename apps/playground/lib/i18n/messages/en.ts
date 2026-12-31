@@ -399,7 +399,7 @@ export const en = {
     },
     rg: {
       title: 'RG Validator',
-      description: 'Per-UF identity card · UF required (phase 1: SP, RJ, MG, PR, RS, SC)',
+      description: 'Per-UF identity card · UF required (27 UFs; DV where officially published)',
       inputLabel: 'Input',
     },
     'nfe-chave': { title: 'NF-e key Validator', description: '44-digit NF-e access key · modulo 11', inputLabel: 'Access key' },
@@ -420,6 +420,7 @@ export const en = {
     generate: 'Generate',
   },
   actions: {
+    skipToContent: 'Skip to main content',
     generateValid: 'Generate valid data',
     generateValidFormatted: 'Generate valid formatted data',
     copy: 'Copy',

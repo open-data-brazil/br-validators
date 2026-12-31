@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Optional online CEP adapter (`@br-validators/core/cep-online`) with ViaCEP-compatible normalization, timeout, retries, in-memory TTL cache and shared contract in `docs/ONLINE-LOOKUP-CONTRACT.md`.
+- Shared JSON contract documentation (`docs/JSON-CONTRACT.md`) and v2 deprecation-policy test enforcing `@deprecated` annotations against `MIGRATION.md`.
+- Coverage-gap reporting now accounts for the full MUNIC/IBGE fallback: all 5,571 IBGE municipalities are covered by the lookup cascade (500 primary + 5,071 fallback); tests assert full municipality coverage.
+- Playground document workspaces now hydrate/sync `input`, `uf`, `tab` and `format` through the URL, plus skip-to-content link and `aria-live` result status updates.
 - Shared validation battery (`tools/battery/cases.json`, 253 cases, `pnpm test:battery`) executed in CI alongside the Rust port.
 - Deterministic randomized robustness test covering all validators and platform APIs.
 - README quick-start examples covered by an executable test suite.
@@ -24,6 +28,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - `pnpm verify` now runs the shared validation battery after building `@br-validators/core`.
+- Split CEP/telefone validation modules from their data lookups, cutting `generate`, `mask`, `batch`, `compare`, `diff`, `sanitize` and `detect` subpath bundles by about 90% (gzip); bundle budgets refreshed.
+- CLI help descriptions for `rg` and `ie` now list all 27 UFs; `MIGRATION.md` deprecation table lists all legacy getter names.
 
 ## [1.10.1-data.91] - 2026-12-31
 
