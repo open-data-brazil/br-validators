@@ -35,3 +35,16 @@ test('sidebar navigates from home to PIX', async ({ page }) => {
   await expect(page).toHaveURL(/\/pix$/);
   await expect(page.getByRole('heading', { name: 'PIX key Validator' })).toBeVisible();
 });
+
+test('CPF workspace hydrates shareable URL state', async ({ page }) => {
+  await page.goto('/cpf?input=12345678909&uf=SP&tab=format');
+  await expect(page.getByLabel('Input')).toHaveValue('12345678909');
+  await expect(page).toHaveURL(/\/cpf\?input=12345678909&uf=SP&tab=format$/);
+});
+
+test('CPF workspace persists edited state to the URL', async ({ page }) => {
+  await page.goto('/cpf');
+  const input = page.getByLabel('Input');
+  await input.fill('123.456.789-09');
+  await expect(page).toHaveURL(/\/cpf\?input=123\.456\.789-09&uf=SP&tab=validate$/);
+});

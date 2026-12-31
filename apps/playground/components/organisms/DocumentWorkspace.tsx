@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
 import { validatePixKey, type UfCode } from '@br-validators/core';
 import {
@@ -23,6 +24,7 @@ import { FixesList } from '@/components/molecules/FixesList';
 import { GenerateParamFields } from '@/components/molecules/GenerateParamFields';
 import { QrCodePanel } from '@/components/organisms/QrCodePanel';
 import { useI18n } from '@/components/providers/I18nProvider';
+import { usePlaygroundPath } from '@/components/providers/PlaygroundRouterProvider';
 import { useClipboard } from '@/hooks/useClipboard';
 import { CAPABILITIES, enabledTabs, type ActionTab } from '@/lib/capabilities';
 import { buildCliCommand, computeDocumentResults } from '@/lib/document-results';
@@ -96,37 +98,78 @@ export function DocumentWorkspace({ slug, renderAfter }: Props) {
     capabilities.generateFormats?.[0],
   );
   const [hydratedFromUrl, setHydratedFromUrl] = useState(false);
+  const pathname = usePathname();
+  const routePath = usePlaygroundPath();
+  const pathReady = pathname === routePath;
+  const initialUrlStateRef = useRef<{
+    input: string;
+    uf: UfCode;
+    tab: ActionTab;
+    format: string | undefined;
+  } | null>(null);
+  const didPersistUrlRef = useRef(false);
 
   useEffect(() => {
     const state = readWorkspaceUrlState(window.location.search);
+    const fallbackInput = initialWorkspaceInput(slug, 'SP', capabilities.generateFormats?.[0]);
+    let nextInput = fallbackInput;
+    let nextUf: UfCode = 'SP';
+    let nextTab: ActionTab = tabs[0] ?? 'validate';
+    let nextFormat = capabilities.generateFormats?.[0];
     if (state.input !== undefined) {
-      setInput(state.input);
+      nextInput = state.input;
     }
     if (state.uf !== undefined && /^[A-Z]{2}$/.test(state.uf)) {
-      setUf(state.uf as UfCode);
+      nextUf = state.uf as UfCode;
     }
     if (state.tab !== undefined && tabs.includes(state.tab as ActionTab)) {
-      setActiveTab(state.tab as ActionTab);
+      nextTab = state.tab as ActionTab;
     }
     if (state.format !== undefined && capabilities.generateFormats?.includes(state.format)) {
-      setGenerateFormat(state.format);
+      nextFormat = state.format;
     }
+    setInput(nextInput);
+    setUf(nextUf);
+    setActiveTab(nextTab);
+    setGenerateFormat(nextFormat);
+    initialUrlStateRef.current = {
+      input: nextInput,
+      uf: nextUf,
+      tab: nextTab,
+      format: nextFormat,
+    };
+    didPersistUrlRef.current = false;
     setHydratedFromUrl(true);
     // Only hydrate once per mounted workspace route.
   }, [slug]);
 
   useEffect(() => {
-    if (!hydratedFromUrl) {
+    if (!hydratedFromUrl || !pathReady) {
       return;
     }
+    const initial = initialUrlStateRef.current;
+    const matchesInitial =
+      initial !== null &&
+      input === initial.input &&
+      uf === initial.uf &&
+      activeTab === initial.tab &&
+      generateFormat === initial.format;
+    if (matchesInitial) {
+      if (!didPersistUrlRef.current) {
+        return;
+      }
+      window.history.replaceState(null, '', pathname);
+      return;
+    }
+    didPersistUrlRef.current = true;
     const search = buildWorkspaceSearch({
       input,
       uf,
       tab: activeTab,
       format: generateFormat,
     });
-    window.history.replaceState(null, '', `${window.location.pathname}${search}`);
-  }, [hydratedFromUrl, input, uf, activeTab, generateFormat]);
+    window.history.replaceState(null, '', `${pathname}${search}`);
+  }, [hydratedFromUrl, pathReady, pathname, input, uf, activeTab, generateFormat]);
 
   const ufRef = useRef(uf);
   const generateFormatRef = useRef(generateFormat);
