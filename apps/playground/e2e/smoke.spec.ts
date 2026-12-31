@@ -48,3 +48,27 @@ test('CPF workspace persists edited state to the URL', async ({ page }) => {
   await input.fill('123.456.789-09');
   await expect(page).toHaveURL(/\/cpf\?input=123\.456\.789-09&uf=SP&tab=validate$/);
 });
+
+test('CEP workspace online lookup uses ViaCEP adapter', async ({ page }) => {
+  await page.route('https://viacep.com.br/ws/01001000/json/', async (route) => {
+    await route.fulfill({
+      status: 200,
+      headers: { 'content-type': 'application/json', 'access-control-allow-origin': '*' },
+      body: JSON.stringify({
+        cep: '01001-000',
+        logradouro: 'Praça da Sé',
+        complemento: 'lado ímpar',
+        bairro: 'Sé',
+        localidade: 'São Paulo',
+        uf: 'SP',
+        ibge: '3550308',
+        ddd: '11',
+      }),
+    });
+  });
+  await page.goto('/cep?input=01001-000&uf=SP&tab=validate');
+  await expect(page.getByLabel('Input')).toHaveValue('01001-000');
+  await page.getByRole('button', { name: 'Look up address online' }).click();
+  await expect(page.getByText('Praça da Sé')).toBeVisible();
+  await expect(page.getByText('São Paulo / SP')).toBeVisible();
+});

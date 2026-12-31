@@ -639,4 +639,19 @@ export const pt = {
     copyPayload: 'Copiar BR Code',
     copyImage: 'Copiar imagem',
   },
+  cepOnline: {
+    title: 'Consulta online de CEP',
+    hint: 'Consulta opcional compatível com ViaCEP, com timeout, retentativa e cache. Apenas o CEP de 8 dígitos é enviado ao provedor.',
+    button: 'Buscar endereço online',
+    loading: 'Consultando…',
+    cached: 'em cache',
+    failed: 'Falha na consulta de CEP',
+    street: 'Logradouro',
+    complement: 'Complemento',
+    district: 'Bairro',
+    city: 'Cidade / UF',
+    ibge: 'IBGE',
+    ddd: 'DDD',
+  },
+
 };

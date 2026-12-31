@@ -380,7 +380,7 @@ export const en = {
   documents: {
     cpf: { title: 'CPF Validator', description: 'Numeric only · RFB modulo 11 (UC-001)', inputLabel: 'Input' },
     cnpj: { title: 'CNPJ Validator', description: 'Numeric + alphanumeric · RFB modulo 11 (Q14)', inputLabel: 'Input' },
-    cep: { title: 'CEP Validator', description: '8-digit format only · no check digit · no lookup', inputLabel: 'Input' },
+    cep: { title: 'CEP Validator', description: '8-digit format only · no check digit · optional online lookup', inputLabel: 'Input' },
     telefone: { title: 'Phone Validator', description: 'Anatel DDD · landline (8) or mobile (9)', inputLabel: 'Input' },
     placa: { title: 'License plate Validator', description: 'Legacy + Mercosul · CONTRAN patterns', inputLabel: 'Input' },
     pis: { title: 'PIS/PASEP Validator', description: 'Numeric only · modulo 11 (UC-006)', inputLabel: 'Input' },
@@ -639,6 +639,21 @@ export const en = {
     copyPayload: 'Copy BR Code',
     copyImage: 'Copy image',
   },
+  cepOnline: {
+    title: 'Online CEP lookup',
+    hint: 'Optional ViaCEP-compatible lookup with timeout, retry and cache. Only the 8-digit CEP is sent to the provider.',
+    button: 'Look up address online',
+    loading: 'Looking up…',
+    cached: 'cached',
+    failed: 'CEP lookup failed',
+    street: 'Street',
+    complement: 'Complement',
+    district: 'District',
+    city: 'City / State',
+    ibge: 'IBGE',
+    ddd: 'DDD',
+  },
+
 } as const;
 
 export type Messages = typeof en;

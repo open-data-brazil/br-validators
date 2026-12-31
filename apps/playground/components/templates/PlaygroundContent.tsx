@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState, Suspense } from 'react';
 import { DocumentWorkspace } from '@/components/organisms/DocumentWorkspace';
 import { HomePage } from '@/components/organisms/HomePage';
+import { CepWorkspace } from '@/components/organisms/CepWorkspace';
 import { PixWorkspace } from '@/components/organisms/PixWorkspace';
 import { PlatformDetect } from '@/components/organisms/PlatformDetect';
 import { PlatformCompare } from '@/components/organisms/PlatformCompare';
@@ -27,6 +28,9 @@ import styles from './templates.module.css';
 function DocumentPane({ slug }: { slug: DocumentSlug }) {
   if (slug === 'pix') {
     return <PixWorkspace />;
+  }
+  if (slug === 'cep') {
+    return <CepWorkspace />;
   }
   return <DocumentWorkspace slug={slug} />;
 }

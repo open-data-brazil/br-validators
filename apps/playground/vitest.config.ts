@@ -14,6 +14,7 @@ const coreSubpaths = [
   'brcode',
   'cartao-credito',
   'cep',
+  'cep-online',
   'cbo',
   'cest',
   'cfop',
