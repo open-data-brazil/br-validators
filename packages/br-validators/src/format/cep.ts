@@ -1,5 +1,5 @@
 import { applyCepMask } from '../core/cep/mask.js';
-import { validateCep } from '../core/cep/index.js';
+import { validateCep } from '../core/cep/validate.js';
 import type { FormatResult } from '../types/validation-result.js';
 
 export function formatCep(input: string): FormatResult {

@@ -1,5 +1,5 @@
 import { applyTelefoneMask } from '../core/telefone/mask.js';
-import { validateTelefone } from '../core/telefone/index.js';
+import { validateTelefone } from '../core/telefone/validate.js';
 import type { FormatResult } from '../types/validation-result.js';
 
 export function formatTelefone(input: string): FormatResult {

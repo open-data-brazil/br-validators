@@ -1,6 +1,6 @@
 {
-  "measuredAt": "2026-06-27T15:56:16.147Z",
-  "coreVersion": "1.9.0",
+  "measuredAt": "2026-12-31T12:47:17.901Z",
+  "coreVersion": "1.10.1-data.91",
   "packageName": "@br-validators/core",
   "toolchain": {
     "esbuild": "0.25.12"
@@ -9,148 +9,155 @@
     {
       "exportKey": ".",
       "importPath": "@br-validators/core",
-      "rawBytes": 3189577,
-      "gzipBytes": 251332,
+      "rawBytes": 3189684,
+      "gzipBytes": 251191,
       "notes": "full barrel (all subpaths)"
-    },
-    {
-      "exportKey": "./generate",
-      "importPath": "@br-validators/core/generate",
-      "rawBytes": 3068907,
-      "gzipBytes": 228921,
-      "notes": "platform utilities"
-    },
-    {
-      "exportKey": "./batch",
-      "importPath": "@br-validators/core/batch",
-      "rawBytes": 3073357,
-      "gzipBytes": 226757,
-      "notes": "platform utilities"
-    },
-    {
-      "exportKey": "./diff",
-      "importPath": "@br-validators/core/diff",
-      "rawBytes": 3075673,
-      "gzipBytes": 226612,
-      "notes": "platform utilities"
-    },
-    {
-      "exportKey": "./compare",
-      "importPath": "@br-validators/core/compare",
-      "rawBytes": 3073943,
-      "gzipBytes": 226223,
-      "notes": "platform utilities"
-    },
-    {
-      "exportKey": "./mask",
-      "importPath": "@br-validators/core/mask",
-      "rawBytes": 3065845,
-      "gzipBytes": 225365,
-      "notes": "platform utilities"
-    },
-    {
-      "exportKey": "./sanitize",
-      "importPath": "@br-validators/core/sanitize",
-      "rawBytes": 3067397,
-      "gzipBytes": 224669,
-      "notes": "platform utilities"
-    },
-    {
-      "exportKey": "./detect",
-      "importPath": "@br-validators/core/detect",
-      "rawBytes": 3048223,
-      "gzipBytes": 224021,
-      "notes": "platform utilities"
     },
     {
       "exportKey": "./cep",
       "importPath": "@br-validators/core/cep",
-      "rawBytes": 2397007,
-      "gzipBytes": 165721,
+      "rawBytes": 2397057,
+      "gzipBytes": 165843,
       "notes": "validator only"
     },
     {
       "exportKey": "./ncm",
       "importPath": "@br-validators/core/ncm",
-      "rawBytes": 936596,
-      "gzipBytes": 145632,
+      "rawBytes": 936820,
+      "gzipBytes": 145710,
+      "notes": "includes embed"
+    },
+    {
+      "exportKey": "./iss-municipal",
+      "importPath": "@br-validators/core/iss-municipal",
+      "rawBytes": 1250643,
+      "gzipBytes": 130036,
       "notes": "includes embed"
     },
     {
       "exportKey": "./anp-combustiveis",
       "importPath": "@br-validators/core/anp-combustiveis",
-      "rawBytes": 917071,
-      "gzipBytes": 93722,
+      "rawBytes": 891731,
+      "gzipBytes": 90990,
       "notes": "includes embed"
     },
     {
       "exportKey": "./tse-municipios",
       "importPath": "@br-validators/core/tse-municipios",
-      "rawBytes": 557230,
-      "gzipBytes": 86964,
+      "rawBytes": 551552,
+      "gzipBytes": 87332,
       "notes": "includes embed"
     },
     {
       "exportKey": "./ibge",
       "importPath": "@br-validators/core/ibge",
-      "rawBytes": 402007,
-      "gzipBytes": 61917,
+      "rawBytes": 402062,
+      "gzipBytes": 61855,
       "notes": "includes embed"
     },
     {
       "exportKey": "./telefone",
       "importPath": "@br-validators/core/telefone",
-      "rawBytes": 550145,
-      "gzipBytes": 40217,
+      "rawBytes": 550205,
+      "gzipBytes": 40246,
       "notes": "validator only"
-    },
-    {
-      "exportKey": "./cbo",
-      "importPath": "@br-validators/core/cbo",
-      "rawBytes": 236821,
-      "gzipBytes": 37046,
-      "notes": "includes embed"
     },
     {
       "exportKey": "./portos",
       "importPath": "@br-validators/core/portos",
-      "rawBytes": 287577,
-      "gzipBytes": 36922,
+      "rawBytes": 288040,
+      "gzipBytes": 38221,
+      "notes": "includes embed"
+    },
+    {
+      "exportKey": "./cbo",
+      "importPath": "@br-validators/core/cbo",
+      "rawBytes": 230327,
+      "gzipBytes": 37052,
       "notes": "includes embed"
     },
     {
       "exportKey": "./cest",
       "importPath": "@br-validators/core/cest",
-      "rawBytes": 251264,
-      "gzipBytes": 36491,
+      "rawBytes": 251363,
+      "gzipBytes": 36539,
       "notes": "includes embed"
     },
     {
       "exportKey": "./cnaes",
       "importPath": "@br-validators/core/cnaes",
       "rawBytes": 151304,
-      "gzipBytes": 25017,
+      "gzipBytes": 25019,
       "notes": "includes embed"
+    },
+    {
+      "exportKey": "./generate",
+      "importPath": "@br-validators/core/generate",
+      "rawBytes": 133943,
+      "gzipBytes": 24965,
+      "notes": "platform utilities"
+    },
+    {
+      "exportKey": "./diff",
+      "importPath": "@br-validators/core/diff",
+      "rawBytes": 140711,
+      "gzipBytes": 23612,
+      "notes": "platform utilities"
     },
     {
       "exportKey": "./ptax",
       "importPath": "@br-validators/core/ptax",
-      "rawBytes": 219351,
-      "gzipBytes": 22963,
+      "rawBytes": 216735,
+      "gzipBytes": 23291,
       "notes": "includes embed"
+    },
+    {
+      "exportKey": "./compare",
+      "importPath": "@br-validators/core/compare",
+      "rawBytes": 138981,
+      "gzipBytes": 23223,
+      "notes": "platform utilities"
+    },
+    {
+      "exportKey": "./batch",
+      "importPath": "@br-validators/core/batch",
+      "rawBytes": 138394,
+      "gzipBytes": 23043,
+      "notes": "platform utilities"
+    },
+    {
+      "exportKey": "./sanitize",
+      "importPath": "@br-validators/core/sanitize",
+      "rawBytes": 132435,
+      "gzipBytes": 21615,
+      "notes": "platform utilities"
+    },
+    {
+      "exportKey": "./mask",
+      "importPath": "@br-validators/core/mask",
+      "rawBytes": 130881,
+      "gzipBytes": 21116,
+      "notes": "platform utilities"
+    },
+    {
+      "exportKey": "./detect",
+      "importPath": "@br-validators/core/detect",
+      "rawBytes": 113260,
+      "gzipBytes": 20009,
+      "notes": "platform utilities"
     },
     {
       "exportKey": "./pncp-reference",
       "importPath": "@br-validators/core/pncp-reference",
-      "rawBytes": 83848,
-      "gzipBytes": 17747,
+      "rawBytes": 93998,
+      "gzipBytes": 19870,
       "notes": "includes embed"
     },
     {
       "exportKey": "./nbs",
       "importPath": "@br-validators/core/nbs",
       "rawBytes": 125610,
-      "gzipBytes": 16827,
+      "gzipBytes": 16830,
       "notes": "includes embed"
     },
     {
@@ -163,8 +170,8 @@
     {
       "exportKey": "./bancos",
       "importPath": "@br-validators/core/bancos",
-      "rawBytes": 87643,
-      "gzipBytes": 14979,
+      "rawBytes": 86744,
+      "gzipBytes": 14688,
       "notes": "includes embed"
     },
     {
@@ -175,17 +182,10 @@
       "notes": "includes embed"
     },
     {
-      "exportKey": "./iss-municipal",
-      "importPath": "@br-validators/core/iss-municipal",
-      "rawBytes": 137786,
-      "gzipBytes": 12352,
-      "notes": "includes embed"
-    },
-    {
       "exportKey": "./cfop",
       "importPath": "@br-validators/core/cfop",
-      "rawBytes": 102702,
-      "gzipBytes": 9600,
+      "rawBytes": 102808,
+      "gzipBytes": 9647,
       "notes": "includes embed"
     },
     {
@@ -198,8 +198,8 @@
     {
       "exportKey": "./data-catalog",
       "importPath": "@br-validators/core/data-catalog",
-      "rawBytes": 31699,
-      "gzipBytes": 6620,
+      "rawBytes": 32221,
+      "gzipBytes": 6812,
       "notes": "includes embed"
     },
     {
@@ -212,50 +212,50 @@
     {
       "exportKey": "./brcode",
       "importPath": "@br-validators/core/brcode",
-      "rawBytes": 24218,
-      "gzipBytes": 5788,
+      "rawBytes": 24216,
+      "gzipBytes": 5781,
       "notes": "validator only"
     },
     {
       "exportKey": "./rg",
       "importPath": "@br-validators/core/rg",
       "rawBytes": 35412,
-      "gzipBytes": 5620,
+      "gzipBytes": 5619,
       "notes": "validator only"
     },
     {
       "exportKey": "./boleto",
       "importPath": "@br-validators/core/boleto",
       "rawBytes": 23195,
-      "gzipBytes": 4875,
+      "gzipBytes": 4874,
       "notes": "validator only"
     },
     {
       "exportKey": "./paises-bacen",
       "importPath": "@br-validators/core/paises-bacen",
       "rawBytes": 18066,
-      "gzipBytes": 4478,
+      "gzipBytes": 4482,
       "notes": "includes embed"
     },
     {
       "exportKey": "./moedas",
       "importPath": "@br-validators/core/moedas",
       "rawBytes": 19599,
-      "gzipBytes": 4191,
+      "gzipBytes": 4193,
       "notes": "includes embed"
     },
     {
       "exportKey": "./pix",
       "importPath": "@br-validators/core/pix",
-      "rawBytes": 17987,
-      "gzipBytes": 4026,
+      "rawBytes": 17985,
+      "gzipBytes": 4015,
       "notes": "validator only"
     },
     {
       "exportKey": "./selic",
       "importPath": "@br-validators/core/selic",
-      "rawBytes": 15837,
-      "gzipBytes": 3927,
+      "rawBytes": 15886,
+      "gzipBytes": 3903,
       "notes": "includes embed"
     },
     {
@@ -269,7 +269,7 @@
       "exportKey": "./natureza-juridica",
       "importPath": "@br-validators/core/natureza-juridica",
       "rawBytes": 12468,
-      "gzipBytes": 3017,
+      "gzipBytes": 3018,
       "notes": "includes embed"
     },
     {
@@ -283,14 +283,14 @@
       "exportKey": "./cnpj-motivos",
       "importPath": "@br-validators/core/cnpj-motivos",
       "rawBytes": 10047,
-      "gzipBytes": 2831,
+      "gzipBytes": 2832,
       "notes": "includes embed"
     },
     {
       "exportKey": "./titulo-eleitor",
       "importPath": "@br-validators/core/titulo-eleitor",
       "rawBytes": 10750,
-      "gzipBytes": 2801,
+      "gzipBytes": 2799,
       "notes": "validator only"
     },
     {
@@ -310,9 +310,16 @@
     {
       "exportKey": "./ibpt",
       "importPath": "@br-validators/core/ibpt",
-      "rawBytes": 9421,
-      "gzipBytes": 2323,
+      "rawBytes": 9614,
+      "gzipBytes": 2390,
       "notes": "includes embed"
+    },
+    {
+      "exportKey": "./cep-online",
+      "importPath": "@br-validators/core/cep-online",
+      "rawBytes": 7145,
+      "gzipBytes": 2333,
+      "notes": "validator only"
     },
     {
       "exportKey": "./processo-judicial",
@@ -374,14 +381,14 @@
       "exportKey": "./cnh",
       "importPath": "@br-validators/core/cnh",
       "rawBytes": 4852,
-      "gzipBytes": 1722,
+      "gzipBytes": 1721,
       "notes": "validator only"
     },
     {
       "exportKey": "./transparencia-snapshots",
       "importPath": "@br-validators/core/transparencia-snapshots",
       "rawBytes": 6069,
-      "gzipBytes": 1704,
+      "gzipBytes": 1707,
       "notes": "includes embed"
     },
     {
@@ -395,7 +402,7 @@
       "exportKey": "./renavam",
       "importPath": "@br-validators/core/renavam",
       "rawBytes": 4652,
-      "gzipBytes": 1621,
+      "gzipBytes": 1619,
       "notes": "validator only"
     },
     {
@@ -423,7 +430,7 @@
       "exportKey": "./incoterms",
       "importPath": "@br-validators/core/incoterms",
       "rawBytes": 4440,
-      "gzipBytes": 1481,
+      "gzipBytes": 1483,
       "notes": "includes embed"
     },
     {

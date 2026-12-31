@@ -7,7 +7,7 @@ import { validateBoleto } from '../core/boleto/index.js';
 import { validateBrCode } from '../core/brcode/index.js';
 import { validateCartaoCredito } from '../core/cartao-credito/index.js';
 import { validateEan } from '../core/ean/index.js';
-import { validateCep } from '../core/cep/index.js';
+import { validateCep } from '../core/cep/validate.js';
 import { validateCnh } from '../core/cnh/index.js';
 import { validateCnpj } from '../core/cnpj/index.js';
 import { validateCpf } from '../core/cpf/index.js';
@@ -18,7 +18,7 @@ import { validateNfeChave } from '../core/nfe-chave/index.js';
 import { validatePisPasep } from '../core/pis-pasep/index.js';
 import { validatePlaca } from '../core/placa/index.js';
 import { validatePixKey } from '../core/pix/index.js';
-import { validateTelefone } from '../core/telefone/index.js';
+import { validateTelefone } from '../core/telefone/validate.js';
 import { validateProcessoJudicial } from '../core/processo-judicial/index.js';
 import { validateTituloEleitor } from '../core/titulo-eleitor/index.js';
 import {

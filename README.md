@@ -215,6 +215,21 @@ Core library ships **`buildStaticPixBrCode`**, **`validateBrCode` / `parseBrCode
 
 Official sources per type: [docs/OFFICIAL-SOURCES.md](docs/OFFICIAL-SOURCES.md)
 
+### Online CEP lookup (optional adapter)
+
+`@br-validators/core/cep-online` provides a fetch-based ViaCEP-compatible adapter with
+timeout, retries, in-memory cache and normalized records. It is opt-in and never throws:
+
+```typescript
+import { lookupCepOnline } from '@br-validators/core/cep-online';
+
+const result = await lookupCepOnline('01001-000');
+// { ok: true, value: { cep: '01001000', city: 'São Paulo', state: 'SP', cached: false, ... } }
+```
+
+See [`docs/ONLINE-LOOKUP-CONTRACT.md`](docs/ONLINE-LOOKUP-CONTRACT.md) for the shared
+request/response/error contract also honored by the Rust crate.
+
 ### Reference data (offline lookup)
 
 Government classification tables embedded in the library — **zero runtime fetch**, tree-shakeable subpaths, **daily** freshness (ANP LPC **weekly**).
@@ -245,7 +260,7 @@ Government classification tables embedded in the library — **zero runtime fetc
 | IRPF progressive brackets | `@br-validators/core/irpf` | `irpf tabela` · `irpf calc` | `/data/payroll` | `getIrpfTabelaProgressiva`, `calcularIrpfMensal` | [RFB IRPF tables](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas) |
 | INSS contribution brackets | `@br-validators/core/inss` | `inss tabela` · `inss calc` | `/data/payroll` | `getInssTabelaContribuicao`, `calcularInssMensal` | [INSS contribution rates](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabelas-de-contribuicao) |
 | Bacen SELIC meta | `@br-validators/core/selic` | `selic` | `/data/finance` | `getSelicMeta`, `getSelicMetaPorData` | [Bacen SGS série 432](https://www3.bcb.gov.br/sgspub/localizarseries/localizarSeries.do?method=prepararTelaLocalizarSeries) |
-| ISS municipal rates (top 500 PIB) | `@br-validators/core/iss-municipal` | `iss-municipal lookup` · `list` · `search [--uf]` | `/data/fiscal` | `getIssMunicipalPorIbge` — check `fonte` + `warning` (**473/500** `estimativa`) | [IBGE SIDRA PIB 5938](https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37/p/2022) |
+| ISS municipal rates (500 primary + 5,071 MUNIC/IBGE fallback) | `@br-validators/core/iss-municipal` | `iss-municipal lookup` · `list` · `search [--uf]` | `/data/fiscal` | `lookupIssMunicipalPorIbge` / `getIssMunicipalPorIbge` — check `fonte` + `warning` (450 verified official, 50 primary `estimativa`, 5,071 `munic-ibge`) | [IBGE SIDRA PIB 5938](https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37/p/2022) |
 | ICC Incoterms 2020 | `@br-validators/core/incoterms` | `incoterms lookup` | `/data/trade` | `getIncotermPorCodigo`, `getIncoterms` | [ICC Incoterms rules](https://iccwbo.org/resources-for-business/incoterms-rules/) |
 | CBO 2002 occupations | `@br-validators/core/cbo` | `cbo lookup` · `cbo search` | `/data/fiscal` | `getCboPorCodigo`, `searchCbo` | [MTE CBO CSV](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads/cbo2002-ocupacao.csv) |
 | CEP prefix lookup | `@br-validators/core/cep` | `cep faixa` | — | `getCepFaixaInfo`, `getCepFaixas` | [IBGE CNEFE 2022](https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html) |
@@ -355,7 +370,7 @@ BR Validators is **100% MIT open source**. We need community help to close cover
 
 | Area | Gap | How to help |
 |------|-----|-------------|
-| **ISS municipal rates** | ~5.070 municipalities not in embed; 473 estimation-only rows | Issue template [`iss-municipal-contribution`](.github/ISSUE_TEMPLATE/iss-municipal-contribution.yml) · [docs/COVERAGE-GAPS.md](docs/COVERAGE-GAPS.md) |
+| **ISS municipal official rates** | 5,071 MUNIC/IBGE fallback rows + 50 estimation-only rows need verified municipal legislation (lookup cascade already covers 5,571/5,571) | Issue template [`iss-municipal-contribution`](.github/ISSUE_TEMPLATE/iss-municipal-contribution.yml) · [docs/COVERAGE-GAPS.md](docs/COVERAGE-GAPS.md) |
 | **RG check digits** | 24 UFs format-only (no published official DV) | Issue template [`rg-dv-upgrade`](.github/ISSUE_TEMPLATE/rg-dv-upgrade.yml) · [RG contributor guide](docs/community/RG-CONTRIBUTOR-GUIDE.md) |
 | **Data sources** | Endpoint moves / fetch failures | Issue template [`data_source`](.github/ISSUE_TEMPLATE/data_source.yml) · [CRITICAL-ALERTS.md](data/refresh-reports/CRITICAL-ALERTS.md) |
 
@@ -374,6 +389,8 @@ Regenerate gap lists after ISS/IBGE updates: `pnpm generate:coverage-gaps`
 | [docs/LIBRARY-API.md](docs/LIBRARY-API.md) | Public API contract |
 | [docs/OFFICIAL-SOURCES.md](docs/OFFICIAL-SOURCES.md) | RFB, Bacen, CONTRAN, SEFAZ sources |
 | [docs/ERROR-CODES.md](docs/ERROR-CODES.md) | Stable error code catalog shared with the Rust port |
+| [docs/JSON-CONTRACT.md](docs/JSON-CONTRACT.md) | Shared JSON wire contract and compatibility checks |
+| [docs/ONLINE-LOOKUP-CONTRACT.md](docs/ONLINE-LOOKUP-CONTRACT.md) | Online CEP adapter contract (TS + Rust) |
 | [apps/docs/](apps/docs/) | VitePress site — [docs.br-validators.dev](https://docs.br-validators.dev/) (API synced from `LIBRARY-API.md`) |
 | [docs/community/RG-GOOD-FIRST-ISSUES.md](docs/community/RG-GOOD-FIRST-ISSUES.md) | RG 27/27 UFs shipped — DV algorithm upgrades (`good first issue`) |
 | [docs/COVERAGE-GAPS.md](docs/COVERAGE-GAPS.md) | Municipalities without ISS embed / official municipal rate; RG DV gaps |
@@ -408,11 +425,11 @@ See [docs/COVERAGE-GAPS.md](docs/COVERAGE-GAPS.md) for the full index (machine-r
 
 | Gap | Status |
 |-----|--------|
-| ISS municipal — 5.071 municipalities not embedded | [Help wanted](#help-wanted--contribute) — cite municipal legislation |
-| ISS municipal — 473 estimation-only rows | Same — replace LC 116 band with verified `leiUrl` |
+| ISS municipal — lookup coverage | **5,571/5,571** IBGE municipalities resolve via the 500-row primary embed → MUNIC/IBGE fallback → LC 116 band cascade |
+| ISS municipal — verified official rates | **450** municipalities with verified official rates; **5,071** MUNIC/IBGE fallback rows + **50** primary estimation-only rows still need municipal legislation citations — [Help wanted](#help-wanted--contribute) |
 | RG DV — 24 UFs format-only | [RG contributor guide](docs/community/RG-CONTRIBUTOR-GUIDE.md) |
 | Alphanumeric CPF | Blocked — RFB spec not published |
-| `@br-validators/adapters-correios` | Planned — CEP HTTP lookup |
+| Online CEP lookup | Implemented as opt-in `@br-validators/core/cep-online` (ViaCEP-compatible) — see [`docs/ONLINE-LOOKUP-CONTRACT.md`](docs/ONLINE-LOOKUP-CONTRACT.md) |
 
 ---
 

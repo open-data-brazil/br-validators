@@ -11,6 +11,7 @@
     "./cartao-credito",
     "./cbo",
     "./cep",
+    "./cep-online",
     "./cest",
     "./cfop",
     "./cnaes",

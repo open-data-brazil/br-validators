@@ -325,6 +325,10 @@
     "./lookup": {
       "types": "./dist/lookup.d.ts",
       "import": "./dist/lookup.js"
+    },
+    "./cep-online": {
+      "types": "./dist/cep-online.d.ts",
+      "import": "./dist/cep-online.js"
     }
   },
   "files": [
@@ -344,5 +348,6 @@
     "tsup": "^8.5.0",
     "typescript": "^5.8.3",
     "vitest": "^3.2.4"
-  }
+  },
+  "sideEffects": false
 }

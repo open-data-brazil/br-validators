@@ -1,8 +1,8 @@
 {
   "budgets": {
     "@br-validators/core": {
-      "gzipBytes": 276971,
-      "rawBytes": 3512642
+      "gzipBytes": 276823,
+      "rawBytes": 3512749
     },
     "@br-validators/core/aeroportos": {
       "gzipBytes": 18716,
@@ -17,16 +17,16 @@
       "rawBytes": 99515
     },
     "@br-validators/core/batch": {
-      "gzipBytes": 249946,
-      "rawBytes": 3384800
+      "gzipBytes": 25860,
+      "rawBytes": 156330
     },
     "@br-validators/core/boleto": {
-      "gzipBytes": 5875,
+      "gzipBytes": 5874,
       "rawBytes": 29611
     },
     "@br-validators/core/brcode": {
-      "gzipBytes": 6879,
-      "rawBytes": 30736
+      "gzipBytes": 6872,
+      "rawBytes": 30734
     },
     "@br-validators/core/cartao-credito": {
       "gzipBytes": 2703,
@@ -37,8 +37,12 @@
       "rawBytes": 257456
     },
     "@br-validators/core/cep": {
-      "gzipBytes": 182806,
-      "rawBytes": 2640804
+      "gzipBytes": 182940,
+      "rawBytes": 2640859
+    },
+    "@br-validators/core/cep-online": {
+      "gzipBytes": 3079,
+      "rawBytes": 11956
     },
     "@br-validators/core/cest": {
       "gzipBytes": 40705,
@@ -53,7 +57,7 @@
       "rawBytes": 170531
     },
     "@br-validators/core/cnh": {
-      "gzipBytes": 2407,
+      "gzipBytes": 2406,
       "rawBytes": 9434
     },
     "@br-validators/core/cnis": {
@@ -69,8 +73,8 @@
       "rawBytes": 15148
     },
     "@br-validators/core/compare": {
-      "gzipBytes": 249352,
-      "rawBytes": 3385445
+      "gzipBytes": 26058,
+      "rawBytes": 156976
     },
     "@br-validators/core/cpf": {
       "gzipBytes": 2201,
@@ -85,16 +89,16 @@
       "rawBytes": 25656
     },
     "@br-validators/core/data-catalog": {
-      "gzipBytes": 8007,
+      "gzipBytes": 8006,
       "rawBytes": 39540
     },
     "@br-validators/core/detect": {
-      "gzipBytes": 246931,
-      "rawBytes": 3357153
+      "gzipBytes": 22522,
+      "rawBytes": 128683
     },
     "@br-validators/core/diff": {
-      "gzipBytes": 249780,
-      "rawBytes": 3387348
+      "gzipBytes": 26486,
+      "rawBytes": 158879
     },
     "@br-validators/core/ean": {
       "gzipBytes": 2204,
@@ -109,8 +113,8 @@
       "rawBytes": 14823
     },
     "@br-validators/core/generate": {
-      "gzipBytes": 252328,
-      "rawBytes": 3379905
+      "gzipBytes": 27974,
+      "rawBytes": 151434
     },
     "@br-validators/core/ibge": {
       "gzipBytes": 68553,
@@ -153,8 +157,8 @@
       "rawBytes": 8391
     },
     "@br-validators/core/mask": {
-      "gzipBytes": 248413,
-      "rawBytes": 3376537
+      "gzipBytes": 23740,
+      "rawBytes": 148066
     },
     "@br-validators/core/moedas": {
       "gzipBytes": 5125,
@@ -189,8 +193,8 @@
       "rawBytes": 8872
     },
     "@br-validators/core/pix": {
-      "gzipBytes": 4941,
-      "rawBytes": 23882
+      "gzipBytes": 4929,
+      "rawBytes": 23880
     },
     "@br-validators/core/placa": {
       "gzipBytes": 2058,
@@ -213,16 +217,16 @@
       "rawBytes": 242505
     },
     "@br-validators/core/renavam": {
-      "gzipBytes": 2296,
+      "gzipBytes": 2293,
       "rawBytes": 9214
     },
     "@br-validators/core/rg": {
-      "gzipBytes": 6695,
+      "gzipBytes": 6693,
       "rawBytes": 43050
     },
     "@br-validators/core/sanitize": {
-      "gzipBytes": 247641,
-      "rawBytes": 3378244
+      "gzipBytes": 24289,
+      "rawBytes": 149775
     },
     "@br-validators/core/selic": {
       "gzipBytes": 4806,
@@ -233,15 +237,15 @@
       "rawBytes": 16249
     },
     "@br-validators/core/telefone": {
-      "gzipBytes": 44750,
-      "rawBytes": 609267
+      "gzipBytes": 44783,
+      "rawBytes": 609322
     },
     "@br-validators/core/titulo-eleitor": {
-      "gzipBytes": 3594,
+      "gzipBytes": 3591,
       "rawBytes": 15922
     },
     "@br-validators/core/transparencia-snapshots": {
-      "gzipBytes": 2389,
+      "gzipBytes": 2390,
       "rawBytes": 10772
     },
     "@br-validators/core/tse-municipios": {
