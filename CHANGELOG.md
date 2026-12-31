@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- CI contract (`docs/CI-CONTRACT.md`, `.githooks/pre-push`, `pnpm verify:ci`, `pnpm hooks:install`) making `test`, `docs`, and `playground smoke` required checks before `main`; E2E now covers URL hydration/editing and the playground navigation race.
+- Documented ISS estimation-only decisions (`docs/ISS-MUNICIPAL-DECISIONS.md`) for Olímpia/SP, Quissamã/RJ, Jundiaí/SP and Guarulhos/SP (issues #33, #34, #36), with coverage-gap links and seed tests.
+- RG scope decision documenting the 24 format-only UFs as intentional until official SSP/IGP DV walkthroughs are published (issue #22).
 - Optional online CEP adapter (`@br-validators/core/cep-online`) with ViaCEP-compatible normalization, timeout, retries, in-memory TTL cache and shared contract in `docs/ONLINE-LOOKUP-CONTRACT.md`.
 - Shared JSON contract documentation (`docs/JSON-CONTRACT.md`) and v2 deprecation-policy test enforcing `@deprecated` annotations against `MIGRATION.md`.
 - Coverage-gap reporting now accounts for the full MUNIC/IBGE fallback: all 5,571 IBGE municipalities are covered by the lookup cascade (500 primary + 5,071 fallback); tests assert full municipality coverage.
@@ -27,6 +30,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Staleness warnings now point to the official Bacen APIs (`Bacen SGS API (series 432)` and `Bacen PTAX API (Olinda)`) instead of unpublished `@br-validators/adapters-*` packages; `PNCP_ADAPTER_PACKAGE`/`TRANSPARENCIA_ADAPTER_PACKAGE` and endpoint registry values now describe unpublished adapters without fake package names; docs/RFCs reworded (issue #35).
+- Documented retired npm registry and legacy `v1.10.0-data.47` tag status in `docs/BRANCHING.md`/`docs/DATA-SOURCE-MAINTENANCE.md`; stale npm-publish docs refreshed (issue #32).
+- ISS coverage-gap report now includes a documented estimation-only decisions section; issues #20/#21 trackers superseded by the full 5,571-municipality lookup cascade report.
+- Playground URL persistence awaits settled Next.js navigation and only writes non-initial state changes, fixing the E2E race where document workspaces rewrote `/` before PIX navigation completed.
 - `pnpm verify` now runs the shared validation battery after building `@br-validators/core`.
 - Split CEP/telefone validation modules from their data lookups, cutting `generate`, `mask`, `batch`, `compare`, `diff`, `sanitize` and `detect` subpath bundles by about 90% (gzip); bundle budgets and README/install-guide size tables refreshed.
 - CLI help descriptions for `rg` and `ie` now list all 27 UFs; `MIGRATION.md` deprecation table lists all legacy getter names.
