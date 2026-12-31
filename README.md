@@ -373,6 +373,7 @@ Regenerate gap lists after ISS/IBGE updates: `pnpm generate:coverage-gaps`
 | [apps/cli/README.md](apps/cli/README.md) | CLI commands |
 | [docs/LIBRARY-API.md](docs/LIBRARY-API.md) | Public API contract |
 | [docs/OFFICIAL-SOURCES.md](docs/OFFICIAL-SOURCES.md) | RFB, Bacen, CONTRAN, SEFAZ sources |
+| [docs/ERROR-CODES.md](docs/ERROR-CODES.md) | Stable error code catalog shared with the Rust port |
 | [apps/docs/](apps/docs/) | VitePress site — [docs.br-validators.dev](https://docs.br-validators.dev/) (API synced from `LIBRARY-API.md`) |
 | [docs/community/RG-GOOD-FIRST-ISSUES.md](docs/community/RG-GOOD-FIRST-ISSUES.md) | RG 27/27 UFs shipped — DV algorithm upgrades (`good first issue`) |
 | [docs/COVERAGE-GAPS.md](docs/COVERAGE-GAPS.md) | Municipalities without ISS embed / official municipal rate; RG DV gaps |
