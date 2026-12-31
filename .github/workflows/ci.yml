@@ -28,6 +28,8 @@ jobs:
           fi
       - run: pnpm --filter @br-validators/core build
       - run: pnpm --filter @br-validators/cli build
+      - name: Shared validation battery
+        run: pnpm test:battery
       - run: pnpm lint
       - name: Check coverage-gap artifacts are fresh
         run: |

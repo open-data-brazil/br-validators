@@ -21,6 +21,7 @@ export default tseslint.config(
       'agent-harness/**',
       'agent-rules/**',
       'apps/playground/next-env.d.ts',
+      'tools/**',
     ],
   },
   eslint.configs.recommended,

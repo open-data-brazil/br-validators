@@ -1,0 +1,3100 @@
+{
+  "cases": [
+    {
+      "id": "cpf-canonico",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cpf",
+      "input": "12345678909",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12345678909"
+      }
+    },
+    {
+      "id": "cpf-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cpf",
+      "input": "123.456.789-09",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12345678909"
+      }
+    },
+    {
+      "id": "cpf-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cpf",
+      "input": "12345678900",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "cpf-repetido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cpf",
+      "input": "11111111111",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "cnpj-numerico",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnpj",
+      "input": "11222333000181",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "11222333000181"
+      }
+    },
+    {
+      "id": "cnpj-numerico-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnpj",
+      "input": "11.222.333/0001-81",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "11222333000181"
+      }
+    },
+    {
+      "id": "cnpj-alfanumerico",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnpj",
+      "input": "12ABC34501DE35",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12ABC34501DE35"
+      }
+    },
+    {
+      "id": "cnpj-alfanumerico-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnpj",
+      "input": "12.ABC.345/01DE-35",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12ABC34501DE35"
+      }
+    },
+    {
+      "id": "cnpj-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnpj",
+      "input": "11222333000182",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "cnpj-repetido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnpj",
+      "input": "00000000000000",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "cnh-valida",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnh",
+      "input": "62472927637",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "62472927637"
+      }
+    },
+    {
+      "id": "cnh-mascarada",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnh",
+      "input": "624.729.276-37",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "62472927637"
+      }
+    },
+    {
+      "id": "cnh-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnh",
+      "input": "46190476839",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "rg-ac",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456",
+      "opts": {
+        "uf": "AC"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456"
+      }
+    },
+    {
+      "id": "rg-al",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "1234567",
+      "opts": {
+        "uf": "AL"
+      },
+      "expect": {
+        "ok": true,
+        "value": "1234567"
+      }
+    },
+    {
+      "id": "rg-am",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "AM"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-ap",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "AP"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-ba",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "1234567800",
+      "opts": {
+        "uf": "BA"
+      },
+      "expect": {
+        "ok": true,
+        "value": "1234567800"
+      }
+    },
+    {
+      "id": "rg-ce",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "CE"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-df",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "1234567",
+      "opts": {
+        "uf": "DF"
+      },
+      "expect": {
+        "ok": true,
+        "value": "1234567"
+      }
+    },
+    {
+      "id": "rg-es",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "ES"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-go",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "GO"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-ma",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "MA"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-mg",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "27998111",
+      "opts": {
+        "uf": "MG"
+      },
+      "expect": {
+        "ok": true,
+        "value": "27998111"
+      }
+    },
+    {
+      "id": "rg-ms",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "MS"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-mt",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "MT"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-pa",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "PA"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-pb",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "PB"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-pe",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "PE"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-pi",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "PI"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-pr",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "12345678",
+      "opts": {
+        "uf": "PR"
+      },
+      "expect": {
+        "ok": true,
+        "value": "12345678"
+      }
+    },
+    {
+      "id": "rg-rj",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "27998111",
+      "opts": {
+        "uf": "RJ"
+      },
+      "expect": {
+        "ok": true,
+        "value": "27998111"
+      }
+    },
+    {
+      "id": "rg-rn",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "RN"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-ro",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "RO"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-rr",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "RR"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-rs",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "1234567890",
+      "opts": {
+        "uf": "RS"
+      },
+      "expect": {
+        "ok": true,
+        "value": "1234567890"
+      }
+    },
+    {
+      "id": "rg-sc",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "SC"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-se",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "SE"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-sp",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "120300011",
+      "opts": {
+        "uf": "SP"
+      },
+      "expect": {
+        "ok": true,
+        "value": "120300011"
+      }
+    },
+    {
+      "id": "rg-to",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "123456789",
+      "opts": {
+        "uf": "TO"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123456789"
+      }
+    },
+    {
+      "id": "rg-sp-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "rg",
+      "input": "120300012",
+      "opts": {
+        "uf": "SP"
+      },
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "pis-valido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "pis-pasep",
+      "input": "10027230888",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "10027230888"
+      }
+    },
+    {
+      "id": "pis-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "pis-pasep",
+      "input": "100.27230.88-8",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "10027230888"
+      }
+    },
+    {
+      "id": "pis-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "pis-pasep",
+      "input": "10027230889",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "cnis-valido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnis",
+      "input": "10027230888",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "10027230888"
+      }
+    },
+    {
+      "id": "cnis-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnis",
+      "input": "100.27230.88-8",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "10027230888"
+      }
+    },
+    {
+      "id": "cnis-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "cnis",
+      "input": "10027230889",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "titulo-valido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "titulo-eleitor",
+      "input": "004356870906",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "004356870906"
+      }
+    },
+    {
+      "id": "titulo-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "titulo-eleitor",
+      "input": "0043 5687 0906",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "004356870906"
+      }
+    },
+    {
+      "id": "titulo-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "titulo-eleitor",
+      "input": "004356870907",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "processo-valido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "processo-judicial",
+      "input": "00001003420089210000",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "00001003420089210000"
+      }
+    },
+    {
+      "id": "processo-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "processo-judicial",
+      "input": "0000100-34.2008.9.21.0000",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "00001003420089210000"
+      }
+    },
+    {
+      "id": "processo-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "processo-judicial",
+      "input": "0000100-15.2008.9.21.0000",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "renavam-valido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "renavam",
+      "input": "63977791104",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "63977791104"
+      }
+    },
+    {
+      "id": "renavam-mascarado",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "renavam",
+      "input": "7217642641-5",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "72176426415"
+      }
+    },
+    {
+      "id": "renavam-dv-invalido",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "renavam",
+      "input": "63977791105",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "placa-legada",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "placa",
+      "input": "ABC1234",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "ABC1234"
+      }
+    },
+    {
+      "id": "placa-legada-mascarada",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "placa",
+      "input": "ABC-1234",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "ABC1234"
+      }
+    },
+    {
+      "id": "placa-mercosul",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "placa",
+      "input": "ABC1D23",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "ABC1D23"
+      }
+    },
+    {
+      "id": "placa-invalida",
+      "category": "documents",
+      "kind": "validate",
+      "subject": "placa",
+      "input": "abc",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "cep-valido",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "cep",
+      "input": "01310100",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "01310100"
+      }
+    },
+    {
+      "id": "cep-mascarado",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "cep",
+      "input": "01310-100",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "01310100"
+      }
+    },
+    {
+      "id": "cep-outro",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "cep",
+      "input": "20040020",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "20040020"
+      }
+    },
+    {
+      "id": "cep-invalido",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "cep",
+      "input": "1234567",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "telefone-celular",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "telefone",
+      "input": "11999999999",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "11999999999"
+      }
+    },
+    {
+      "id": "telefone-celular-mascarado",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "telefone",
+      "input": "(11) 99999-9999",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "11999999999"
+      }
+    },
+    {
+      "id": "telefone-fixo",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "telefone",
+      "input": "1133333333",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "1133333333"
+      }
+    },
+    {
+      "id": "telefone-fixo-mascarado",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "telefone",
+      "input": "(11) 3333-3333",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "1133333333"
+      }
+    },
+    {
+      "id": "telefone-ddd-invalido",
+      "category": "contact",
+      "kind": "validate",
+      "subject": "telefone",
+      "input": "20999999999",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "nfe-valida",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "nfe-chave",
+      "input": "52060433009911002506550120000007800267301615",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "52060433009911002506550120000007800267301615"
+      }
+    },
+    {
+      "id": "nfe-mascarada",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "nfe-chave",
+      "input": "5206 0433 0099 1100 2506 5501 2000 0007 8002 6730 1615",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "52060433009911002506550120000007800267301615"
+      }
+    },
+    {
+      "id": "nfe-dv-invalido",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "nfe-chave",
+      "input": "52060433009911002506550120000007800267301610",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "ie-ac",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "0113253877910",
+      "opts": {
+        "uf": "AC"
+      },
+      "expect": {
+        "ok": true,
+        "value": "0113253877910"
+      }
+    },
+    {
+      "id": "ie-al",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "248682954",
+      "opts": {
+        "uf": "AL"
+      },
+      "expect": {
+        "ok": true,
+        "value": "248682954"
+      }
+    },
+    {
+      "id": "ie-am",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "917050150",
+      "opts": {
+        "uf": "AM"
+      },
+      "expect": {
+        "ok": true,
+        "value": "917050150"
+      }
+    },
+    {
+      "id": "ie-ap",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "039045820",
+      "opts": {
+        "uf": "AP"
+      },
+      "expect": {
+        "ok": true,
+        "value": "039045820"
+      }
+    },
+    {
+      "id": "ie-ba",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "63984300",
+      "opts": {
+        "uf": "BA"
+      },
+      "expect": {
+        "ok": true,
+        "value": "63984300"
+      }
+    },
+    {
+      "id": "ie-ce",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "836182316",
+      "opts": {
+        "uf": "CE"
+      },
+      "expect": {
+        "ok": true,
+        "value": "836182316"
+      }
+    },
+    {
+      "id": "ie-df",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "0730000100109",
+      "opts": {
+        "uf": "DF"
+      },
+      "expect": {
+        "ok": true,
+        "value": "0730000100109"
+      }
+    },
+    {
+      "id": "ie-es",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "463921810",
+      "opts": {
+        "uf": "ES"
+      },
+      "expect": {
+        "ok": true,
+        "value": "463921810"
+      }
+    },
+    {
+      "id": "ie-go",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "112237118",
+      "opts": {
+        "uf": "GO"
+      },
+      "expect": {
+        "ok": true,
+        "value": "112237118"
+      }
+    },
+    {
+      "id": "ie-ma",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "123517680",
+      "opts": {
+        "uf": "MA"
+      },
+      "expect": {
+        "ok": true,
+        "value": "123517680"
+      }
+    },
+    {
+      "id": "ie-mg",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "2490944173923",
+      "opts": {
+        "uf": "MG"
+      },
+      "expect": {
+        "ok": true,
+        "value": "2490944173923"
+      }
+    },
+    {
+      "id": "ie-ms",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "282570926",
+      "opts": {
+        "uf": "MS"
+      },
+      "expect": {
+        "ok": true,
+        "value": "282570926"
+      }
+    },
+    {
+      "id": "ie-mt",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "00130000019",
+      "opts": {
+        "uf": "MT"
+      },
+      "expect": {
+        "ok": true,
+        "value": "130000019"
+      }
+    },
+    {
+      "id": "ie-pa",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "153662476",
+      "opts": {
+        "uf": "PA"
+      },
+      "expect": {
+        "ok": true,
+        "value": "153662476"
+      }
+    },
+    {
+      "id": "ie-pb",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "312029063",
+      "opts": {
+        "uf": "PB"
+      },
+      "expect": {
+        "ok": true,
+        "value": "312029063"
+      }
+    },
+    {
+      "id": "ie-pe",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "064970639",
+      "opts": {
+        "uf": "PE"
+      },
+      "expect": {
+        "ok": true,
+        "value": "064970639"
+      }
+    },
+    {
+      "id": "ie-pi",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "465180426",
+      "opts": {
+        "uf": "PI"
+      },
+      "expect": {
+        "ok": true,
+        "value": "465180426"
+      }
+    },
+    {
+      "id": "ie-pr",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "0031595584",
+      "opts": {
+        "uf": "PR"
+      },
+      "expect": {
+        "ok": true,
+        "value": "0031595584"
+      }
+    },
+    {
+      "id": "ie-rj",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "06540481",
+      "opts": {
+        "uf": "RJ"
+      },
+      "expect": {
+        "ok": true,
+        "value": "06540481"
+      }
+    },
+    {
+      "id": "ie-rn",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "204502292",
+      "opts": {
+        "uf": "RN"
+      },
+      "expect": {
+        "ok": true,
+        "value": "204502292"
+      }
+    },
+    {
+      "id": "ie-ro",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "39206839474860",
+      "opts": {
+        "uf": "RO"
+      },
+      "expect": {
+        "ok": true,
+        "value": "39206839474860"
+      }
+    },
+    {
+      "id": "ie-rr",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "247681047",
+      "opts": {
+        "uf": "RR"
+      },
+      "expect": {
+        "ok": true,
+        "value": "247681047"
+      }
+    },
+    {
+      "id": "ie-rs",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "3288345503",
+      "opts": {
+        "uf": "RS"
+      },
+      "expect": {
+        "ok": true,
+        "value": "3288345503"
+      }
+    },
+    {
+      "id": "ie-sc",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "632480718",
+      "opts": {
+        "uf": "SC"
+      },
+      "expect": {
+        "ok": true,
+        "value": "632480718"
+      }
+    },
+    {
+      "id": "ie-se",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "826594042",
+      "opts": {
+        "uf": "SE"
+      },
+      "expect": {
+        "ok": true,
+        "value": "826594042"
+      }
+    },
+    {
+      "id": "ie-sp",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "110042490114",
+      "opts": {
+        "uf": "SP"
+      },
+      "expect": {
+        "ok": true,
+        "value": "110042490114"
+      }
+    },
+    {
+      "id": "ie-to",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "27035910938",
+      "opts": {
+        "uf": "TO"
+      },
+      "expect": {
+        "ok": true,
+        "value": "27035910938"
+      }
+    },
+    {
+      "id": "ie-sp-dv-invalido",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual",
+      "input": "110042490115",
+      "opts": {
+        "uf": "SP"
+      },
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "ie-rural-valida",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual-produtor-rural",
+      "input": "P011004243002",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "P011004243002"
+      }
+    },
+    {
+      "id": "ie-rural-mascarada",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual-produtor-rural",
+      "input": "P-01100424.3/002",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "P011004243002"
+      }
+    },
+    {
+      "id": "ie-rural-invalida",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "inscricao-estadual-produtor-rural",
+      "input": "P011004244002",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "pix-cpf",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "12345678909",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12345678909"
+      }
+    },
+    {
+      "id": "pix-cpf-mascarado",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "123.456.789-09",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12345678909"
+      }
+    },
+    {
+      "id": "pix-cnpj",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "11222333000181",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "11222333000181"
+      }
+    },
+    {
+      "id": "pix-cnpj-alfanumerico",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "12ABC34501DE35",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12ABC34501DE35"
+      }
+    },
+    {
+      "id": "pix-email",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "pix@bcb.gov.br",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "pix@bcb.gov.br"
+      }
+    },
+    {
+      "id": "pix-telefone",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "+5510998765432",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "+5510998765432"
+      }
+    },
+    {
+      "id": "pix-evp",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "123e4567-e89b-12d3-a456-426655440000",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "123e4567-e89b-12d3-a456-426655440000"
+      }
+    },
+    {
+      "id": "pix-invalida",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "pix",
+      "input": "abc",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "brcode-valido",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "brcode",
+      "input": "00020126580014br.gov.bcb.pix0136123e4567-e12b-12d1-a456-4266554400005204000053039865802BR5913Fulano de Tal6008BRASILIA62070503***63041D3D",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "00020126580014br.gov.bcb.pix0136123e4567-e12b-12d1-a456-4266554400005204000053039865802BR5913Fulano de Tal6008BRASILIA62070503***63041D3D"
+      }
+    },
+    {
+      "id": "brcode-crc-invalido",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "brcode",
+      "input": "00020126580014br.gov.bcb.pix0136123e4567-e12b-12d1-a456-4266554400005204000053039865802BR5913Fulano de Tal6008BRASILIA62070503***63041D3E",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "boleto-linha",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto",
+      "input": "03399.02579 08991.834006 71742.301014 6 14500000099668",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "03399025790899183400671742301014614500000099668"
+      }
+    },
+    {
+      "id": "boleto-linha-canonica",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto",
+      "input": "03399025790899183400671742301014614500000099668",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "03399025790899183400671742301014614500000099668"
+      }
+    },
+    {
+      "id": "boleto-codigo-barras",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto",
+      "input": "03396145000000996689025708991834007174230101",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "03396145000000996689025708991834007174230101"
+      }
+    },
+    {
+      "id": "boleto-arrecadacao-via-boleto",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto",
+      "input": "846300000003812345678906123456789015234567890129",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "846300000003812345678906123456789015234567890129"
+      }
+    },
+    {
+      "id": "boleto-dv-invalido",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto",
+      "input": "03399025790899183400671742301014614500000099667",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "arrecadacao-codigo",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto-arrecadacao",
+      "input": "84630000000812345678901234567890123456789012",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "84630000000812345678901234567890123456789012"
+      }
+    },
+    {
+      "id": "arrecadacao-mascarado",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto-arrecadacao",
+      "input": "84630000000 381234567890 612345678901 523456789012 9",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "846300000003812345678906123456789015234567890129"
+      }
+    },
+    {
+      "id": "arrecadacao-invalida",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "boleto-arrecadacao",
+      "input": "01230067896",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "cartao-visa",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "cartao-credito",
+      "input": "4111111111111111",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "4111111111111111"
+      }
+    },
+    {
+      "id": "cartao-visa-mascarado",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "cartao-credito",
+      "input": "4111 1111 1111 1111",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "4111111111111111"
+      }
+    },
+    {
+      "id": "cartao-mastercard",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "cartao-credito",
+      "input": "5555555555554444",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "5555555555554444"
+      }
+    },
+    {
+      "id": "cartao-luhn-invalido",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "cartao-credito",
+      "input": "79927398710",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "ean-13",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "ean",
+      "input": "4006381333931",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "4006381333931"
+      }
+    },
+    {
+      "id": "ean-13-mascarado",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "ean",
+      "input": "4 006381 333931",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "4006381333931"
+      }
+    },
+    {
+      "id": "ean-8",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "ean",
+      "input": "96385074",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "96385074"
+      }
+    },
+    {
+      "id": "ean-dv-invalido",
+      "category": "fiscal-financial",
+      "kind": "validate",
+      "subject": "ean",
+      "input": "4006381333930",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "detect-cpf",
+      "category": "platform",
+      "kind": "detect",
+      "input": "123.456.789-09",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "type": "cpf"
+      }
+    },
+    {
+      "id": "detect-cnpj-alfanumerico",
+      "category": "platform",
+      "kind": "detect",
+      "input": "12.ABC.345/01DE-35",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "type": "cnpj"
+      }
+    },
+    {
+      "id": "detect-placa",
+      "category": "platform",
+      "kind": "detect",
+      "input": "ABC1D23",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "type": "placa"
+      }
+    },
+    {
+      "id": "detect-cep",
+      "category": "platform",
+      "kind": "detect",
+      "input": "01310-100",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "type": "cep"
+      }
+    },
+    {
+      "id": "detect-telefone",
+      "category": "platform",
+      "kind": "detect",
+      "input": "(11) 99999-9999",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "type": "telefone"
+      }
+    },
+    {
+      "id": "detect-pix-email",
+      "category": "platform",
+      "kind": "detect",
+      "input": "pix@bcb.gov.br",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "type": "pix"
+      }
+    },
+    {
+      "id": "detect-boleto-arrecadacao",
+      "category": "platform",
+      "kind": "detect",
+      "input": "846300000003812345678906123456789015234567890129",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "type": "boleto"
+      }
+    },
+    {
+      "id": "detect-desconhecido",
+      "category": "platform",
+      "kind": "detect",
+      "input": "xpto-???",
+      "opts": {},
+      "expect": {
+        "ok": false,
+        "type": "unknown"
+      }
+    },
+    {
+      "id": "mask-cpf",
+      "category": "platform",
+      "kind": "mask",
+      "subject": "cpf",
+      "input": "12345678909",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "formatted": "123.456.789-09"
+      }
+    },
+    {
+      "id": "mask-cnpj-alfanumerico",
+      "category": "platform",
+      "kind": "mask",
+      "subject": "cnpj",
+      "input": "12ABC34501DE35",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "formatted": "12.ABC.345/01DE-35"
+      }
+    },
+    {
+      "id": "mask-cep",
+      "category": "platform",
+      "kind": "mask",
+      "subject": "cep",
+      "input": "01310100",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "formatted": "01310-100"
+      }
+    },
+    {
+      "id": "mask-placa",
+      "category": "platform",
+      "kind": "mask",
+      "subject": "placa",
+      "input": "ABC1234",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "formatted": "ABC1234"
+      }
+    },
+    {
+      "id": "mask-telefone",
+      "category": "platform",
+      "kind": "mask",
+      "subject": "telefone",
+      "input": "11999999999",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "formatted": "(11) 99999-9999"
+      }
+    },
+    {
+      "id": "mask-ie-sp",
+      "category": "platform",
+      "kind": "mask",
+      "subject": "inscricao-estadual",
+      "input": "110042490114",
+      "opts": {
+        "uf": "SP"
+      },
+      "expect": {
+        "ok": true,
+        "formatted": "110.042.490.114"
+      }
+    },
+    {
+      "id": "mask-cpf-invalido",
+      "category": "platform",
+      "kind": "mask",
+      "subject": "cpf",
+      "input": "12345678900",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "sanitize-cnpj",
+      "category": "platform",
+      "kind": "sanitize",
+      "subject": "cnpj",
+      "input": " 12.abc.345/01de-35 ",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12ABC34501DE35"
+      }
+    },
+    {
+      "id": "sanitize-cpf",
+      "category": "platform",
+      "kind": "sanitize",
+      "subject": "cpf",
+      "input": " 123.456.789-09 ",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "12345678909"
+      }
+    },
+    {
+      "id": "sanitize-placa",
+      "category": "platform",
+      "kind": "sanitize",
+      "subject": "placa",
+      "input": " abc-1234 ",
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "value": "ABC1234"
+      }
+    },
+    {
+      "id": "sanitize-cpf-invalido",
+      "category": "platform",
+      "kind": "sanitize",
+      "subject": "cpf",
+      "input": "12345678900",
+      "opts": {},
+      "expect": {
+        "ok": false
+      }
+    },
+    {
+      "id": "compare-cpf-mascara",
+      "category": "platform",
+      "kind": "compare",
+      "subject": "cpf",
+      "input": "123.456.789-09",
+      "other": "12345678909",
+      "opts": {},
+      "expect": {
+        "equal": true
+      }
+    },
+    {
+      "id": "compare-cpf-diferente",
+      "category": "platform",
+      "kind": "compare",
+      "subject": "cpf",
+      "input": "12345678909",
+      "other": "12345678900",
+      "opts": {},
+      "expect": {
+        "equal": false
+      }
+    },
+    {
+      "id": "compare-cnpj-caixa",
+      "category": "platform",
+      "kind": "compare",
+      "subject": "cnpj",
+      "input": "12.abc.345/01de-35",
+      "other": "12ABC34501DE35",
+      "opts": {},
+      "expect": {
+        "equal": true
+      }
+    },
+    {
+      "id": "compare-cep-diferente",
+      "category": "platform",
+      "kind": "compare",
+      "subject": "cep",
+      "input": "01310100",
+      "other": "01310200",
+      "opts": {},
+      "expect": {
+        "equal": false
+      }
+    },
+    {
+      "id": "batch-cpf",
+      "category": "platform",
+      "kind": "batch",
+      "subject": "cpf",
+      "inputs": [
+        "12345678909",
+        "123.456.789-09",
+        "12345678900",
+        ""
+      ],
+      "opts": {},
+      "expect": {
+        "total": 4,
+        "valid": 2,
+        "invalid": 2
+      }
+    },
+    {
+      "id": "diff-cpf-dv",
+      "category": "platform",
+      "kind": "diff",
+      "subject": "cpf",
+      "input": "12345678909",
+      "other": "12345678901",
+      "opts": {},
+      "expect": {
+        "changed": true,
+        "fields": [
+          "dv"
+        ]
+      }
+    },
+    {
+      "id": "diff-cep-sufixo",
+      "category": "platform",
+      "kind": "diff",
+      "subject": "cep",
+      "input": "01310100",
+      "other": "01310200",
+      "opts": {},
+      "expect": {
+        "changed": true,
+        "fields": [
+          "suffix"
+        ]
+      }
+    },
+    {
+      "id": "diff-cpf-igual",
+      "category": "platform",
+      "kind": "diff",
+      "subject": "cpf",
+      "input": "123.456.789-09",
+      "other": "12345678909",
+      "opts": {},
+      "expect": {
+        "changed": false,
+        "fields": []
+      }
+    },
+    {
+      "id": "generate-cpf",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "cpf",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-cnpj-numerico",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "cnpj",
+      "opts": {
+        "seed": 42,
+        "format": "numeric"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-cnpj-alfanumerico",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "cnpj",
+      "opts": {
+        "seed": 42,
+        "format": "alphanumeric"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-cep",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "cep",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-placa-legada",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "placa",
+      "opts": {
+        "seed": 42,
+        "format": "legacy"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-placa-mercosul",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "placa",
+      "opts": {
+        "seed": 42,
+        "format": "mercosul"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-pis-pasep",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "pis-pasep",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-renavam",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "renavam",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-cnh",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "cnh",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-telefone-celular",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "telefone",
+      "opts": {
+        "seed": 42,
+        "format": "celular"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-telefone-fixo",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "telefone",
+      "opts": {
+        "seed": 42,
+        "format": "fixo"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-cartao-visa",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "cartao-credito",
+      "opts": {
+        "seed": 42,
+        "brand": "visa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-cartao-mastercard",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "cartao-credito",
+      "opts": {
+        "seed": 42,
+        "brand": "mastercard"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-ie-sp",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "inscricao-estadual",
+      "opts": {
+        "seed": 42,
+        "uf": "SP"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-titulo-sp",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "titulo-eleitor",
+      "opts": {
+        "seed": 42,
+        "uf": "SP"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-pix",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "pix",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-nfe",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "nfe-chave",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-brcode",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "brcode",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-boleto",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "boleto",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-arrecadacao",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "boleto-arrecadacao",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "generate-ie-rural",
+      "category": "platform",
+      "kind": "generate",
+      "subject": "inscricao-estadual-produtor-rural",
+      "opts": {
+        "seed": 42
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "id": "crc16-referencia",
+      "category": "platform",
+      "kind": "crc16",
+      "input": "123456789",
+      "opts": {},
+      "expect": {
+        "value": "29B1"
+      }
+    },
+    {
+      "id": "brcode-build-estatico",
+      "category": "platform",
+      "kind": "brcode-build",
+      "opts": {
+        "pixKey": "pix@bcb.gov.br",
+        "merchantName": "Empresa Exemplo",
+        "merchantCity": "Brasilia",
+        "amount": "150.50",
+        "txid": "FATURA123"
+      },
+      "expect": {
+        "ok": true,
+        "value": "00020126360014br.gov.bcb.pix0114pix@bcb.gov.br5204000053039865406150.505802BR5915Empresa Exemplo6008BRASILIA62130509FATURA12363041ACD"
+      }
+    },
+    {
+      "id": "ibge-municipio-sp",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ibge-municipio",
+      "input": "3550308",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "ibge-municipio-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ibge-municipio",
+      "input": "9999999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "banco-bb",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "banco-codigo",
+      "input": "001",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "banco-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "banco-codigo",
+      "input": "999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "banco-ispb-itau",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "banco-ispb",
+      "input": "60701190",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "banco-ispb-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "banco-ispb",
+      "input": "99999999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "aeroporto-gru",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "aeroporto-iata",
+      "input": "GRU",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "aeroporto-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "aeroporto-iata",
+      "input": "ZZZ",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "porto-santos",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "porto-codigo",
+      "input": "BRSSZ",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "porto-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "porto-codigo",
+      "input": "ZZZZZ",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "tse-sp",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "tse-codigo",
+      "input": "71072",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "tse-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "tse-codigo",
+      "input": "00000",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "ddd-11",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ddd",
+      "input": "11",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "ddd-00",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ddd",
+      "input": "00",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "cnae-sistemas",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cnae",
+      "input": "6201501",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "cnae-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cnae",
+      "input": "0000000",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "cfop-1102",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cfop",
+      "input": "1102",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "cfop-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cfop",
+      "input": "9999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "cst-icms-00",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cst-icms",
+      "input": "00",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "cst-icms-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cst-icms",
+      "input": "99",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "csosn-101",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "csosn",
+      "input": "101",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "csosn-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "csosn",
+      "input": "999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "lc116-1-01",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "lc116",
+      "input": "1.01",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "lc116-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "lc116",
+      "input": "99.99",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "esocial-categoria-101",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "esocial-categoria",
+      "input": "101",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "esocial-categoria-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "esocial-categoria",
+      "input": "999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "esocial-rubrica-1000",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "esocial-rubrica",
+      "input": "1000",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "esocial-rubrica-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "esocial-rubrica",
+      "input": "9999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "ncm-cavalos",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ncm",
+      "input": "01012100",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "ncm-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ncm",
+      "input": "00000000",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "natureza-juridica-ltda",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "natureza-juridica",
+      "input": "2062",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "natureza-juridica-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "natureza-juridica",
+      "input": "9999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "nbs-servico",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "nbs",
+      "input": "1.1502.50.00",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "nbs-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "nbs",
+      "input": "9.99.99.99",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "cest-cerveja",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cest",
+      "input": "0302100",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "cest-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cest",
+      "input": "9999999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "moeda-brl",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "moeda",
+      "input": "BRL",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "moeda-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "moeda",
+      "input": "ZZZ",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "pais-bacen-brasil",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "pais-bacen",
+      "input": "1058",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "pais-bacen-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "pais-bacen",
+      "input": "9999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "nfe-cuf-sp",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "nfe-cuf",
+      "input": "35",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "nfe-cuf-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "nfe-cuf",
+      "input": "99",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "incoterm-fob",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "incoterm",
+      "input": "FOB",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "incoterm-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "incoterm",
+      "input": "ZZZ",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "cbo-analista",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cbo",
+      "input": "212405",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "cbo-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cbo",
+      "input": "999999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "cnpj-motivo-01",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cnpj-motivo",
+      "input": "01",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "cnpj-motivo-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cnpj-motivo",
+      "input": "99",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "cep-faixa-sp",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cep-faixa",
+      "input": "01310100",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "cep-faixa-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "cep-faixa",
+      "input": "99999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "iss-sp",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "iss-municipal",
+      "input": "3550308",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "iss-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "iss-municipal",
+      "input": "9999999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "selic-ultima",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "selic-latest",
+      "input": "",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "selic-data-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "selic-data",
+      "input": "1999-01-01",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "ptax-usd-ultima",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ptax-ultimo",
+      "input": "USD",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "ptax-usd-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ptax-cotacao",
+      "input": "USD",
+      "opts": {
+        "data": "1999-01-01"
+      },
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "anp-sp-gasolina",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "anp",
+      "input": "",
+      "opts": {
+        "uf": "SP",
+        "municipio": "SAO PAULO",
+        "produto": "GASOLINE_REGULAR"
+      },
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "anp-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "anp",
+      "input": "",
+      "opts": {
+        "uf": "SP",
+        "municipio": "NAO EXISTE",
+        "produto": "GASOLINE_REGULAR"
+      },
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "simples-anexo-i",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "simples-anexo",
+      "input": "I",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "simples-anexo-vi",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "simples-anexo",
+      "input": "VI",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "pncp-modalidade-6",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "pncp-modalidade",
+      "input": "6",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "pncp-modalidade-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "pncp-modalidade",
+      "input": "999",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "transparencia-ceis",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "transparencia-endpoint",
+      "input": "ceis",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "transparencia-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "transparencia-endpoint",
+      "input": "unknown",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "feriado-nacional",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "feriado",
+      "input": "2026-01-01",
+      "opts": {},
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "dia-comum",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "feriado",
+      "input": "2026-01-02",
+      "opts": {},
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "ibpt-cavalos-sp",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ibpt",
+      "input": "01012100",
+      "opts": {
+        "uf": "SP"
+      },
+      "expect": {
+        "found": true
+      }
+    },
+    {
+      "id": "ibpt-inexistente",
+      "category": "datasets",
+      "kind": "lookup",
+      "subject": "ibpt",
+      "input": "99999999",
+      "opts": {
+        "uf": "SP"
+      },
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "calc-irpf-3000",
+      "category": "datasets",
+      "kind": "calc",
+      "subject": "irpf",
+      "opts": {
+        "base": 3000,
+        "ano": 2025
+      },
+      "expect": {
+        "found": true,
+        "value": 68.56
+      }
+    },
+    {
+      "id": "calc-irpf-negativo",
+      "category": "datasets",
+      "kind": "calc",
+      "subject": "irpf",
+      "opts": {
+        "base": -1,
+        "ano": 2025
+      },
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "calc-inss-3000",
+      "category": "datasets",
+      "kind": "calc",
+      "subject": "inss",
+      "opts": {
+        "salario": 3000,
+        "ano": 2025
+      },
+      "expect": {
+        "found": true,
+        "value": 253.41
+      }
+    },
+    {
+      "id": "calc-inss-negativo",
+      "category": "datasets",
+      "kind": "calc",
+      "subject": "inss",
+      "opts": {
+        "salario": -1,
+        "ano": 2025
+      },
+      "expect": {
+        "found": false
+      }
+    },
+    {
+      "id": "calc-simples-aliquota",
+      "category": "datasets",
+      "kind": "calc",
+      "subject": "simples-aliquota",
+      "opts": {
+        "anexo": "I",
+        "receita": 700000
+      },
+      "expect": {
+        "found": true,
+        "value": 0.0752
+      }
+    },
+    {
+      "id": "calc-proximo-dia-util",
+      "category": "datasets",
+      "kind": "calc",
+      "subject": "proximo-dia-util",
+      "input": "2026-01-01",
+      "opts": {},
+      "expect": {
+        "found": true,
+        "value": "2026-01-02"
+      }
+    }
+  ]
+}
