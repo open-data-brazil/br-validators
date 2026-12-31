@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-12-30T10:29:00.229Z",
-  "runDate": "2026-12-30",
+  "executadoEm": "2026-12-31T10:19:19.670Z",
+  "runDate": "2026-12-31",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -11,7 +11,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "estados": 27,
@@ -20,16 +20,19 @@
     },
     {
       "id": "bancos",
-      "status": "unchanged",
+      "status": "changed",
       "alteracoes": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "alterados": 1,
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "bancos": 463
-      }
+      },
+      "camposAlterados": [
+        "participaCompe"
+      ]
     },
     {
       "id": "aeroportos",
@@ -38,7 +41,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "aeroportos": 533,
@@ -52,7 +55,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "municipios": 5571
@@ -65,7 +68,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "moedas": 154
@@ -78,7 +81,7 @@
         "adicionados": 10,
         "removidos": 10,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "cotacoes": 840,
@@ -93,7 +96,7 @@
         "adicionados": 1,
         "removidos": 1,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "observacoes": 90,
@@ -122,7 +125,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "paises": 253
@@ -135,7 +138,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "incoterms": 11
@@ -148,7 +151,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "ddds": 67
@@ -176,7 +179,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "cnaes": 1332
@@ -189,7 +192,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "cfop": 689
@@ -202,7 +205,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "naturezas": 90
@@ -215,7 +218,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "motivos": 61
@@ -228,7 +231,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "cargas": 12
@@ -254,7 +257,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "cest": 1018
@@ -324,7 +327,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-27"
+        "comparadoCom": "2026-12-29"
       },
       "contagens": {
         "ncm": 10516
@@ -337,7 +340,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "cbo": 2694
@@ -371,12 +374,12 @@
     },
     {
       "id": "anp-combustiveis",
-      "status": "changed",
+      "status": "unchanged",
       "alteracoes": {
-        "adicionados": 2,
-        "removidos": 2,
+        "adicionados": 0,
+        "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "semanas": 1,
@@ -384,8 +387,7 @@
         "municipios": 378,
         "produtos": 7,
         "ufs": 27
-      },
-      "camposAlterados": []
+      }
     },
     {
       "id": "pncp-reference",
@@ -394,7 +396,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "modalidades": 20,
@@ -414,7 +416,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-30"
       },
       "contagens": {
         "endpoints": 8,
@@ -433,19 +435,7 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-20",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 28
-    },
-    {
-      "datasetId": "ncm",
-      "severity": "warning",
-      "status": "source_unavailable",
-      "message": "Possible link deprecation (Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON). No new data after 5 attempts (interval 120000ms) — embedded data from 2026-12-29 retained in the API.",
-      "endpoints": [
-        "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json?perfil=PUBLICO"
-      ],
-      "retainedEmbeddedDataFrom": "2026-12-29",
-      "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 1
+      "consecutiveFailureDays": 29
     },
     {
       "datasetId": "portos",
@@ -457,16 +447,16 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-16",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 28
+      "consecutiveFailureDays": 29
     }
   ],
   "resumo": {
     "datasetsVerificados": 30,
     "datasetsAlterados": 3,
-    "totalAdicionados": 210,
-    "totalRemovidos": 2,
-    "totalAlterados": 1,
-    "sourceAlerts": 3,
+    "totalAdicionados": 208,
+    "totalRemovidos": 0,
+    "totalAlterados": 2,
+    "sourceAlerts": 2,
     "criticalAlerts": 2,
     "baselinesSelados": 0
   }

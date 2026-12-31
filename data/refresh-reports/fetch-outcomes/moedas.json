@@ -5,7 +5,7 @@
     "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/Moedas"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-30T10:11:03.719Z",
-  "retainedEmbeddedDataFrom": "2026-12-30",
+  "checkedAt": "2026-12-31T10:01:34.974Z",
+  "retainedEmbeddedDataFrom": "2026-12-31",
   "message": "ISO 4217 baseline merged with Bacen PTAX Moedas API."
 }
