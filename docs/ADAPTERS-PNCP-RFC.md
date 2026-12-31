@@ -1,6 +1,6 @@
-# Adapter RFC — `@br-validators/adapters-pncp`
+# Adapter RFC — PNCP live query adapter (unpublished)
 
-> **Status:** RFC (not implemented in core)  
+> **Status:** RFC (not implemented; no package or npm release exists — do not attempt to install any adapter package)  
 > **Core embed:** `@br-validators/core/pncp-reference` — static domain tables only
 
 ---

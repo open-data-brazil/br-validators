@@ -25,7 +25,7 @@
 |---------------|------|--------|
 | `packages/br-validators` | Core library — strip, validate, format | npm `@br-validators/core` |
 | `packages/br-validators-zod` | Zod schemas — delegates to core | npm `@br-validators/zod` |
-| `packages/br-validators-rhf` | React Hook Form rules + resolvers | npm `@br-validators/react-hook-form` |
+| `packages/br-validators-rhf` | React Hook Form rules + resolvers | GitHub Release `@br-validators/react-hook-form` tarball |
 | `apps/playground` | Clean web UI to test **all** document types | Vercel |
 | `apps/cli` | Terminal tool to test **all** document types | npm `@br-validators/cli` |
 
@@ -149,9 +149,8 @@ Terminal access for **every** supported document type — CI scripts, quick chec
 ### Install
 
 ```bash
-npm install -g br-validators
-# or: npx br-validators ...
-# or: pnpm exec br-validators ...
+npm install -g "https://github.com/open-data-brazil/br-validators/releases/download/v$VERSION/br-validators-cli-$VERSION.tgz"
+# or run the CLI from a checkout: pnpm --filter @br-validators/cli build && node apps/cli/dist/index.js ...
 ```
 
 ### Command shape (consistent for all types)

@@ -17,6 +17,6 @@ export const PTAX_MIN_MOEDAS = 10;
 export const PTAX_MAX_MOEDAS = 10;
 
 export const PTAX_STALE_WARNING =
-  'Embedded data. For real-time use @br-validators/adapters-ptax';
+  'Embedded data. For real-time use the Bacen PTAX API (Olinda).';
 
 export const PTAX_EMBED_BUSINESS_DAYS = 90;

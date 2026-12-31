@@ -89,7 +89,7 @@ Packagist `br-validators/core` — port algorithms from TS golden vectors. Start
 
 | Item | Why |
 |------|-----|
-| Runtime HTTP in core | Breaks offline guarantee → `@br-validators/adapters-*` |
+| Runtime HTTP in offline core default entry | Breaks offline guarantee → opt-in subpaths such as `@br-validators/core/cep-online` (shipped); future live-query adapters remain RFC-only and unpublished |
 | International validators | Dilutes Brazil-first focus |
 | Dataset admin UI | Weekly bot + `data-catalog` sufficient |
 | Alphanumeric CPF | Blocked until RFB publishes spec |

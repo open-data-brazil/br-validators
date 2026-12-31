@@ -39,7 +39,7 @@ main branch
     │
     ├── Version bump + tag vX.Y.Z
     │
-    ├── npm publish (public)
+    ├── GitHub Release (tarballs + data; npm registry retired)
     │
     └── GitHub Release + security advisory if needed
 ```

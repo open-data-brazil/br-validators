@@ -14,7 +14,7 @@
 | **CNPJ (numeric, current)** | Receita Federal | [CNPJ alfanumérico — Perguntas e Respostas (PDF)](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/cnpj/cnpj-alfanumerico.pdf) | Traditional modulo 11, 14 digits. Still valid alongside alphanumeric. |
 | **CNPJ (alphanumeric, NEW)** | RFB — **IN RFB nº 2.229/2024** | [RFB CNPJ alfanumérico FAQ (PDF)](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/cnpj/cnpj-alfanumerico.pdf) + [SERPRO DV PDF](https://www.serpro.gov.br/menu/noticias/videos/calculodvcnpjalfanaumerico.pdf) | Q14 golden vector: **`12ABC34501DE35`**. ASCII−48, weights per Q14. **VARCHAR(14).** Homologation: [Simulador Nacional CNPJ](https://servicos.receitafederal.gov.br/servico/cnpj-alfa/simular) (Q47). Letters: accept A–Z (Q45). |
 | **License plate (Mercosul)** | CONTRAN / DENATRAN | [Resolução CONTRAN 729/2018 (consolidada)](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao7292018consolidada.pdf), [Anexo I — Resolução 969/2022](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9692022anexos.pdf) | Format `LLLNLNN` (7 alphanumeric). Legacy `LLLNNNN` still valid — lib must accept both + converter. |
-| **CEP** | Correios | [Manual API Busca CEP](https://www.correios.com.br/atendimento/developers/manuais/manual-api-busca-cep) | 8 digits, mask `XXXXX-XXX`. **No check digit.** Golden vectors: **`01310100`** (TECH-STACK), **`20040020`** (cross-check). Format/mask only in core; HTTP lookup in `@br-validators/adapters-correios` (planned). |
+| **CEP** | Correios | [Manual API Busca CEP](https://www.correios.com.br/atendimento/developers/manuais/manual-api-busca-cep) | 8 digits, mask `XXXXX-XXX`. **No check digit.** Golden vectors: **`01310100`** (TECH-STACK), **`20040020`** (cross-check). Format/mask in core; opt-in HTTP lookup ships as `@br-validators/core/cep-online` (ViaCEP-compatible, contract: `ONLINE-LOOKUP-CONTRACT.md`). |
 | **Telefone** | Anatel | [Plano de Numeração Brasileiro](https://www.gov.br/anatel/pt-br/regulado/numeracao/plano-de-numeracao-brasileiro) · [Painel Códigos Nacionais](https://informacoes.anatel.gov.br/paineis/areas-tarifarias/codigos-nacionais) · [Nono dígito](https://www.gov.br/anatel/pt-br/regulado/numeracao/nono-digito) | 67 DDDs; fixo 8-digit (starts 2–5); celular 9-digit (starts with 9). Golden: **`11999999999`**, **`1133333333`**. |
 | **CNH (Registro Nacional)** | CONTRAN / SENATRAN | [Resolução CONTRAN 511/2014 (PDF)](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao5112014.pdf) · [Validar CNH — gov.br](https://www.gov.br/pt-br/servicos/validar-cnh) · Full index: [§ CNH](#cnh--reference-index) | 9 base + 2 DVs = **11 contiguous digits**. Modulo 11 + **desconto**. Golden: **`62472927637`**. |
 | **RENAVAM** | DENATRAN / SENATRAN | [Portaria DENATRAN 27/2013 (PDF)](https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2013/portaria0272013.pdf) · [Consultar veículo RENAVAM — gov.br](https://www.gov.br/pt-br/servicos/consultar-dados-de-veiculo-na-base-renavam) · Full index: [§ RENAVAM](#renavam--reference-index) | 10 base + 1 DV = **11 digits**. Modulo 11 **peso 9**. Golden: **`63977791104`**, **`72176426415`**. |
@@ -60,8 +60,8 @@
 | **Incoterms 2020** | ICC | [Incoterms rules](https://iccwbo.org/resources-for-business/incoterms-rules/) · [DATA-FRESHNESS.md](DATA-FRESHNESS.md) | Static ICC 2020 list (11 terms, code + name only). Golden: **`FOB`**. Vector: `incoterms.official.json`. |
 | **Portos (ANTAQ)** | ANTAQ | [Instalações portuárias shape/xlsx zip](https://www.gov.br/antaq/pt-br/central-de-conteudos/Instalaesporturias06052025.zip) · [DATA-FRESHNESS.md](DATA-FRESHNESS.md) | Outorged port installations (`Portos.xlsx`). Golden: **`BRSSZ`** (Santos), **`BRADR`**, **`BRPNG`**. Vector: `portos.official.json`. IBGE municipality cross-ref via `idcidade`. |
 | **ANP combustíveis (LPC)** | ANP | [Levantamento semanal LPC](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas) · [DATA-FRESHNESS.md](DATA-FRESHNESS.md) | Weekly municipal fuel averages (`resumo_semanal_lpc` MUNICIPIOS sheet). Golden: **São Paulo/SP `GASOLINE_REGULAR`**, **Adamantina/SP `ETHANOL`**, **Campo Grande/MS `LPG_P13`**. Vector: `anp-combustiveis.official.json`. Product normalization ported from [TABELA-ANP-COMBUSTIVEIS](https://github.com/AlexandreZanata/TABELA-ANP-COMBUSTIVEIS) (MIT). |
-| **PNCP reference** | PNCP / Serpro | [Cadastro API domain tables](https://pncp.gov.br/api/pncp/v1/modalidades) · [OpenAPI](https://pncp.gov.br/api/pncp/v3/api-docs) · [DATA-FRESHNESS.md](DATA-FRESHNESS.md) | Static procurement domain tables (modalidades, amparos legais, etc.). Golden: modalidade **`6`** (Pregão Eletrônico). Vector: `pncp-reference.official.json`. Live contract lookup → `@br-validators/adapters-pncp` (RFC). |
-| **Portal da Transparência registry** | CGU | [Swagger UI](https://api.portaldatransparencia.gov.br/swagger-ui/index.html) · [OpenAPI](https://api.portaldatransparencia.gov.br/v3/api-docs) · [DATA-FRESHNESS.md](DATA-FRESHNESS.md) | Endpoint classification embed (query-adapter vs out-of-scope). Golden: **`ceis`**, **`peps`**. Vector: `transparencia.official.json`. No live API in core — `@br-validators/adapters-transparencia` (RFC). |
+| **PNCP reference** | PNCP / Serpro | [Cadastro API domain tables](https://pncp.gov.br/api/pncp/v1/modalidades) · [OpenAPI](https://pncp.gov.br/api/pncp/v3/api-docs) · [DATA-FRESHNESS.md](DATA-FRESHNESS.md) | Static procurement domain tables (modalidades, amparos legais, etc.). Golden: modalidade **`6`** (Pregão Eletrônico). Vector: `pncp-reference.official.json`. Live contract lookup is RFC-only for a future unpublished adapter — see [ADAPTERS-PNCP-RFC.md](ADAPTERS-PNCP-RFC.md). |
+| **Portal da Transparência registry** | CGU | [Swagger UI](https://api.portaldatransparencia.gov.br/swagger-ui/index.html) · [OpenAPI](https://api.portaldatransparencia.gov.br/v3/api-docs) · [DATA-FRESHNESS.md](DATA-FRESHNESS.md) | Endpoint classification embed (query-adapter vs out-of-scope). Golden: **`ceis`**, **`peps`**. Vector: `transparencia.official.json`. No live API in core — future live query adapter is RFC-only and unpublished — see [ADAPTERS-TRANSPARENCIA-RFC.md](ADAPTERS-TRANSPARENCIA-RFC.md). |
 
 ---
 
@@ -452,7 +452,7 @@ Golden: **`BRL`** (Real brasileiro, `R$`), **`USD`** (Dólar dos Estados Unidos,
 
 Fetch embeds **Fechamento PTAX** closing rates for Bacen `tipoMoeda` **A/B** currencies from `@br-validators/core/moedas` (USD, EUR, GBP, …). Rolling window: **90 business days** (`janelaDiasUteis: 90` in metadata; `scripts/lib/ptax-bacen-api.ts`). Parser accepts `tipoBoletim` **`Fechamento PTAX`** (daily endpoint) and **`Fechamento`** (period endpoint).
 
-**Staleness API (v1.9+):** `getPtaxCotacao`, `getPtaxUltimoDiaUtil`, and `getPtaxHistorico` return `dataReferencia`, `isStale` (more than **1 business day** before Brazil local today), and `warning` when stale — live rates via `@br-validators/adapters-ptax` (adapter package). `PTAX_DATA_VERSION.capturadoEm` is the embed capture calendar day.
+**Staleness API (v1.9+):** `getPtaxCotacao`, `getPtaxUltimoDiaUtil`, and `getPtaxHistorico` return `dataReferencia`, `isStale` (more than **1 business day** before Brazil local today), and `warning` when stale — warning points to the official Bacen PTAX API (Olinda) for live rates. `PTAX_DATA_VERSION.capturadoEm` is the embed capture calendar day.
 
 Golden: USD último dia útil **`2026-06-26`**; USD histórico **`2026-06-23`**; EUR último dia útil **`2026-06-26`**. `getPtaxCotacao('USD')` without date returns latest embedded Fechamento with staleness metadata; `getPtaxHistorico('USD', { desde, ate })` returns sorted rows in range. Dates accept ISO `YYYY-MM-DD` or Bacen `MM-DD-YYYY`.
 
@@ -472,7 +472,7 @@ Golden: USD último dia útil **`2026-06-26`**; USD histórico **`2026-06-23`**;
 
 Fetch embeds **Meta Selic** (% a.a.) from SGS série **432**. Rolling window: **90 calendar days** (`scripts/lib/selic-sgs-api.ts`). Dates stored as ISO `YYYY-MM-DD`; API input uses `DD/MM/YYYY`.
 
-**Staleness API:** `getSelicMeta` / `getSelicMetaPorData` return `dataReferencia`, `isStale` (more than **1 business day** before Brazil local today), and `warning` when stale — live series via `@br-validators/adapters-selic` (adapter package).
+**Staleness API:** `getSelicMeta` / `getSelicMetaPorData` return `dataReferencia`, `isStale` (more than **1 business day** before Brazil local today), and `warning` when stale — warning points to the official Bacen SGS API (series 432) for live series.
 
 Golden: latest **`2026-06-26`** → **`14.25`**; COPOM **`2026-06-18`** → **`14.25`**; before COPOM **`2026-06-17`** → **`14.50`**. Selic diária (11) and CDI (12) out of scope v1.
 
@@ -886,7 +886,7 @@ Golden: **São Paulo/SP `GASOLINE_REGULAR`**, **Adamantina/SP `ETHANOL`**, **Cam
 
 Golden: modalidade id **`6`** → Pregão Eletrônico. CNPJ adapter normalization: `normalizePncpCnpj` (RFB FAQ Q14 example). Embedded tables: modalidades, amparos legais, modos de disputa, tipos de instrumento convocatório, tipos de contrato, critérios de julgamento, tipos de instrumento de cobrança, fontes orçamentárias.
 
-Live contract/procurement queries belong in `@br-validators/adapters-pncp` — see [ADAPTERS-PNCP-RFC.md](ADAPTERS-PNCP-RFC.md).
+Live contract/procurement queries belong in a future live-query adapter (RFC only, not published) — see [ADAPTERS-PNCP-RFC.md](ADAPTERS-PNCP-RFC.md).
 
 ---
 
@@ -903,7 +903,7 @@ Live contract/procurement queries belong in `@br-validators/adapters-pncp` — s
 
 Core embeds endpoint registry only (CEIS, CNEP, CEAF, PEP, social programs classified as query-adapter). No bulk sanctions/PEP snapshots in v1 — no open bulk export suitable for weekly embed.
 
-Live CPF/CNPJ queries belong in `@br-validators/adapters-transparencia` — see [ADAPTERS-TRANSPARENCIA-RFC.md](ADAPTERS-TRANSPARENCIA-RFC.md). API key via env `TRANSPARENCIA_API_KEY` only (never in repo).
+Live CPF/CNPJ queries belong in a future live-query adapter (RFC only, not published) — see [ADAPTERS-TRANSPARENCIA-RFC.md](ADAPTERS-TRANSPARENCIA-RFC.md). API key via env `TRANSPARENCIA_API_KEY` only (never in repo).
 
 ---
 

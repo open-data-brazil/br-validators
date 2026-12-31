@@ -1,6 +1,6 @@
-# Adapter RFC — `@br-validators/adapters-transparencia`
+# Adapter RFC — Portal da Transparência live query adapter (unpublished)
 
-> **Status:** RFC (not implemented in core)  
+> **Status:** RFC (not implemented; no package or npm release exists — do not attempt to install any adapter package)  
 > **Core embed:** `@br-validators/core/transparencia-snapshots` — endpoint registry only
 
 ---

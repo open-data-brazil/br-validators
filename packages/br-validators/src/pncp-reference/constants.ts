@@ -14,4 +14,4 @@ export const PNCP_GOLDEN_MODALIDADE_ID = 6;
 
 export const PNCP_GOLDEN_MODALIDADE_NAME = 'Pregão - Eletrônico';
 
-export const PNCP_ADAPTER_PACKAGE = '@br-validators/adapters-pncp';
+export const PNCP_ADAPTER_PACKAGE = 'pncp-query-adapter (unpublished)';

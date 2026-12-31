@@ -50,7 +50,7 @@ describe('Transparencia snapshots — registry coverage', () => {
 
   it('exposes registry probe flags and adapter package name', () => {
     const registry = getTransparenciaRegistry();
-    expect(registry.adapterPackage).toContain('adapters-transparencia');
+    expect(registry.adapterPackage).toContain('transparencia-query-adapter');
     expect(typeof registry.swaggerOk).toBe('boolean');
   });
 });

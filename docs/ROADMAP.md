@@ -2,7 +2,7 @@
 
 > Phased delivery. Each module ships in **library + CLI + playground** (see [DELIVERY-SURFACES.md](DELIVERY-SURFACES.md)).
 > **TypeScript first** — [TECH-STACK.md](TECH-STACK.md).
-> **npm:** `@br-validators/core` + `@br-validators/cli` + `@br-validators/zod` + `@br-validators/react-hook-form` · **Current:** `v1.1.0` (reference data expanding — see Phase 11)
+> **Distribution:** GitHub Releases (`@br-validators/core`, `cli`, `zod`, `react-hook-form`, `express`, `vue`; npm registry retired) · **Current:** `v1.1.0` (reference data expanding — see Phase 11)
 
 ---
 
@@ -83,8 +83,8 @@
 
 - Alphanumeric CPF (when RFB publishes spec)
 - IE SP rural `P…` format — shipped in `validateIeProdutorRural`
-- `@br-validators/adapters-correios` — CEP HTTP lookup (F-06)
-- `@br-validators/react` — masked input hooks (F-07)
+- `@br-validators/core/cep-online` — opt-in online CEP adapter (F-06, shipped)
+- React masked-input hooks (F-07, not published yet)
 - Playwright E2E for playground
 
 ---
@@ -93,9 +93,9 @@
 
 | Module | Package | Status |
 |--------|---------|--------|
-| **Zod schemas (F-04)** | `@br-validators/zod` | Shipped + npm publish in release.yml |
-| **React Hook Form (F-05)** | `@br-validators/react-hook-form` | Shipped + npm publish in release.yml |
-| CEP HTTP lookup (F-06) | — | Backlog |
+| **Zod schemas (F-04)** | `@br-validators/zod` | Shipped — distributed via GitHub Releases (npm registry retired) |
+| **React Hook Form (F-05)** | `@br-validators/react-hook-form` | Shipped — distributed via GitHub Releases (npm registry retired) |
+| CEP HTTP lookup (F-06) | `@br-validators/core/cep-online` | Shipped — opt-in ViaCEP-compatible adapter |
 | React masked inputs (F-07) | — | Backlog |
 | PHP port (F-08) | — | Backlog |
 
@@ -150,8 +150,8 @@ Weekly bot → embedded JSON in core; live API queries via adapter packages (RFC
 
 | ID | Module | Subpath / package | Source | Status |
 |----|--------|-------------------|--------|--------|
-| S-11 | Portal da Transparência | `@br-validators/core/transparencia-snapshots` + `adapters-transparencia` (RFC) | [API Swagger](https://api.portaldatransparencia.gov.br/swagger-ui/index.html) | ✅ Shipped — [26a](../.local/phases/26a-portal-transparencia/) |
-| S-12 | PNCP Consulta | `@br-validators/core/pncp-reference` + `adapters-pncp` (RFC) | [PNCP Cadastro API](https://pncp.gov.br/api/pncp/v1/modalidades) | ✅ Shipped — [26b](../.local/phases/26b-pncp-consulta/) |
+| S-11 | Portal da Transparência | `@br-validators/core/transparencia-snapshots` + unpublished live-query adapter RFC | [API Swagger](https://api.portaldatransparencia.gov.br/swagger-ui/index.html) | ✅ Shipped — [26a](../.local/phases/26a-portal-transparencia/) |
+| S-12 | PNCP Consulta | `@br-validators/core/pncp-reference` + unpublished live-query adapter RFC | [PNCP Cadastro API](https://pncp.gov.br/api/pncp/v1/modalidades) | ✅ Shipped — [26b](../.local/phases/26b-pncp-consulta/) |
 | S-13 | Natureza Jurídica | `@br-validators/core/natureza-juridica` | RFB / CNPJ | ✅ Shipped — [26c](../.local/phases/26c-fiscal-reference-embed/) |
 | S-14 | NBS | `@br-validators/core/nbs` | NFSe Nacional | ✅ Shipped — [26c](../.local/phases/26c-fiscal-reference-embed/) |
 | S-15 | CEST | `@br-validators/core/cest` | CONFAZ | ✅ Shipped — [26c](../.local/phases/26c-fiscal-reference-embed/) |

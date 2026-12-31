@@ -5,6 +5,6 @@ export const TRANSPARENCIA_OPENAPI_URL = 'https://api.portaldatransparencia.gov.
 
 export const TRANSPARENCIA_CADASTRO_URL = 'https://portaldatransparencia.gov.br/';
 
-export const TRANSPARENCIA_ADAPTER_PACKAGE = '@br-validators/adapters-transparencia';
+export const TRANSPARENCIA_ADAPTER_PACKAGE = 'transparencia-query-adapter (unpublished)';
 
 export const TRANSPARENCIA_GOLDEN_CEIS_PATH = '/api-de-dados/ceis';

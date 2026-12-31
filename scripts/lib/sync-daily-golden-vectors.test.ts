@@ -49,7 +49,7 @@ describe('sync-daily-golden-vectors', () => {
         freshReferenceDate: '2026-06-26',
         staleReferenceDate: '2026-06-24',
         capturadoEm: '2026-06-26',
-        staleWarning: 'Embedded data. For real-time use @br-validators/adapters-selic',
+        staleWarning: 'Embedded data. For real-time use the Bacen SGS API (series 432).',
       },
     });
 
@@ -108,7 +108,7 @@ describe('sync-daily-golden-vectors', () => {
         freshReferenceDate: '2026-09-18',
         staleReferenceDate: '2026-06-24',
         capturadoEm: '2026-09-18',
-        staleWarning: 'Embedded data. For real-time use @br-validators/adapters-selic',
+        staleWarning: 'Embedded data. For real-time use the Bacen SGS API (series 432).',
       },
     });
 
@@ -146,7 +146,7 @@ describe('sync-daily-golden-vectors', () => {
         freshReferenceDate: '2026-09-18',
         staleReferenceDate: '2026-06-24',
         capturadoEm: '2026-09-18',
-        staleWarning: 'Embedded data. For real-time use @br-validators/adapters-selic',
+        staleWarning: 'Embedded data. For real-time use the Bacen SGS API (series 432).',
       },
     });
 
@@ -216,7 +216,7 @@ describe('sync-daily-golden-vectors', () => {
         freshReferenceDate: '2026-06-26',
         staleReferenceDate: '2026-06-23',
         capturadoEm: '2026-06-27',
-        staleWarning: 'Embedded data. For real-time use @br-validators/adapters-ptax',
+        staleWarning: 'Embedded data. For real-time use the Bacen PTAX API (Olinda).',
       },
     });
 
@@ -265,7 +265,7 @@ describe('sync-daily-golden-vectors', () => {
         freshReferenceDate: '2026-06-26',
         staleReferenceDate: '2026-06-23',
         capturadoEm: '2026-06-27',
-        staleWarning: 'Embedded data. For real-time use @br-validators/adapters-ptax',
+        staleWarning: 'Embedded data. For real-time use the Bacen PTAX API (Olinda).',
       },
     });
 

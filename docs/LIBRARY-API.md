@@ -1123,7 +1123,7 @@ import {
 | `getPtaxCotacoesPorMoeda(moeda)` | All embedded days for currency, newest first |
 | `PTAX_DATA_VERSION` | `DatasetMetadata` (`capturadoEm` aligns with embed capture day) |
 
-**Staleness (v1.9+):** every hit includes `dataReferencia` (ISO quote date), `isStale` (`true` when more than **1 business day** before Brazil local today), and `warning` when stale — points to `@br-validators/adapters-ptax` for live rates. Override evaluation with `options.asOfDate` (tests / deterministic jobs).
+**Staleness (v1.9+):** every hit includes `dataReferencia` (ISO quote date), `isStale` (`true` when more than **1 business day** before Brazil local today), and `warning` when stale — points to the official Bacen PTAX API (Olinda) for live rates. Override evaluation with `options.asOfDate` (tests / deterministic jobs).
 
 Golden vectors: USD último dia útil `2026-06-25`; USD `2026-06-23` historical; EUR último dia útil `2026-06-25`.
 
@@ -1134,7 +1134,7 @@ const latest = getPtaxUltimoDiaUtil('USD');
 // { cotacaoCompra, cotacaoVenda, dataReferencia: '2026-06-25', isStale: false, ... }
 
 getPtaxCotacao('USD', '2026-06-23');
-// { ..., isStale: true, warning: 'Embedded data. For real-time use @br-validators/adapters-ptax' }
+// { ..., isStale: true, warning: 'Embedded data. For real-time use the Bacen PTAX API (Olinda).' }
 ```
 
 CLI: `br-validators ptax lookup <moeda> [data] [--json] [--verbose]` — verbose prints `dataReferencia`, `isStale`, and `warning` when stale.
@@ -1654,6 +1654,6 @@ Security-related validation fixes are **patch** releases — see [SECURITY.md](.
 
 ## Out of scope for public API
 
-- HTTP clients (Correios, RFB) — separate `@br-validators/adapters` package
+- Live HTTP lookups are opt-in and out of the offline default entry; the CEP adapter ships as `@br-validators/core/cep-online` (see `docs/ONLINE-LOOKUP-CONTRACT.md`). Other live APIs remain out of scope.
 - Database migrations or ORM types
 - React/Vue input components — separate optional UI package

@@ -44,8 +44,8 @@ The full license text is in [LICENSE](../LICENSE). A copy must ship with every d
 
 Separate npm packages under the same org, **also MIT**:
 
-- `@br-validators/adapters-correios` — HTTP CEP lookup
-- `@br-validators/react` — UI helpers
+- `@br-validators/core/cep-online` — opt-in online CEP adapter (shipped in core)
+- Future live-query adapters and React masked-input hooks (not published as separate packages yet)
 
 Each must have its own LICENSE (MIT) and live in public GitHub repos. No proprietary dependencies required to use core validators.
 

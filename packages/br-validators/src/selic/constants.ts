@@ -19,7 +19,7 @@ export const SELIC_SGS_SERIE = 432;
 export const SELIC_EMBED_CALENDAR_DAYS = 90;
 
 export const SELIC_STALE_WARNING =
-  'Embedded data. For real-time use @br-validators/adapters-selic';
+  'Embedded data. For real-time use the Bacen SGS API (series 432).';
 
 /** Golden meta Selic 14,25% a.a. on 2026-06-18 (COPOM). */
 export const SELIC_GOLDEN_DATA_COPOM = '2026-06-18';

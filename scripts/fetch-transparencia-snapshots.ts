@@ -51,7 +51,7 @@ async function main(): Promise<void> {
       swaggerOk: swaggerProbe.ok,
       openapiOk: openapiProbe.ok,
       cadastroUrl: TRANSPARENCIA_CADASTRO_URL,
-      adapterPackage: '@br-validators/adapters-transparencia',
+      adapterPackage: 'transparencia-query-adapter (unpublished)',
       endpoints: TRANSPARENCIA_ENDPOINTS,
     };
 

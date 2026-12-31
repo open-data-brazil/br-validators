@@ -3,7 +3,7 @@
   "swaggerOk": true,
   "openapiOk": true,
   "cadastroUrl": "https://portaldatransparencia.gov.br/",
-  "adapterPackage": "@br-validators/adapters-transparencia",
+  "adapterPackage": "transparencia-query-adapter (unpublished)",
   "endpoints": [
     {
       "id": "ceis",
