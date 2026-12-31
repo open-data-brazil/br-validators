@@ -58,6 +58,7 @@
     "docs:build": "pnpm docs:api && pnpm --filter @br-validators/docs build",
     "docs:dev": "pnpm docs:api && pnpm --filter @br-validators/docs dev",
     "test:battery": "node tools/battery/run.mjs",
+    "fetch:data:manual": "pnpm fetch:data:iss-municipal && pnpm fetch:data:iss-munic-ibge && pnpm fetch:data:cep-faixas && pnpm fetch:data:cst && pnpm fetch:data:lc116 && pnpm fetch:data:esocial",
     "check:bundle-budgets": "node scripts/check-bundle-budgets.mjs"
   },
   "engines": {

@@ -1,0 +1,255 @@
+{
+  "budgets": {
+    "@br-validators/core": {
+      "gzipBytes": 276971,
+      "rawBytes": 3512642
+    },
+    "@br-validators/core/aeroportos": {
+      "gzipBytes": 18716,
+      "rawBytes": 97007
+    },
+    "@br-validators/core/anp-combustiveis": {
+      "gzipBytes": 100602,
+      "rawBytes": 985001
+    },
+    "@br-validators/core/bancos": {
+      "gzipBytes": 16669,
+      "rawBytes": 99515
+    },
+    "@br-validators/core/batch": {
+      "gzipBytes": 249946,
+      "rawBytes": 3384800
+    },
+    "@br-validators/core/boleto": {
+      "gzipBytes": 5875,
+      "rawBytes": 29611
+    },
+    "@br-validators/core/brcode": {
+      "gzipBytes": 6879,
+      "rawBytes": 30736
+    },
+    "@br-validators/core/cartao-credito": {
+      "gzipBytes": 2703,
+      "rawBytes": 11132
+    },
+    "@br-validators/core/cbo": {
+      "gzipBytes": 41270,
+      "rawBytes": 257456
+    },
+    "@br-validators/core/cep": {
+      "gzipBytes": 182806,
+      "rawBytes": 2640804
+    },
+    "@br-validators/core/cest": {
+      "gzipBytes": 40705,
+      "rawBytes": 280596
+    },
+    "@br-validators/core/cfop": {
+      "gzipBytes": 11124,
+      "rawBytes": 117185
+    },
+    "@br-validators/core/cnaes": {
+      "gzipBytes": 28033,
+      "rawBytes": 170531
+    },
+    "@br-validators/core/cnh": {
+      "gzipBytes": 2407,
+      "rawBytes": 9434
+    },
+    "@br-validators/core/cnis": {
+      "gzipBytes": 2564,
+      "rawBytes": 9961
+    },
+    "@br-validators/core/cnpj": {
+      "gzipBytes": 2764,
+      "rawBytes": 11729
+    },
+    "@br-validators/core/cnpj-motivos": {
+      "gzipBytes": 3628,
+      "rawBytes": 15148
+    },
+    "@br-validators/core/compare": {
+      "gzipBytes": 249352,
+      "rawBytes": 3385445
+    },
+    "@br-validators/core/cpf": {
+      "gzipBytes": 2201,
+      "rawBytes": 8630
+    },
+    "@br-validators/core/csosn": {
+      "gzipBytes": 2781,
+      "rawBytes": 11145
+    },
+    "@br-validators/core/cst": {
+      "gzipBytes": 4337,
+      "rawBytes": 25656
+    },
+    "@br-validators/core/data-catalog": {
+      "gzipBytes": 8007,
+      "rawBytes": 39540
+    },
+    "@br-validators/core/detect": {
+      "gzipBytes": 246931,
+      "rawBytes": 3357153
+    },
+    "@br-validators/core/diff": {
+      "gzipBytes": 249780,
+      "rawBytes": 3387348
+    },
+    "@br-validators/core/ean": {
+      "gzipBytes": 2204,
+      "rawBytes": 9420
+    },
+    "@br-validators/core/esocial": {
+      "gzipBytes": 15983,
+      "rawBytes": 92445
+    },
+    "@br-validators/core/feriados": {
+      "gzipBytes": 3811,
+      "rawBytes": 14823
+    },
+    "@br-validators/core/generate": {
+      "gzipBytes": 252328,
+      "rawBytes": 3379905
+    },
+    "@br-validators/core/ibge": {
+      "gzipBytes": 68553,
+      "rawBytes": 446365
+    },
+    "@br-validators/core/ibpt": {
+      "gzipBytes": 3141,
+      "rawBytes": 14672
+    },
+    "@br-validators/core/incoterms": {
+      "gzipBytes": 2144,
+      "rawBytes": 8980
+    },
+    "@br-validators/core/inscricao-estadual": {
+      "gzipBytes": 7756,
+      "rawBytes": 49710
+    },
+    "@br-validators/core/inscricao-estadual-produtor-rural": {
+      "gzipBytes": 2795,
+      "rawBytes": 11080
+    },
+    "@br-validators/core/inss": {
+      "gzipBytes": 2682,
+      "rawBytes": 11016
+    },
+    "@br-validators/core/irpf": {
+      "gzipBytes": 2386,
+      "rawBytes": 9916
+    },
+    "@br-validators/core/iss-municipal": {
+      "gzipBytes": 143552,
+      "rawBytes": 1379804
+    },
+    "@br-validators/core/lc116": {
+      "gzipBytes": 10658,
+      "rawBytes": 41840
+    },
+    "@br-validators/core/lookup": {
+      "gzipBytes": 1742,
+      "rawBytes": 8391
+    },
+    "@br-validators/core/mask": {
+      "gzipBytes": 248413,
+      "rawBytes": 3376537
+    },
+    "@br-validators/core/moedas": {
+      "gzipBytes": 5125,
+      "rawBytes": 25655
+    },
+    "@br-validators/core/natureza-juridica": {
+      "gzipBytes": 3832,
+      "rawBytes": 17811
+    },
+    "@br-validators/core/nbs": {
+      "gzipBytes": 19025,
+      "rawBytes": 142267
+    },
+    "@br-validators/core/ncm": {
+      "gzipBytes": 160793,
+      "rawBytes": 1034599
+    },
+    "@br-validators/core/nfe-chave": {
+      "gzipBytes": 3354,
+      "rawBytes": 12898
+    },
+    "@br-validators/core/nfe-cuf": {
+      "gzipBytes": 2782,
+      "rawBytes": 11353
+    },
+    "@br-validators/core/paises-bacen": {
+      "gzipBytes": 5443,
+      "rawBytes": 23969
+    },
+    "@br-validators/core/pis-pasep": {
+      "gzipBytes": 2241,
+      "rawBytes": 8872
+    },
+    "@br-validators/core/pix": {
+      "gzipBytes": 4941,
+      "rawBytes": 23882
+    },
+    "@br-validators/core/placa": {
+      "gzipBytes": 2058,
+      "rawBytes": 8916
+    },
+    "@br-validators/core/pncp-reference": {
+      "gzipBytes": 22369,
+      "rawBytes": 107494
+    },
+    "@br-validators/core/portos": {
+      "gzipBytes": 42556,
+      "rawBytes": 320940
+    },
+    "@br-validators/core/processo-judicial": {
+      "gzipBytes": 2821,
+      "rawBytes": 13246
+    },
+    "@br-validators/core/ptax": {
+      "gzipBytes": 26133,
+      "rawBytes": 242505
+    },
+    "@br-validators/core/renavam": {
+      "gzipBytes": 2296,
+      "rawBytes": 9214
+    },
+    "@br-validators/core/rg": {
+      "gzipBytes": 6695,
+      "rawBytes": 43050
+    },
+    "@br-validators/core/sanitize": {
+      "gzipBytes": 247641,
+      "rawBytes": 3378244
+    },
+    "@br-validators/core/selic": {
+      "gzipBytes": 4806,
+      "rawBytes": 21571
+    },
+    "@br-validators/core/simples-nacional": {
+      "gzipBytes": 3492,
+      "rawBytes": 16249
+    },
+    "@br-validators/core/telefone": {
+      "gzipBytes": 44750,
+      "rawBytes": 609267
+    },
+    "@br-validators/core/titulo-eleitor": {
+      "gzipBytes": 3594,
+      "rawBytes": 15922
+    },
+    "@br-validators/core/transparencia-snapshots": {
+      "gzipBytes": 2389,
+      "rawBytes": 10772
+    },
+    "@br-validators/core/tse-municipios": {
+      "gzipBytes": 96578,
+      "rawBytes": 610804
+    }
+  },
+  "measuredWith": "@br-validators/core@1.10.1-data.91",
+  "source": "subpath-sizes.json",
+  "tolerance": "10% plus floor of 512 B gzip / 4096 B raw"
+}

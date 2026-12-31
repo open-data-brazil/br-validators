@@ -1,7 +1,8 @@
 name: Bundle sizes
 
-# Report-only — uploads esbuild gzip sizes per @br-validators/core subpath.
-# No regression gate in v1 (see phase 35h).
+# Mede os tamanhos gzip por subpath do @br-validators/core, publica o relatório
+# e falha se algum subpath ultrapassar o orçamento versionado em
+# data/bundle-sizes/budgets.json.
 
 on:
   schedule:
@@ -32,6 +33,9 @@ jobs:
 
       - name: Measure bundle sizes
         run: pnpm measure:bundle-sizes
+
+      - name: Check bundle budgets
+        run: pnpm check:bundle-budgets
 
       - name: Upload size report artifact
         uses: actions/upload-artifact@v4

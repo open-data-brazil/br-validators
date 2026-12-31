@@ -11,6 +11,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Shared validation battery (`tools/battery/cases.json`, 253 cases, `pnpm test:battery`) executed in CI alongside the Rust port.
+- Deterministic randomized robustness test covering all validators and platform APIs.
+- README quick-start examples covered by an executable test suite.
+- Stable error-code catalog (`docs/ERROR-CODES.md`) with tests validating TypeScript unions.
+- Bundle-size budget gate (`data/bundle-sizes/budgets.json`, `pnpm check:bundle-budgets`) enforced in the bundle-sizes workflow.
+- Monthly manual-sources workflow (`.github/workflows/data-refresh-manual.yml`) opening a PR with refreshed ISS/CST/LC116/eSocial/CEP range data.
+- SBOM (SPDX) generation and build provenance attestations in the release workflow.
+
+### Changed
+
+- `pnpm verify` now runs the shared validation battery after building `@br-validators/core`.
+
 ## [1.10.1-data.91] - 2026-12-31
 
 ### Changed

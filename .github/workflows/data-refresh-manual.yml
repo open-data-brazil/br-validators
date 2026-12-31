@@ -1,0 +1,81 @@
+name: Monthly manual sources
+
+# Sources whose layouts need curation (ISS municipal, CST, LC 116, eSocial and CEP ranges).
+# Runs on the first day of each month and opens a PR with refreshed data for review.
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run fetches and verification without opening a PR'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: data-refresh-manual
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.DATA_REFRESH_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Refresh manual datasets
+        run: pnpm fetch:data:manual
+
+      - name: Regenerate coverage gaps
+        run: pnpm generate:coverage-gaps
+
+      - name: Verify monorepo
+        run: pnpm verify
+
+      - name: Detect changes
+        id: changes
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish PR
+        if: steps.changes.outputs.changed == 'true' && inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ secrets.DATA_REFRESH_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          branch="chore/manual-refresh-$(date -u +%Y-%m)-${{ github.run_number }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -A
+          git commit -m "chore(data): refresh manual sources ($(date -u +%Y-%m))"
+          git push origin "$branch"
+          body=$(cat <<EOF
+          Monthly refresh of manual datasets (ISS municipal, CST, LC 116, eSocial and CEP ranges).
+
+          Review the diffs under \`data/\` and \`packages/br-validators/src/\` before merging. Merging to \`main\` does not create a release automatically; follow the standard release flow after validating the data.
+          EOF
+          )
+          gh pr create --base main --head "$branch" \
+            --title "chore(data): refresh manual sources ($(date -u +%Y-%m))" \
+            --body "$body"
