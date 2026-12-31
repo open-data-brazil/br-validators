@@ -28,7 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - `pnpm verify` now runs the shared validation battery after building `@br-validators/core`.
-- Split CEP/telefone validation modules from their data lookups, cutting `generate`, `mask`, `batch`, `compare`, `diff`, `sanitize` and `detect` subpath bundles by about 90% (gzip); bundle budgets refreshed.
+- Split CEP/telefone validation modules from their data lookups, cutting `generate`, `mask`, `batch`, `compare`, `diff`, `sanitize` and `detect` subpath bundles by about 90% (gzip); bundle budgets and README/install-guide size tables refreshed.
 - CLI help descriptions for `rg` and `ie` now list all 27 UFs; `MIGRATION.md` deprecation table lists all legacy getter names.
 
 ## [1.10.1-data.91] - 2026-12-31
