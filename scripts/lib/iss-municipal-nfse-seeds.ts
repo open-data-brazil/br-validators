@@ -23,11 +23,13 @@
  * - Serra/ES — Lei 5.400/2021 (regra 5%, também 2% e 3%), via Prefeitura SEFA + CTM Lei 3833/2011.
  *
  * Rows below the 100-service threshold (e.g. Olímpia/SP, Quissamã/RJ) stay estimativa-only.
+ * Documented decisions: docs/ISS-MUNICIPAL-DECISIONS.md (covers issues #33, #34, #36).
  *
  * - Pato Branco/PR — LC 118/2025 Anexo Único (2% e.g. 1.01, 5% e.g. 15.02/22.01),
  *   via Câmara Municipal SAPL full-text HTML (NFSe file corroborates 2.0–5.0 at n=87).
  * Guarulhos/SP verified via Lei 5.986/2003 but its Prefeitura PDF is HTTP-only, which violates
  * the https leiUrl invariant — left estimation-only until an HTTPS official URL is available.
+ * Jundiaí/SP stays estimation-only pending official resolution of the 1% construction anomaly.
  * @see https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm#art8
  */
 

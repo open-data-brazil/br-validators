@@ -83,6 +83,10 @@ This index lists **what is missing or estimation-only** in `@br-validators/core`
 
 All 5,571 IBGE municipalities already resolve through the lookup cascade (`getIssMunicipalPorIbge` → MUNIC/IBGE fallback → LC 116 band); the remaining contribution work is replacing fallback/estimation rows with verified municipal legislation. See [ROADMAP.md](ROADMAP.md) S-09.
 
+### Documented estimation-only decisions
+
+Rows kept as estimation-only by explicit decision (below-threshold NFSe evidence, HTTP-only citation, or unresolved rate anomaly) are recorded in [ISS-MUNICIPAL-DECISIONS.md](ISS-MUNICIPAL-DECISIONS.md).
+
 ---
 
 ## RG — `@br-validators/core/rg`

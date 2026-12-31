@@ -26,6 +26,10 @@ See [OFFICIAL-SOURCES.md § RG](../OFFICIAL-SOURCES.md#rg--reference-index) for 
 
 None — `getRgPendingUfs()` is empty. File issues for DV upgrades or documented format corrections only.
 
+## Scope decision (tracker issue #22)
+
+The 24 format-only UFs (PR, RS, BA, AC, AL, AM, AP, DF, ES, GO, MA, MS, MT, PA, PB, CE, PE, PI, RN, RO, RR, SE, TO, plus SC as format-only with mask) are an intentional scope decision, not missing work: state issuers have not published a consistent official legacy-RG check-digit walkthrough. Per repository policy, DVs are never inferred from third-party sources or SEFAZ IE calculators; `getRgPendingUfs()` returns `[]` for UF registration. If an official SSP/IGP walkthrough is published, open a DV-upgrade issue using the guide [RG-CONTRIBUTOR-GUIDE.md](RG-CONTRIBUTOR-GUIDE.md).
+
 ## Maintainer checklist when merging a UF
 
 - [ ] `packages/br-validators/tests/vectors/rg.<uf>.official.json`

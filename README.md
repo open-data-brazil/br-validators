@@ -430,8 +430,8 @@ See [docs/COVERAGE-GAPS.md](docs/COVERAGE-GAPS.md) for the full index (machine-r
 | Gap | Status |
 |-----|--------|
 | ISS municipal — lookup coverage | **5,571/5,571** IBGE municipalities resolve via the 500-row primary embed → MUNIC/IBGE fallback → LC 116 band cascade |
-| ISS municipal — verified official rates | **450** municipalities with verified official rates; **5,071** MUNIC/IBGE fallback rows + **50** primary estimation-only rows still need municipal legislation citations — [Help wanted](#help-wanted--contribute) |
-| RG DV — 24 UFs format-only | [RG contributor guide](docs/community/RG-CONTRIBUTOR-GUIDE.md) |
+| ISS municipal — verified official rates | **450** municipalities with verified official rates; **5,071** MUNIC/IBGE fallback rows + **50** primary estimation-only rows still need municipal legislation citations — [documented decisions](docs/ISS-MUNICIPAL-DECISIONS.md) · [Help wanted](#help-wanted--contribute) |
+| RG DV — 24 UFs format-only | Intentional scope decision until official SSP/IGP DV walkthroughs are published — [RG scope](docs/community/RG-GOOD-FIRST-ISSUES.md#scope-decision-tracker-issue-22) · [contributor guide](docs/community/RG-CONTRIBUTOR-GUIDE.md) |
 | Alphanumeric CPF | Blocked — RFB spec not published |
 | Online CEP lookup | Implemented as opt-in `@br-validators/core/cep-online` (ViaCEP-compatible) — see [`docs/ONLINE-LOOKUP-CONTRACT.md`](docs/ONLINE-LOOKUP-CONTRACT.md) |
 
