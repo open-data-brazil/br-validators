@@ -76,9 +76,13 @@ npm install "https://github.com/open-data-brazil/br-validators/releases/download
 git checkout developing && git merge main && git push origin developing
 ```
 
+## Legacy npm tags
+
+The npm registry is retired; the last registry version is `1.10.1`. Tag `v1.10.0-data.47` exists in git but was never published to npm (token permission 404) and is superseded by the GitHub Release roll-up `1.10.1` and later releases. Do not re-publish old tags to npm; use the GitHub Release tarballs instead. See [DATA-SOURCE-MAINTENANCE.md](DATA-SOURCE-MAINTENANCE.md#automated-github-release-on-data-drift).
+
 ## `main` protection
 
-- Required status check: **test** (CI workflow)
+- Required status checks: **test** and **docs** (CI workflow) and **playground smoke** (E2E workflow); the local CI contract is documented in [CI-CONTRACT.md](CI-CONTRACT.md)
 - Required pull request review: **1** approving review
 - Releases use tags — **no** npm account, `npm login` or publish token involved
 

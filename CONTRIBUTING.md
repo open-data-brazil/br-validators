@@ -69,12 +69,12 @@ Branch naming: `feat/`, `fix/`, `docs/`, `test/`, `chore/`
 ### 4. Verify (when toolchain exists)
 
 ```bash
-pnpm test
-pnpm lint
-pnpm typecheck
+pnpm hooks:install   # once — runs the CI contract hook before pushing to main
+pnpm verify:ci      # pnpm verify + Playwright playground smoke (see docs/CI-CONTRACT.md)
 ```
 
-Until scaffold exists, document manual verification in PR.
+Before pushing to `main`, see [docs/CI-CONTRACT.md](docs/CI-CONTRACT.md); required checks
+include `CI / test`, `CI / docs` and `E2E / playground smoke`.
 
 ### 5. Pull request
 
@@ -86,6 +86,7 @@ PR description must include:
 - [ ] Official source link (if algorithm change)
 - [ ] Test vectors added
 - [ ] CHANGELOG updated
+- [ ] `pnpm verify:ci` passed (including Playwright smoke when playground/core changed) — see [docs/CI-CONTRACT.md](docs/CI-CONTRACT.md)
 - [ ] No breaking change OR marked as breaking with migration note
 - [ ] MIT-compatible only
 

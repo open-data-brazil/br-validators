@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ "${SKIP_CI_CONTRACT:-}" == "1" ]]; then
+  echo "CI contract skipped via SKIP_CI_CONTRACT=1" >&2
+  exit 0
+fi
+
+remote="${1:-origin}"
+pushing_main=0
+while read -r _local_ref _local_sha remote_ref _remote_sha; do
+  if [[ "$remote_ref" == "refs/heads/main" ]]; then
+    pushing_main=1
+  fi
+done
+
+if [[ "$pushing_main" == "1" ]]; then
+  echo "CI contract: running pnpm verify:ci before pushing to ${remote} main..." >&2
+  pnpm verify:ci
+fi

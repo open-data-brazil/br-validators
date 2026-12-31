@@ -55,6 +55,8 @@ Example mandatory vector: CNPJ `12ABC34501DE35` (RFB FAQ Q14).
 3. If coverage drops below 100%, add **real** tests — not snapshot-only or empty asserts.
 4. Never claim "tests pass" without running commands.
 
-## CI
+## CI contract
 
-GitHub Actions enforces the same gates — see `.github/workflows/ci.yml`.
+GitHub Actions enforces these gates plus docs and E2E — see `docs/CI-CONTRACT.md`.
+Before pushing to `main`, run `pnpm verify:ci` (includes Playwright playground smoke) or
+enable the repo hook with `pnpm hooks:install`. Never push directly to `main` with red CI.

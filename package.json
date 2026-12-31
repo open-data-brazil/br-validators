@@ -59,7 +59,9 @@
     "docs:dev": "pnpm docs:api && pnpm --filter @br-validators/docs dev",
     "test:battery": "node tools/battery/run.mjs",
     "fetch:data:manual": "pnpm fetch:data:iss-municipal && pnpm fetch:data:iss-munic-ibge && pnpm fetch:data:cep-faixas && pnpm fetch:data:cst && pnpm fetch:data:lc116 && pnpm fetch:data:esocial",
-    "check:bundle-budgets": "node scripts/check-bundle-budgets.mjs"
+    "check:bundle-budgets": "node scripts/check-bundle-budgets.mjs",
+    "verify:ci": "pnpm verify && pnpm --filter @br-validators/playground test:e2e",
+    "hooks:install": "git config core.hooksPath .githooks"
   },
   "engines": {
     "node": "^20.0.0 || >=22.0.0"

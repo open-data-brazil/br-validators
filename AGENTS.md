@@ -81,6 +81,7 @@ Creates `.cursor/rules/_task-active.mdc` (`alwaysApply: false`, gitignored). **D
 5. Smallest diff; one logical change per commit.
 6. Verify after each edit — do not claim tests passed without running them.
 7. English only in all artifacts.
+8. Before pushing to `main`, follow [docs/CI-CONTRACT.md](docs/CI-CONTRACT.md): `pnpm verify:ci` (verify + Playwright smoke) must pass; never push with red CI.
 
 ---
 
@@ -92,6 +93,7 @@ Creates `.cursor/rules/_task-active.mdc` (`alwaysApply: false`, gitignored). **D
 | [docs/GLOSSARY.md](docs/GLOSSARY.md) | Domain terms |
 | [docs/API-CONTRACT.md](docs/API-CONTRACT.md) | API sketch |
 | [docs/use-cases/](docs/use-cases/) | Use case files |
+| [docs/CI-CONTRACT.md](docs/CI-CONTRACT.md) | Required checks + local gate (`pnpm verify:ci`) before pushing to `main` |
 
 ---
 

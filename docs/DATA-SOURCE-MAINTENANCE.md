@@ -110,15 +110,15 @@ If the Gov.br calendar URL moves:
 
 ---
 
-## Automated npm publish on data drift
+## Automated GitHub Release on data drift
 
 When the daily bot detects real drift, it PATCH-bumps all six packages and triggers [release.yml](../.github/workflows/release.yml) via git tag.
 
 **One-time setup:** add GitHub Actions secret `DATA_REFRESH_GITHUB_TOKEN` (fine-grained PAT with `main` bypass) — see [BRANCHING.md § Automated data refresh publish](BRANCHING.md#automated-data-refresh-publish-daily-bot).
 
-Without the PAT, the bot opens a PR; after merge, [data-refresh-tag-on-merge.yml](../.github/workflows/data-refresh-tag-on-merge.yml) pushes the tag and npm publish runs.
+Without the PAT, the bot opens a PR; after merge, [data-refresh-tag-on-merge.yml](../.github/workflows/data-refresh-tag-on-merge.yml) pushes the tag and the GitHub Release workflow runs. **No npm registry publish occurs** — the last registry version was `1.10.1`; every newer version is distributed as GitHub Release tarballs (see `docs/BRANCHING.md`).
 
-### Why the bot ran but npm stayed on the old version
+### Why the bot ran but the release stayed on the old version
 
 1. **PATCH gate (fixed v1.8.3)** — previously required `totalAdicionados > 0`; field-only drift (`~alterados`) did not trigger a PATCH bump. Gate logic: `scripts/lib/should-patch-release.ts`.
 2. **Zero drift on `main`** — if embedded JSON was already committed (manual `pnpm data:refresh`), the scheduled run reports `datasetsAlterados: 0` and only commits reports.
