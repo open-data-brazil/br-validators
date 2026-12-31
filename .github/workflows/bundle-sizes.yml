@@ -11,6 +11,16 @@ on:
   push:
     tags:
       - 'v*'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'packages/br-validators/**'
+      - 'data/bundle-sizes/**'
+      - 'scripts/measure-subpath-sizes.ts'
+      - 'scripts/lib/measure-subpath-sizes.ts'
+      - 'scripts/check-bundle-budgets.mjs'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/bundle-sizes.yml'
 
 permissions:
   contents: read

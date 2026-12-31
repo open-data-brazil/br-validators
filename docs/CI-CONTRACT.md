@@ -11,7 +11,7 @@
 | `test` | [`.github/workflows/ci.yml`](../.github/workflows/ci.yml) | every push/PR | `pnpm verify` |
 | `docs` | [`.github/workflows/ci.yml`](../.github/workflows/ci.yml) | every push/PR | `pnpm docs:api && pnpm --filter @br-validators/docs test && pnpm docs:build` |
 | `playground smoke` | [`.github/workflows/e2e.yml`](../.github/workflows/e2e.yml) | changes under `apps/playground/**`, `packages/br-validators/**`, `pnpm-lock.yaml` or the workflow | `pnpm --filter @br-validators/playground test:e2e` |
-| Bundle budgets | [`.github/workflows/bundle-sizes.yml`](../.github/workflows/bundle-sizes.yml) | schedule, tags and bundle-affecting PRs | `pnpm measure:bundle-sizes && pnpm check:bundle-budgets` |
+| Bundle budgets | [`.github/workflows/bundle-sizes.yml`](../.github/workflows/bundle-sizes.yml) | schedule, tags and PRs touching `packages/br-validators/**`, `data/bundle-sizes/**` or measurement scripts | `pnpm measure:bundle-sizes && pnpm check:bundle-budgets` |
 
 `test` includes the shared validation battery (`pnpm test:battery`), lint, typecheck,
 100% core/CLI coverage, script tests, subpath integration and all builds.
