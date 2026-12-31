@@ -202,6 +202,7 @@ async function main(): Promise<void> {
     await writeCoverageGapArtifacts({
       ibgeMunicipiosPath: IBGE_MUNICIPIOS_PATH,
       issMunicipalPath: issPath,
+      issMunicIbgePath: path.join(ISS_DATA_DIR, 'iss-munic-ibge.json'),
       outputDir: path.join(ROOT, 'data/coverage-gaps'),
       markdownPath: path.join(ROOT, 'docs/COVERAGE-GAPS.md'),
     });

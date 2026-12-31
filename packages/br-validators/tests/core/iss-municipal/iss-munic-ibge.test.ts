@@ -21,6 +21,7 @@ import {
   ISS_MUNICIPAL_LC116_MAX,
   ISS_MUNICIPAL_LC116_MIN,
 } from '../../../src/iss-municipal/index.js';
+import { getAllMunicipios } from '../../../src/ibge/lookup.js';
 import vectors from '../../vectors/iss-munic-ibge.official.json';
 
 describe('ISS MUNIC/IBGE — official golden vectors', () => {
@@ -51,6 +52,14 @@ describe('ISS MUNIC/IBGE — official golden vectors', () => {
     expect(getIssMunicIbgePorIbge(vectors.negative.notFoundIbge)).toBeUndefined();
     expect(getIssMunicIbgePorIbge('')).toBeUndefined();
     expect(getIssMunicIbgePorIbge(0)).toBeUndefined();
+  });
+
+  it('covers every IBGE municipality through the lookup cascade', () => {
+    const ibge = getAllMunicipios();
+    expect(ibge.length).toBe(vectors.municIbgeCount + 500);
+    for (const municipio of ibge) {
+      expect(lookupIssMunicipalPorIbge(municipio.codigo)).toBeDefined();
+    }
   });
 
   it('exposes MUNIC/IBGE metadata and embed count', () => {

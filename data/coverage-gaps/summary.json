@@ -2,225 +2,309 @@
   "issMunicipal": {
     "ibgeMunicipioTotal": 5571,
     "issEmbeddedTotal": 500,
-    "issNotEmbeddedTotal": 5071,
+    "issNotEmbeddedTotal": 0,
+    "issMunicIbgeFallbackTotal": 5071,
+    "issLookupCoveredTotal": 5571,
     "issEstimativaOnlyTotal": 50,
     "issOfficialMunicipalRateTotal": 450,
+    "issOfficialRateMissingTotal": 5121,
     "byUf": [
       {
         "uf": "AC",
         "ibgeTotal": 22,
         "embedded": 1,
-        "notEmbedded": 21,
+        "notEmbedded": 0,
+        "municIbgeFallback": 21,
+        "lookupCovered": 22,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 1
+        "officialMunicipalRate": 1,
+        "officialRateMissing": 21
       },
       {
         "uf": "AL",
         "ibgeTotal": 102,
         "embedded": 3,
-        "notEmbedded": 99,
+        "notEmbedded": 0,
+        "municIbgeFallback": 99,
+        "lookupCovered": 102,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 3
+        "officialMunicipalRate": 3,
+        "officialRateMissing": 99
       },
       {
         "uf": "AP",
         "ibgeTotal": 16,
         "embedded": 2,
-        "notEmbedded": 14,
+        "notEmbedded": 0,
+        "municIbgeFallback": 14,
+        "lookupCovered": 16,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 2
+        "officialMunicipalRate": 2,
+        "officialRateMissing": 14
       },
       {
         "uf": "AM",
         "ibgeTotal": 62,
         "embedded": 2,
-        "notEmbedded": 60,
+        "notEmbedded": 0,
+        "municIbgeFallback": 60,
+        "lookupCovered": 62,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 2
+        "officialMunicipalRate": 2,
+        "officialRateMissing": 60
       },
       {
         "uf": "BA",
         "ibgeTotal": 417,
         "embedded": 25,
-        "notEmbedded": 392,
+        "notEmbedded": 0,
+        "municIbgeFallback": 392,
+        "lookupCovered": 417,
         "estimativaOnly": 1,
-        "officialMunicipalRate": 24
+        "officialMunicipalRate": 24,
+        "officialRateMissing": 393
       },
       {
         "uf": "CE",
         "ibgeTotal": 184,
         "embedded": 8,
-        "notEmbedded": 176,
+        "notEmbedded": 0,
+        "municIbgeFallback": 176,
+        "lookupCovered": 184,
         "estimativaOnly": 2,
-        "officialMunicipalRate": 6
+        "officialMunicipalRate": 6,
+        "officialRateMissing": 178
       },
       {
         "uf": "DF",
         "ibgeTotal": 1,
         "embedded": 1,
         "notEmbedded": 0,
+        "municIbgeFallback": 0,
+        "lookupCovered": 1,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 1
+        "officialMunicipalRate": 1,
+        "officialRateMissing": 0
       },
       {
         "uf": "ES",
         "ibgeTotal": 78,
         "embedded": 14,
-        "notEmbedded": 64,
+        "notEmbedded": 0,
+        "municIbgeFallback": 64,
+        "lookupCovered": 78,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 14
+        "officialMunicipalRate": 14,
+        "officialRateMissing": 64
       },
       {
         "uf": "GO",
         "ibgeTotal": 246,
         "embedded": 19,
-        "notEmbedded": 227,
+        "notEmbedded": 0,
+        "municIbgeFallback": 227,
+        "lookupCovered": 246,
         "estimativaOnly": 1,
-        "officialMunicipalRate": 18
+        "officialMunicipalRate": 18,
+        "officialRateMissing": 228
       },
       {
         "uf": "MA",
         "ibgeTotal": 217,
         "embedded": 7,
-        "notEmbedded": 210,
+        "notEmbedded": 0,
+        "municIbgeFallback": 210,
+        "lookupCovered": 217,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 7
+        "officialMunicipalRate": 7,
+        "officialRateMissing": 210
       },
       {
         "uf": "MT",
         "ibgeTotal": 142,
         "embedded": 18,
-        "notEmbedded": 124,
+        "notEmbedded": 0,
+        "municIbgeFallback": 124,
+        "lookupCovered": 142,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 18
+        "officialMunicipalRate": 18,
+        "officialRateMissing": 124
       },
       {
         "uf": "MS",
         "ibgeTotal": 79,
         "embedded": 14,
-        "notEmbedded": 65,
+        "notEmbedded": 0,
+        "municIbgeFallback": 65,
+        "lookupCovered": 79,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 14
+        "officialMunicipalRate": 14,
+        "officialRateMissing": 65
       },
       {
         "uf": "MG",
         "ibgeTotal": 853,
         "embedded": 57,
-        "notEmbedded": 796,
+        "notEmbedded": 0,
+        "municIbgeFallback": 796,
+        "lookupCovered": 853,
         "estimativaOnly": 2,
-        "officialMunicipalRate": 55
+        "officialMunicipalRate": 55,
+        "officialRateMissing": 798
       },
       {
         "uf": "PA",
         "ibgeTotal": 144,
         "embedded": 14,
-        "notEmbedded": 130,
+        "notEmbedded": 0,
+        "municIbgeFallback": 130,
+        "lookupCovered": 144,
         "estimativaOnly": 2,
-        "officialMunicipalRate": 12
+        "officialMunicipalRate": 12,
+        "officialRateMissing": 132
       },
       {
         "uf": "PB",
         "ibgeTotal": 223,
         "embedded": 5,
-        "notEmbedded": 218,
+        "notEmbedded": 0,
+        "municIbgeFallback": 218,
+        "lookupCovered": 223,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 5
+        "officialMunicipalRate": 5,
+        "officialRateMissing": 218
       },
       {
         "uf": "PR",
         "ibgeTotal": 399,
         "embedded": 31,
-        "notEmbedded": 368,
+        "notEmbedded": 0,
+        "municIbgeFallback": 368,
+        "lookupCovered": 399,
         "estimativaOnly": 2,
-        "officialMunicipalRate": 29
+        "officialMunicipalRate": 29,
+        "officialRateMissing": 370
       },
       {
         "uf": "PE",
         "ibgeTotal": 185,
         "embedded": 13,
-        "notEmbedded": 172,
+        "notEmbedded": 0,
+        "municIbgeFallback": 172,
+        "lookupCovered": 185,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 13
+        "officialMunicipalRate": 13,
+        "officialRateMissing": 172
       },
       {
         "uf": "PI",
         "ibgeTotal": 224,
         "embedded": 3,
-        "notEmbedded": 221,
+        "notEmbedded": 0,
+        "municIbgeFallback": 221,
+        "lookupCovered": 224,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 3
+        "officialMunicipalRate": 3,
+        "officialRateMissing": 221
       },
       {
         "uf": "RJ",
         "ibgeTotal": 92,
         "embedded": 43,
-        "notEmbedded": 49,
+        "notEmbedded": 0,
+        "municIbgeFallback": 49,
+        "lookupCovered": 92,
         "estimativaOnly": 9,
-        "officialMunicipalRate": 34
+        "officialMunicipalRate": 34,
+        "officialRateMissing": 58
       },
       {
         "uf": "RN",
         "ibgeTotal": 167,
         "embedded": 3,
-        "notEmbedded": 164,
+        "notEmbedded": 0,
+        "municIbgeFallback": 164,
+        "lookupCovered": 167,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 3
+        "officialMunicipalRate": 3,
+        "officialRateMissing": 164
       },
       {
         "uf": "RS",
         "ibgeTotal": 497,
         "embedded": 44,
-        "notEmbedded": 453,
+        "notEmbedded": 0,
+        "municIbgeFallback": 453,
+        "lookupCovered": 497,
         "estimativaOnly": 9,
-        "officialMunicipalRate": 35
+        "officialMunicipalRate": 35,
+        "officialRateMissing": 462
       },
       {
         "uf": "RO",
         "ibgeTotal": 52,
         "embedded": 5,
-        "notEmbedded": 47,
+        "notEmbedded": 0,
+        "municIbgeFallback": 47,
+        "lookupCovered": 52,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 5
+        "officialMunicipalRate": 5,
+        "officialRateMissing": 47
       },
       {
         "uf": "RR",
         "ibgeTotal": 15,
         "embedded": 1,
-        "notEmbedded": 14,
+        "notEmbedded": 0,
+        "municIbgeFallback": 14,
+        "lookupCovered": 15,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 1
+        "officialMunicipalRate": 1,
+        "officialRateMissing": 14
       },
       {
         "uf": "SC",
         "ibgeTotal": 295,
         "embedded": 33,
-        "notEmbedded": 262,
+        "notEmbedded": 0,
+        "municIbgeFallback": 262,
+        "lookupCovered": 295,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 33
+        "officialMunicipalRate": 33,
+        "officialRateMissing": 262
       },
       {
         "uf": "SP",
         "ibgeTotal": 645,
         "embedded": 127,
-        "notEmbedded": 518,
+        "notEmbedded": 0,
+        "municIbgeFallback": 518,
+        "lookupCovered": 645,
         "estimativaOnly": 22,
-        "officialMunicipalRate": 105
+        "officialMunicipalRate": 105,
+        "officialRateMissing": 540
       },
       {
         "uf": "SE",
         "ibgeTotal": 75,
         "embedded": 3,
-        "notEmbedded": 72,
+        "notEmbedded": 0,
+        "municIbgeFallback": 72,
+        "lookupCovered": 75,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 3
+        "officialMunicipalRate": 3,
+        "officialRateMissing": 72
       },
       {
         "uf": "TO",
         "ibgeTotal": 139,
         "embedded": 4,
-        "notEmbedded": 135,
+        "notEmbedded": 0,
+        "municIbgeFallback": 135,
+        "lookupCovered": 139,
         "estimativaOnly": 0,
-        "officialMunicipalRate": 4
+        "officialMunicipalRate": 4,
+        "officialRateMissing": 135
       }
     ]
   },

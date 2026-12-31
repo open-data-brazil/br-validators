@@ -13,6 +13,7 @@ const ROOT = path.resolve(__dirname, '..');
 
 const IBGE_MUNICIPIOS_PATH = path.join(ROOT, 'packages/br-validators/src/ibge/data/municipios.json');
 const ISS_MUNICIPAL_PATH = path.join(ROOT, 'packages/br-validators/src/iss-municipal/data/iss-municipal.json');
+const ISS_MUNIC_IBGE_PATH = path.join(ROOT, 'packages/br-validators/src/iss-municipal/data/iss-munic-ibge.json');
 const OUTPUT_DIR = path.join(ROOT, 'data/coverage-gaps');
 const MARKDOWN_PATH = path.join(ROOT, 'docs/COVERAGE-GAPS.md');
 
@@ -20,6 +21,7 @@ async function main(): Promise<void> {
   await writeCoverageGapArtifacts({
     ibgeMunicipiosPath: IBGE_MUNICIPIOS_PATH,
     issMunicipalPath: ISS_MUNICIPAL_PATH,
+    issMunicIbgePath: ISS_MUNIC_IBGE_PATH,
     outputDir: OUTPUT_DIR,
     markdownPath: MARKDOWN_PATH,
   });

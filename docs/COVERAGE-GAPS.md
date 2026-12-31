@@ -15,7 +15,7 @@ This index lists **what is missing or estimation-only** in `@br-validators/core`
 |---------|-------|----------------------------|-----|
 | **INSS employee contribution** | National (Anexo II) | [Portaria MPS/MF nº 6/2025](OFFICIAL-SOURCES.md#inss) | **None** — not per municipality |
 | **IRPF progressive (monthly)** | National | [RFB tables](OFFICIAL-SOURCES.md#irpf) | **None** — not per municipality |
-| **ISS municipal alíquota** | Per municipality (5.571 IBGE) | [LC 116 Art. 8 band](OFFICIAL-SOURCES.md#iss-municipal) + 27 capital legislation URLs | **5071** municipalities not in embed; **50** embedded rows are **estimation-only** |
+| **ISS municipal alíquota** | Per municipality (5571 IBGE) | [LC 116 Art. 8 band](OFFICIAL-SOURCES.md#iss-municipal) + MUNIC/IBGE fallback + 27 capital legislation URLs | **5571/5571** municipalities covered by lookup cascade; **450** verified official rates; **5071** MUNIC/IBGE fallback rows and **50** primary estimation-only rows |
 | **RG (Registro Geral)** | Per UF (27 states) | [§ RG index](OFFICIAL-SOURCES.md#rg--reference-index) | **24 UFs** format-only — no published official DV walkthrough |
 
 ---
@@ -25,50 +25,53 @@ This index lists **what is missing or estimation-only** in `@br-validators/core`
 | Metric | Count |
 |--------|------:|
 | IBGE municipalities (total) | 5571 |
-| Embedded in library | 500 |
-| **Not embedded** (no lookup row) | **5071** |
+| Embedded in the primary library (500-row cut) | 500 |
+| MUNIC/IBGE fallback rows | 5071 |
+| **Lookup cascade covered** (embed + MUNIC/IBGE + LC 116) | **5571/5571** |
+| **Not embedded** (no lookup row even in cascade) | **0** |
 | Embedded with **official municipal rate** (verified legislation or NFSe-registered alíquota) | 450 |
+| **Official rate pending verified municipal law** (covered by fallback/estimation only) | **5121** |
 | Embedded with **estimation only** (LC 116 Art. 8 band — not verified municipal law) | **50** |
 
 ### Counts by UF
 
-| UF | IBGE total | Embedded | Not embedded | Estimation-only (embedded) | Official municipal rate (embedded) |
-|----|----------:|---------:|-------------:|---------------------------:|---------------------------------:|
-| **AC** | 22 | 1 | 21 | 0 | 1 |
-| **AL** | 102 | 3 | 99 | 0 | 3 |
-| **AP** | 16 | 2 | 14 | 0 | 2 |
-| **AM** | 62 | 2 | 60 | 0 | 2 |
-| **BA** | 417 | 25 | 392 | 1 | 24 |
-| **CE** | 184 | 8 | 176 | 2 | 6 |
-| **DF** | 1 | 1 | 0 | 0 | 1 |
-| **ES** | 78 | 14 | 64 | 0 | 14 |
-| **GO** | 246 | 19 | 227 | 1 | 18 |
-| **MA** | 217 | 7 | 210 | 0 | 7 |
-| **MT** | 142 | 18 | 124 | 0 | 18 |
-| **MS** | 79 | 14 | 65 | 0 | 14 |
-| **MG** | 853 | 57 | 796 | 2 | 55 |
-| **PA** | 144 | 14 | 130 | 2 | 12 |
-| **PB** | 223 | 5 | 218 | 0 | 5 |
-| **PR** | 399 | 31 | 368 | 2 | 29 |
-| **PE** | 185 | 13 | 172 | 0 | 13 |
-| **PI** | 224 | 3 | 221 | 0 | 3 |
-| **RJ** | 92 | 43 | 49 | 9 | 34 |
-| **RN** | 167 | 3 | 164 | 0 | 3 |
-| **RS** | 497 | 44 | 453 | 9 | 35 |
-| **RO** | 52 | 5 | 47 | 0 | 5 |
-| **RR** | 15 | 1 | 14 | 0 | 1 |
-| **SC** | 295 | 33 | 262 | 0 | 33 |
-| **SP** | 645 | 127 | 518 | 22 | 105 |
-| **SE** | 75 | 3 | 72 | 0 | 3 |
-| **TO** | 139 | 4 | 135 | 0 | 4 |
+| UF | IBGE total | Primary embed | MUNIC/IBGE fallback | Lookup covered | Not embedded | Official rate | Estimation-only |
+|----|----------:|-------------:|--------------------:|---------------:|-------------:|-------------:|----------------:|
+| **AC** | 22 | 1 | 21 | 22 | 0 | 1 | 0 |
+| **AL** | 102 | 3 | 99 | 102 | 0 | 3 | 0 |
+| **AP** | 16 | 2 | 14 | 16 | 0 | 2 | 0 |
+| **AM** | 62 | 2 | 60 | 62 | 0 | 2 | 0 |
+| **BA** | 417 | 25 | 392 | 417 | 0 | 24 | 1 |
+| **CE** | 184 | 8 | 176 | 184 | 0 | 6 | 2 |
+| **DF** | 1 | 1 | 0 | 1 | 0 | 1 | 0 |
+| **ES** | 78 | 14 | 64 | 78 | 0 | 14 | 0 |
+| **GO** | 246 | 19 | 227 | 246 | 0 | 18 | 1 |
+| **MA** | 217 | 7 | 210 | 217 | 0 | 7 | 0 |
+| **MT** | 142 | 18 | 124 | 142 | 0 | 18 | 0 |
+| **MS** | 79 | 14 | 65 | 79 | 0 | 14 | 0 |
+| **MG** | 853 | 57 | 796 | 853 | 0 | 55 | 2 |
+| **PA** | 144 | 14 | 130 | 144 | 0 | 12 | 2 |
+| **PB** | 223 | 5 | 218 | 223 | 0 | 5 | 0 |
+| **PR** | 399 | 31 | 368 | 399 | 0 | 29 | 2 |
+| **PE** | 185 | 13 | 172 | 185 | 0 | 13 | 0 |
+| **PI** | 224 | 3 | 221 | 224 | 0 | 3 | 0 |
+| **RJ** | 92 | 43 | 49 | 92 | 0 | 34 | 9 |
+| **RN** | 167 | 3 | 164 | 167 | 0 | 3 | 0 |
+| **RS** | 497 | 44 | 453 | 497 | 0 | 35 | 9 |
+| **RO** | 52 | 5 | 47 | 52 | 0 | 5 | 0 |
+| **RR** | 15 | 1 | 14 | 15 | 0 | 1 | 0 |
+| **SC** | 295 | 33 | 262 | 295 | 0 | 33 | 0 |
+| **SP** | 645 | 127 | 518 | 645 | 0 | 105 | 22 |
+| **SE** | 75 | 3 | 72 | 75 | 0 | 3 | 0 |
+| **TO** | 139 | 4 | 135 | 139 | 0 | 4 | 0 |
 
 ### Machine-readable lists
 
 | File | Description | Rows |
 |------|-------------|-----:|
-| [iss-municipal-not-embedded.json](../data/coverage-gaps/iss-municipal-not-embedded.json) | Municipalities with **no** ISS row in the library | 5071 |
-| [iss-municipal-estimativa-only.json](../data/coverage-gaps/iss-municipal-estimativa-only.json) | Embedded rows using LC 116 band only — **need municipal legislation citation** | 50 |
-| [iss-municipal-official-rate.json](../data/coverage-gaps/iss-municipal-official-rate.json) | State capitals with municipal legislation URLs | 450 |
+| [iss-municipal-not-embedded.json](../data/coverage-gaps/iss-municipal-not-embedded.json) | Municipalities with **no** ISS lookup row in the cascade | 0 |
+| [iss-municipal-estimativa-only.json](../data/coverage-gaps/iss-municipal-estimativa-only.json) | Primary rows using LC 116 band only — **need municipal legislation citation** | 50 |
+| [iss-municipal-official-rate.json](../data/coverage-gaps/iss-municipal-official-rate.json) | Municipalities with verified official rate URLs | 450 |
 | [summary.json](../data/coverage-gaps/summary.json) | Totals + per-UF counts | — |
 
 ### How to contribute ISS municipal data
@@ -78,7 +81,7 @@ This index lists **what is missing or estimation-only** in `@br-validators/core`
 3. PR checklist: update capital seed or fetch script, golden row in `tests/vectors/iss-municipal.official.json`, `docs/OFFICIAL-SOURCES.md`, run `pnpm fetch:data:iss-municipal` + `pnpm generate:coverage-gaps`.
 4. Set `estimativa: false` only when legislation URL is cited — never for NFSe emission validation.
 
-Full 5.570-municipality table: deferred — see [ROADMAP.md](ROADMAP.md) S-09.
+All 5,571 IBGE municipalities already resolve through the lookup cascade (`getIssMunicipalPorIbge` → MUNIC/IBGE fallback → LC 116 band); the remaining contribution work is replacing fallback/estimation rows with verified municipal legislation. See [ROADMAP.md](ROADMAP.md) S-09.
 
 ---
 

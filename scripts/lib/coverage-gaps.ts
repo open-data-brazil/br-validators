@@ -25,21 +25,31 @@ export interface MunicipioGapRow {
   uf: string;
 }
 
+export interface IssMunicIbgeRecord {
+  codigoIbge: number;
+}
+
 export interface UfIssGapCounts {
   uf: string;
   ibgeTotal: number;
   embedded: number;
   notEmbedded: number;
+  municIbgeFallback: number;
+  lookupCovered: number;
   estimativaOnly: number;
   officialMunicipalRate: number;
+  officialRateMissing: number;
 }
 
 export interface IssMunicipalGapTotals {
   ibgeMunicipioTotal: number;
   issEmbeddedTotal: number;
   issNotEmbeddedTotal: number;
+  issMunicIbgeFallbackTotal: number;
+  issLookupCoveredTotal: number;
   issEstimativaOnlyTotal: number;
   issOfficialMunicipalRateTotal: number;
+  issOfficialRateMissingTotal: number;
 }
 
 export interface IssMunicipalGapResult {
@@ -104,8 +114,11 @@ function initUfCounts(): Map<string, UfIssGapCounts> {
       ibgeTotal: 0,
       embedded: 0,
       notEmbedded: 0,
+      municIbgeFallback: 0,
+      lookupCovered: 0,
       estimativaOnly: 0,
       officialMunicipalRate: 0,
+      officialRateMissing: 0,
     });
   }
   return map;
@@ -122,11 +135,13 @@ function bumpUf(map: Map<string, UfIssGapCounts>, uf: string, field: keyof Omit<
 export function computeIssMunicipalGaps(
   ibgeMunicipios: readonly MunicipioRecord[],
   issRows: readonly IssEmbedRecord[],
+  municIbgeRows: readonly IssMunicIbgeRecord[] = [],
 ): IssMunicipalGapResult {
   const embeddedByCode = new Map<number, IssEmbedRecord>();
   for (const row of issRows) {
     embeddedByCode.set(row.codigoIbge, row);
   }
+  const municIbgeCodes = new Set(municIbgeRows.map((row) => row.codigoIbge));
 
   const byUfMap = initUfCounts();
   const notEmbedded: MunicipioGapRow[] = [];
@@ -137,16 +152,24 @@ export function computeIssMunicipalGaps(
     bumpUf(byUfMap, municipio.uf, 'ibgeTotal');
     const embedded = embeddedByCode.get(municipio.codigo);
     if (embedded === undefined) {
-      notEmbedded.push(toGapRow(municipio));
-      bumpUf(byUfMap, municipio.uf, 'notEmbedded');
+      bumpUf(byUfMap, municipio.uf, 'officialRateMissing');
+      if (municIbgeCodes.has(municipio.codigo)) {
+        bumpUf(byUfMap, municipio.uf, 'municIbgeFallback');
+        bumpUf(byUfMap, municipio.uf, 'lookupCovered');
+      } else {
+        notEmbedded.push(toGapRow(municipio));
+        bumpUf(byUfMap, municipio.uf, 'notEmbedded');
+      }
       continue;
     }
 
     bumpUf(byUfMap, municipio.uf, 'embedded');
+    bumpUf(byUfMap, municipio.uf, 'lookupCovered');
     const gapRow = toGapRow(embedded);
     if (embedded.estimativa) {
       estimativaOnly.push(gapRow);
       bumpUf(byUfMap, municipio.uf, 'estimativaOnly');
+      bumpUf(byUfMap, municipio.uf, 'officialRateMissing');
     } else {
       officialMunicipalRate.push(gapRow);
       bumpUf(byUfMap, municipio.uf, 'officialMunicipalRate');
@@ -168,8 +191,11 @@ export function computeIssMunicipalGaps(
       ibgeMunicipioTotal: ibgeMunicipios.length,
       issEmbeddedTotal: issRows.length,
       issNotEmbeddedTotal: notEmbedded.length,
+      issMunicIbgeFallbackTotal: municIbgeRows.length,
+      issLookupCoveredTotal: ibgeMunicipios.length - notEmbedded.length,
       issEstimativaOnlyTotal: estimativaOnly.length,
       issOfficialMunicipalRateTotal: officialMunicipalRate.length,
+      issOfficialRateMissingTotal: ibgeMunicipios.length - officialMunicipalRate.length,
     },
   };
 }
@@ -180,7 +206,7 @@ export function generateCoverageGapsMarkdown(result: IssMunicipalGapResult): str
   const ufTable = byUf
     .map(
       (row) =>
-        `| **${row.uf}** | ${String(row.ibgeTotal)} | ${String(row.embedded)} | ${String(row.notEmbedded)} | ${String(row.estimativaOnly)} | ${String(row.officialMunicipalRate)} |`,
+        `| **${row.uf}** | ${String(row.ibgeTotal)} | ${String(row.embedded)} | ${String(row.municIbgeFallback)} | ${String(row.lookupCovered)} | ${String(row.notEmbedded)} | ${String(row.officialMunicipalRate)} | ${String(row.estimativaOnly)} |`,
     )
     .join('\n');
 
@@ -202,7 +228,7 @@ export function generateCoverageGapsMarkdown(result: IssMunicipalGapResult): str
     '|---------|-------|----------------------------|-----|',
     '| **INSS employee contribution** | National (Anexo II) | [Portaria MPS/MF nº 6/2025](OFFICIAL-SOURCES.md#inss) | **None** — not per municipality |',
     '| **IRPF progressive (monthly)** | National | [RFB tables](OFFICIAL-SOURCES.md#irpf) | **None** — not per municipality |',
-    `| **ISS municipal alíquota** | Per municipality (5.571 IBGE) | [LC 116 Art. 8 band](OFFICIAL-SOURCES.md#iss-municipal) + 27 capital legislation URLs | **${String(totals.issNotEmbeddedTotal)}** municipalities not in embed; **${String(totals.issEstimativaOnlyTotal)}** embedded rows are **estimation-only** |`,
+    `| **ISS municipal alíquota** | Per municipality (${String(totals.ibgeMunicipioTotal)} IBGE) | [LC 116 Art. 8 band](OFFICIAL-SOURCES.md#iss-municipal) + MUNIC/IBGE fallback + 27 capital legislation URLs | **${String(totals.issLookupCoveredTotal)}/${String(totals.ibgeMunicipioTotal)}** municipalities covered by lookup cascade; **${String(totals.issOfficialMunicipalRateTotal)}** verified official rates; **${String(totals.issMunicIbgeFallbackTotal)}** MUNIC/IBGE fallback rows and **${String(totals.issEstimativaOnlyTotal)}** primary estimation-only rows |`,
     '| **RG (Registro Geral)** | Per UF (27 states) | [§ RG index](OFFICIAL-SOURCES.md#rg--reference-index) | **24 UFs** format-only — no published official DV walkthrough |',
     '',
     '---',
@@ -212,24 +238,27 @@ export function generateCoverageGapsMarkdown(result: IssMunicipalGapResult): str
     '| Metric | Count |',
     '|--------|------:|',
     `| IBGE municipalities (total) | ${String(totals.ibgeMunicipioTotal)} |`,
-    `| Embedded in library | ${String(totals.issEmbeddedTotal)} |`,
-    `| **Not embedded** (no lookup row) | **${String(totals.issNotEmbeddedTotal)}** |`,
+    `| Embedded in the primary library (500-row cut) | ${String(totals.issEmbeddedTotal)} |`,
+    `| MUNIC/IBGE fallback rows | ${String(totals.issMunicIbgeFallbackTotal)} |`,
+    `| **Lookup cascade covered** (embed + MUNIC/IBGE + LC 116) | **${String(totals.issLookupCoveredTotal)}/${String(totals.ibgeMunicipioTotal)}** |`,
+    `| **Not embedded** (no lookup row even in cascade) | **${String(totals.issNotEmbeddedTotal)}** |`,
     `| Embedded with **official municipal rate** (verified legislation or NFSe-registered alíquota) | ${String(totals.issOfficialMunicipalRateTotal)} |`,
+    `| **Official rate pending verified municipal law** (covered by fallback/estimation only) | **${String(totals.issOfficialRateMissingTotal)}** |`,
     `| Embedded with **estimation only** (LC 116 Art. 8 band — not verified municipal law) | **${String(totals.issEstimativaOnlyTotal)}** |`,
     '',
     '### Counts by UF',
     '',
-    '| UF | IBGE total | Embedded | Not embedded | Estimation-only (embedded) | Official municipal rate (embedded) |',
-    '|----|----------:|---------:|-------------:|---------------------------:|---------------------------------:|',
+    '| UF | IBGE total | Primary embed | MUNIC/IBGE fallback | Lookup covered | Not embedded | Official rate | Estimation-only |',
+    '|----|----------:|-------------:|--------------------:|---------------:|-------------:|-------------:|----------------:|',
     ufTable,
     '',
     '### Machine-readable lists',
     '',
     '| File | Description | Rows |',
     '|------|-------------|-----:|',
-    `| [iss-municipal-not-embedded.json](../data/coverage-gaps/iss-municipal-not-embedded.json) | Municipalities with **no** ISS row in the library | ${String(totals.issNotEmbeddedTotal)} |`,
-    `| [iss-municipal-estimativa-only.json](../data/coverage-gaps/iss-municipal-estimativa-only.json) | Embedded rows using LC 116 band only — **need municipal legislation citation** | ${String(totals.issEstimativaOnlyTotal)} |`,
-    `| [iss-municipal-official-rate.json](../data/coverage-gaps/iss-municipal-official-rate.json) | State capitals with municipal legislation URLs | ${String(totals.issOfficialMunicipalRateTotal)} |`,
+    `| [iss-municipal-not-embedded.json](../data/coverage-gaps/iss-municipal-not-embedded.json) | Municipalities with **no** ISS lookup row in the cascade | ${String(totals.issNotEmbeddedTotal)} |`,
+    `| [iss-municipal-estimativa-only.json](../data/coverage-gaps/iss-municipal-estimativa-only.json) | Primary rows using LC 116 band only — **need municipal legislation citation** | ${String(totals.issEstimativaOnlyTotal)} |`,
+    `| [iss-municipal-official-rate.json](../data/coverage-gaps/iss-municipal-official-rate.json) | Municipalities with verified official rate URLs | ${String(totals.issOfficialMunicipalRateTotal)} |`,
     `| [summary.json](../data/coverage-gaps/summary.json) | Totals + per-UF counts | — |`,
     '',
     '### How to contribute ISS municipal data',
@@ -239,7 +268,7 @@ export function generateCoverageGapsMarkdown(result: IssMunicipalGapResult): str
     '3. PR checklist: update capital seed or fetch script, golden row in `tests/vectors/iss-municipal.official.json`, `docs/OFFICIAL-SOURCES.md`, run `pnpm fetch:data:iss-municipal` + `pnpm generate:coverage-gaps`.',
     '4. Set `estimativa: false` only when legislation URL is cited — never for NFSe emission validation.',
     '',
-    'Full 5.570-municipality table: deferred — see [ROADMAP.md](ROADMAP.md) S-09.',
+    'All 5,571 IBGE municipalities already resolve through the lookup cascade (`getIssMunicipalPorIbge` → MUNIC/IBGE fallback → LC 116 band); the remaining contribution work is replacing fallback/estimation rows with verified municipal legislation. See [ROADMAP.md](ROADMAP.md) S-09.',
     '',
     '---',
     '',
@@ -289,6 +318,7 @@ export function buildCoverageGapSummaryJson(result: IssMunicipalGapResult): Cove
 export interface WriteCoverageGapArtifactsOptions {
   ibgeMunicipiosPath: string;
   issMunicipalPath: string;
+  issMunicIbgePath: string;
   outputDir: string;
   markdownPath: string;
 }
@@ -310,8 +340,12 @@ export async function writeCoverageGapArtifacts(options: WriteCoverageGapArtifac
     await readFile(options.issMunicipalPath, 'utf8'),
     options.issMunicipalPath,
   );
+  const municIbgeRows = parseJsonArray<IssMunicIbgeRecord>(
+    await readFile(options.issMunicIbgePath, 'utf8'),
+    options.issMunicIbgePath,
+  );
 
-  const gaps = computeIssMunicipalGaps(ibgeMunicipios, issRows);
+  const gaps = computeIssMunicipalGaps(ibgeMunicipios, issRows, municIbgeRows);
   const summary = buildCoverageGapSummaryJson(gaps);
   const markdown = generateCoverageGapsMarkdown(gaps);
 
