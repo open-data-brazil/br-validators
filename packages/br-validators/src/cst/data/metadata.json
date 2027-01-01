@@ -7,8 +7,8 @@
     "http://sped.rfb.gov.br/arquivo/download/1629",
     "http://sped.rfb.gov.br/arquivo/download/1630"
   ],
-  "capturadoEm": "2026-06-24",
-  "atualizadoEm": "2026-06-24T20:45:12.812Z",
+  "capturadoEm": "2027-01-01",
+  "atualizadoEm": "2027-01-01T14:31:47.650Z",
   "contagens": {
     "icms": 11,
     "ipi": 14,
@@ -24,7 +24,7 @@
   "verificacao": {
     "agendamento": "manual",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-06-24T20:45:12.812Z"
+    "ultimaExecucao": "2027-01-01T14:31:47.650Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#cst-situacao-tributaria"
 }

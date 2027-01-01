@@ -6,7 +6,7 @@
     "https://ftp.ibge.gov.br/Perfil_Municipios/2024/Base_de_Dados/Base_MUNIC_2024_20251107.xlsx"
   ],
   "attempts": 1,
-  "checkedAt": "2026-06-27T16:11:03.933Z",
-  "retainedEmbeddedDataFrom": "2026-06-27",
+  "checkedAt": "2027-01-01T14:27:20.181Z",
+  "retainedEmbeddedDataFrom": "2027-01-01",
   "message": "ISS MUNIC/IBGE fallback — 5071 municipalities (MUNIC 2024)"
 }

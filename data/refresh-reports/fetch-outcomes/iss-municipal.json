@@ -11,7 +11,7 @@
     "https://www.gov.br/nfse/pt-br"
   ],
   "attempts": 5,
-  "checkedAt": "2026-06-26T20:38:58.299Z",
-  "retainedEmbeddedDataFrom": "2026-06-26",
-  "message": "ISS municipal partial embed — 500 municipalities (27 capitals, 473 estimation rows)"
+  "checkedAt": "2027-01-01T14:27:19.753Z",
+  "retainedEmbeddedDataFrom": "2027-01-01",
+  "message": "ISS municipal partial embed — 500 municipalities (27 capitals, 50 estimation rows)"
 }
