@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Shared JSON Schema artifacts (`docs/schema/{validation-result,lookup-result,cep-online-record}.schema.json`), catalog hash lock (`scripts/lib/battery-catalog.test.ts`), contract/docs regression tests (`scripts/lib/contracts.test.ts`) and expanded error-metadata docs.
+- Browser-safe CLI `help <command>` support in `dispatchArgv` (`apps/cli/src/command-help.ts`) with regression tests matching Commander help for `cpf`, `cep`, `rg` and `ibge`.
+- Playground E2E coverage for online CEP cache reuse and NOT_FOUND errors, plus `aria-busy` on the lookup card and `@br-validators/core/cep-online` documentation in `docs/LIBRARY-API.md`.
 - Playground CEP workspace now offers an optional online ViaCEP lookup using `@br-validators/core/cep-online`, with loading/error/cached states and mocked E2E coverage.
 - Bundle-budget workflow now runs on bundle-affecting pull requests (`packages/br-validators/**`, `data/bundle-sizes/**` and measurement scripts), matching `docs/CI-CONTRACT.md`.
 - CI contract drift test (`scripts/lib/ci-contract.test.ts`) checks required workflows/checks, local hook scripts and contract documentation; playground online CEP error color uses the theme `--error` token.
