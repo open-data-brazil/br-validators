@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Playground CEP workspace now offers an optional online ViaCEP lookup using `@br-validators/core/cep-online`, with loading/error/cached states and mocked E2E coverage.
 - Bundle-budget workflow now runs on bundle-affecting pull requests (`packages/br-validators/**`, `data/bundle-sizes/**` and measurement scripts), matching `docs/CI-CONTRACT.md`.
+- CI contract drift test (`scripts/lib/ci-contract.test.ts`) checks required workflows/checks, local hook scripts and contract documentation; playground online CEP error color uses the theme `--error` token.
 - CI contract (`docs/CI-CONTRACT.md`, `.githooks/pre-push`, `pnpm verify:ci`, `pnpm hooks:install`) making `test`, `docs`, and `playground smoke` required checks before `main`; E2E now covers URL hydration/editing and the playground navigation race.
 - Documented ISS estimation-only decisions (`docs/ISS-MUNICIPAL-DECISIONS.md`) for Olímpia/SP, Quissamã/RJ, Jundiaí/SP and Guarulhos/SP (issues #33, #34, #36), with coverage-gap links and seed tests.
 - RG scope decision documenting the 24 format-only UFs as intentional until official SSP/IGP DV walkthroughs are published (issue #22).
