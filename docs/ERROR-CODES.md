@@ -23,6 +23,14 @@ and are not part of the contract; always compare by `code`.
 | `INVALID_FORMAT` | Lookup key has an invalid format |
 | `INVALID_INPUT` | Lookup key is empty or invalid |
 
+
+## Error metadata fields
+
+Optional fields may accompany `code`/`message` depending on the validator:
+`uf` (UF-scoped validators), `issuer` and `tipo` (NIS/NIT/PIS), `keyType` (PIX),
+`inputKind` (boleto), `brand` (credit card). `message` is human-readable English and
+never part of the programmatic contract.
+
 ## Rules
 
 - Add new codes in Rust (`types/validation.rs`, `types/lookup.rs`) and TypeScript

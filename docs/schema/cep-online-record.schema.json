@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Online CEP normalized record",
+  "type": "object",
+  "required": [
+    "cep",
+    "street",
+    "complement",
+    "district",
+    "city",
+    "state",
+    "ibge",
+    "ddd",
+    "source",
+    "cached"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "cep": { "type": "string", "pattern": "^[0-9]{8}$" },
+    "street": { "type": "string" },
+    "complement": { "type": "string" },
+    "district": { "type": "string" },
+    "city": { "type": "string" },
+    "state": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "ibge": { "type": "string" },
+    "ddd": { "type": "string" },
+    "source": { "type": "string", "minLength": 1 },
+    "cached": { "type": "boolean" }
+  }
+}

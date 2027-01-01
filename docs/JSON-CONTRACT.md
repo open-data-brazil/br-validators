@@ -22,10 +22,19 @@ Legacy `get*` helpers return `undefined`/`None`; structured `lookup*` helpers pr
 `@br-validators/core/cep-online` and Rust `br_validators::cep_online` (feature `cep-online`)
 follow `docs/ONLINE-LOOKUP-CONTRACT.md` with normalized records and stable error codes.
 
+## JSON Schema artifacts
+
+Machine-readable schemas live next to this document:
+
+- `docs/schema/validation-result.schema.json` — validation success/error envelope
+- `docs/schema/lookup-result.schema.json` — lookup success/error envelope
+- `docs/schema/cep-online-record.schema.json` — normalized online CEP record
+
 ## Versioned contract checks
 
 - `tools/battery/cases.json` (both repositories) is the shared executable validation battery
-  (253 cases across documents, contact, fiscal-financial, platform and datasets).
+  (253 cases across documents, contact, fiscal-financial, platform and datasets); its SHA-256
+  (`038f3e8f91a0474ff144cc399c0389dbb72084cbd16acd6775ca9ad8054bfbf6`) is locked by tests in both repositories.
 - Rust `tests/serde_contract.rs` checks `serde` round-trip and JSON keys for error codes,
   document formats, validation results and embedded data records.
 - Breaking changes to these shapes follow SemVer (major) and must update `MIGRATION.md`

@@ -210,6 +210,33 @@ getCepFaixaInfo('01310');
 
 ---
 
+## Online CEP adapter — `@br-validators/core/cep-online`
+
+Optional async ViaCEP-compatible lookup (timeout, retries, TTL cache). Full contract:
+[`ONLINE-LOOKUP-CONTRACT.md`](ONLINE-LOOKUP-CONTRACT.md) · schemas in
+[`docs/schema/`](schema/) · shared rules in [`JSON-CONTRACT.md`](JSON-CONTRACT.md).
+
+| Function | Signature | Behavior |
+|----------|-----------|----------|
+| `lookupCepOnline` | `(cep: string, options?: CepOnlineOptions) => Promise<CepOnlineResult>` | Validates CEP, fetches provider, caches successes; never throws |
+| `clearCepOnlineCache` | `() => void` | Clears the module-level default cache |
+| `CEP_ONLINE_DEFAULT_*` | constants | Endpoint (`viacep`), timeout (5000 ms), retries (2), retry delay (200 ms), cache TTL (24 h) |
+
+```typescript
+import { lookupCepOnline } from '@br-validators/core/cep-online';
+
+const result = await lookupCepOnline('01001-000');
+if (result.ok) {
+  console.log(result.value.city, result.value.state, result.value.cached);
+}
+// Failure: { ok: false, code: 'INVALID_CEP' | 'NOT_FOUND' | 'TIMEOUT' | 'HTTP_ERROR' | 'NETWORK_ERROR' | 'INVALID_RESPONSE', message }
+```
+
+Errors follow [`ERROR-CODES.md`](ERROR-CODES.md#error-metadata-fields) and the normalized
+record shape is locked by `docs/schema/cep-online-record.schema.json`.
+
+---
+
 ## Core API — Telefone
 
 | Function | Signature | Description |

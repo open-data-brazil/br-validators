@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LookupResult envelope",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": ["ok", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "ok": { "const": true },
+        "value": {}
+      }
+    },
+    {
+      "type": "object",
+      "required": ["ok", "code", "message"],
+      "additionalProperties": false,
+      "properties": {
+        "ok": { "const": false },
+        "code": {
+          "type": "string",
+          "enum": ["NOT_FOUND", "INVALID_FORMAT", "INVALID_INPUT"]
+        },
+        "message": { "type": "string", "minLength": 1 }
+      }
+    }
+  ]
+}

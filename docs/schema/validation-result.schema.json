@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ValidationResult envelope",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": ["ok", "value", "format"],
+      "additionalProperties": false,
+      "properties": {
+        "ok": { "const": true },
+        "value": { "type": "string" },
+        "format": { "type": "string", "minLength": 1 }
+      }
+    },
+    {
+      "type": "object",
+      "required": ["ok", "code", "message"],
+      "additionalProperties": false,
+      "properties": {
+        "ok": { "const": false },
+        "code": {
+          "type": "string",
+          "enum": [
+            "INVALID_LENGTH",
+            "INVALID_CHARACTER",
+            "INVALID_CHECK_DIGIT",
+            "KNOWN_INVALID_PATTERN",
+            "UNSUPPORTED_FORMAT",
+            "EMPTY_INPUT",
+            "UF_NOT_IMPLEMENTED"
+          ]
+        },
+        "message": { "type": "string", "minLength": 1 },
+        "uf": { "type": "string" },
+        "issuer": { "type": "string" },
+        "tipo": { "type": "string" },
+        "keyType": { "type": "string" },
+        "inputKind": { "type": "string" },
+        "brand": { "type": "string" }
+      }
+    }
+  ]
+}
