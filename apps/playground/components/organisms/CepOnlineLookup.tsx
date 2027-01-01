@@ -31,7 +31,7 @@ export function CepOnlineLookup({ cep }: Props) {
   };
 
   return (
-    <section className={styles.onlineCard} aria-live="polite">
+    <section className={styles.onlineCard} aria-live="polite" aria-busy={loading}>
       <h2 className={styles.onlineTitle}>{copy.title}</h2>
       <p className={styles.onlineHint}>{copy.hint}</p>
       <div className={styles.onlineActions}>

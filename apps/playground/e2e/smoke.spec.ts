@@ -72,3 +72,39 @@ test('CEP workspace online lookup uses ViaCEP adapter', async ({ page }) => {
   await expect(page.getByText('Praça da Sé')).toBeVisible();
   await expect(page.getByText('São Paulo / SP')).toBeVisible();
 });
+
+test('CEP workspace online lookup reuses cache on repeat and shows errors', async ({ page }) => {
+  let requests = 0;
+  await page.route('https://viacep.com.br/ws/01001000/json/', async (route) => {
+    requests += 1;
+    await route.fulfill({
+      status: 200,
+      headers: { 'content-type': 'application/json', 'access-control-allow-origin': '*' },
+      body: JSON.stringify({
+        cep: '01001-000',
+        logradouro: 'Praça da Sé',
+        localidade: 'São Paulo',
+        uf: 'SP',
+      }),
+    });
+  });
+  await page.goto('/cep?input=01001-000&uf=SP&tab=validate');
+  const button = page.getByRole('button', { name: 'Look up address online' });
+  await button.click();
+  await expect(page.getByText('Praça da Sé')).toBeVisible();
+  await button.click();
+  await expect(page.getByText('cached')).toBeVisible();
+  expect(requests).toBe(1);
+
+  await page.unroute('https://viacep.com.br/ws/01001000/json/');
+  await page.route('https://viacep.com.br/ws/20040020/json/', async (route) => {
+    await route.fulfill({
+      status: 404,
+      headers: { 'access-control-allow-origin': '*' },
+      body: 'not found',
+    });
+  });
+  await page.goto('/cep?input=20040-020&uf=SP&tab=validate');
+  await page.getByRole('button', { name: 'Look up address online' }).click();
+  await expect(page.getByText('CEP lookup failed: NOT_FOUND')).toBeVisible();
+});
