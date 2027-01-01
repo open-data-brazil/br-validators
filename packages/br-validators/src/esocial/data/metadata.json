@@ -5,22 +5,22 @@
   "endpoints": [
     "https://www.gov.br/esocial/pt-br/documentacao-tecnica/leiautes-esocial-versao-s-1-3-nt-06-2026/tabelas.html"
   ],
-  "capturadoEm": "2026-06-27",
-  "atualizadoEm": "2026-06-27T15:22:50.157Z",
+  "capturadoEm": "2027-01-01",
+  "atualizadoEm": "2027-01-01T14:31:52.015Z",
   "contagens": {
     "categorias": 47,
     "rubricas": 208
   },
   "alteracoes": {
-    "adicionados": 208,
+    "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-06-25"
+    "comparadoCom": "2026-06-27"
   },
   "verificacao": {
     "agendamento": "manual",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-06-27T15:22:50.157Z"
+    "ultimaExecucao": "2027-01-01T14:31:52.015Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#esocial"
 }

@@ -5,21 +5,21 @@
   "endpoints": [
     "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/UF"
   ],
-  "capturadoEm": "2026-06-23",
-  "atualizadoEm": "2026-06-23T16:50:26.699Z",
+  "capturadoEm": "2027-01-01",
+  "atualizadoEm": "2027-01-01T14:31:45.056Z",
   "contagens": {
     "faixas": 24649
   },
   "alteracoes": {
     "adicionados": 0,
     "removidos": 0,
-    "alterados": 0,
+    "alterados": 1,
     "comparadoCom": "2026-06-23"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-06-23T16:50:26.699Z"
+    "ultimaExecucao": "2027-01-01T14:31:45.056Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#cep-prefix-ranges"
 }

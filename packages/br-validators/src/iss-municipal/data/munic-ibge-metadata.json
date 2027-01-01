@@ -5,7 +5,7 @@
   "municPesquisaUrl": "https://www.ibge.gov.br/estatisticas/economicas/contabilidade/9078-pesquisa-de-informacoes-municipais.html",
   "issSidraTableId": null,
   "nota": "MUNIC 2024 public base has no ISS alíquota variable in SIDRA; v1 uses MUNIC survey universe + LC 116 Art. 8 legal band (2%–5%).",
-  "capturadoEm": "2026-06-27",
+  "capturadoEm": "2027-01-01",
   "contagens": {
     "municipios": 5071
   },

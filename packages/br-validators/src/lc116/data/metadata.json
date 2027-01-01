@@ -6,21 +6,21 @@
     "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
     "https://www.gov.br/nfse/pt-br/mei-e-demais-empresas/codigos-de-tributacao-nacional-nbs"
   ],
-  "capturadoEm": "2026-06-25",
-  "atualizadoEm": "2026-06-25T11:18:03.978Z",
+  "capturadoEm": "2027-01-01",
+  "atualizadoEm": "2027-01-01T14:31:50.671Z",
   "contagens": {
     "lc116": 200
   },
   "alteracoes": {
     "adicionados": 0,
     "removidos": 0,
-    "alterados": 0,
+    "alterados": 1,
     "comparadoCom": "2026-06-25"
   },
   "verificacao": {
     "agendamento": "manual",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-06-25T11:18:03.978Z"
+    "ultimaExecucao": "2027-01-01T14:31:50.671Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#lc116-iss-servicos"
 }
