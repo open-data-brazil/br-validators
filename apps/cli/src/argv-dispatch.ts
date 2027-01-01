@@ -1,4 +1,5 @@
 import { EXIT } from './constants.js';
+import { commandHelp, mainHelpLines } from './command-help.js';
 import { isReferenceLookupCommand, isReferenceSearchCommand } from './commands/reference-lookup/registry.js';
 import { isReferenceValidateCommand } from './commands/reference-lookup/validate.js';
 import {
@@ -203,9 +204,21 @@ function dispatchStandard(
 
 export function dispatchArgv(tokens: string[], io: CliIo): number {
   if (tokens.length === 0 || tokens.includes('--help') || tokens.includes('-h')) {
-    io.stdout.push('br-validators — 100% open-source Brazilian document validators');
-    io.stdout.push('Usage: br-validators <command> ...');
-    io.stdout.push('Commands: list · cpf · cnpj · cep · telefone · cnh · renavam · titulo-eleitor · processo-judicial · rg · nfe-chave · brcode · placa · pis-pasep · cnis · pix · boleto · cartao · cartao-credito · ean · ie · bancos · ibge · feriados · inss · irpf · tse-municipios · ddd · nfe-cuf · selic · iss-municipal · ptax · cst · csosn · natureza-juridica · nbs · cest · cnae · cfop · ncm · cbo · moedas · paises-bacen · incoterms · portos · aeroportos · detect · sanitize · mask · compare · batch · diff · generate');
+    io.stdout.push(...mainHelpLines());
+    return EXIT.OK;
+  }
+
+  if (tokens[0] === 'help') {
+    const target = tokens[1];
+    if (!target) {
+      io.stdout.push(...mainHelpLines());
+      return EXIT.OK;
+    }
+    const text = commandHelp(target);
+    if (text === null) {
+      return usage(io, `Unknown command: ${target}`);
+    }
+    io.stdout.push(...text.split('\n'));
     return EXIT.OK;
   }
 

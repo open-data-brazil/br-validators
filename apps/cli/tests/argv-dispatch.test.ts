@@ -90,6 +90,32 @@ describe('dispatchArgv', () => {
     expect(help.stdout.join('\n')).toContain('generate');
   });
 
+  it('prints command help via help subcommand', () => {
+    const out = io();
+    expect(dispatchArgv(['help', 'cpf'], out)).toBe(EXIT.OK);
+    expect(out.stdout.join('\n')).toContain('validate | format | strip');
+
+    const noArg = io();
+    expect(dispatchArgv(['help'], noArg)).toBe(EXIT.OK);
+    expect(noArg.stdout.join('\n')).toContain('Commands:');
+
+    const cep = io();
+    expect(dispatchArgv(['help', 'cep'], cep)).toBe(EXIT.OK);
+    expect(cep.stdout.join('\n')).toContain('faixa | online');
+
+    const rg = io();
+    expect(dispatchArgv(['help', 'rg'], rg)).toBe(EXIT.OK);
+    expect(rg.stdout.join('\n')).toContain('27 UFs');
+
+    const ibge = io();
+    expect(dispatchArgv(['help', 'ibge'], ibge)).toBe(EXIT.OK);
+    expect(ibge.stdout.join('\n')).toContain('lookup | list');
+
+    const unknown = io();
+    expect(dispatchArgv(['help', 'nope'], unknown)).toBe(EXIT.USAGE);
+    expect(unknown.stderr[0]).toContain('Unknown command');
+  });
+
   it('prints version', () => {
     const out = io();
     expect(dispatchArgv(['--version'], out)).toBe(EXIT.OK);
