@@ -9,37 +9,37 @@
   "golden": {
     "usdUltimoDiaUtil": {
       "moeda": "USD",
-      "data": "2026-12-30",
+      "data": "2026-12-31",
       "cotacaoCompra": 5.6762,
       "cotacaoVenda": 5.6768
     },
     "usdHistorico": {
       "moeda": "USD",
-      "data": "2026-08-28",
-      "dataBacen": "08-28-2026",
-      "cotacaoCompra": 5.1999,
-      "cotacaoVenda": 5.2005
+      "data": "2026-08-31",
+      "dataBacen": "08-31-2026",
+      "cotacaoCompra": 5.181,
+      "cotacaoVenda": 5.1816
     },
     "eurUltimoDiaUtil": {
       "moeda": "EUR",
-      "data": "2026-12-30",
-      "cotacaoCompra": 6.027,
-      "cotacaoVenda": 6.0288
+      "data": "2026-12-31",
+      "cotacaoCompra": 6.0088,
+      "cotacaoVenda": 6.0106
     },
     "historicoRange": {
       "moeda": "USD",
       "desde": "2026-06-20",
-      "ate": "2026-12-30",
+      "ate": "2026-12-31",
       "expectedRowCount": 84,
-      "firstDate": "2026-08-28",
-      "lastDate": "2026-12-30"
+      "firstDate": "2026-08-31",
+      "lastDate": "2026-12-31"
     }
   },
   "staleness": {
-    "asOfFresh": "2026-12-31",
-    "freshReferenceDate": "2026-12-30",
-    "staleReferenceDate": "2026-08-28",
-    "capturadoEm": "2026-12-31",
+    "asOfFresh": "2027-01-01",
+    "freshReferenceDate": "2026-12-31",
+    "staleReferenceDate": "2026-08-31",
+    "capturadoEm": "2027-01-01",
     "staleWarning": "Embedded data. For real-time use the Bacen PTAX API (Olinda)."
   }
 }

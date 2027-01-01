@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.1-data.92] - 2027-01-01
+
 ### Added
 
 - Shared JSON Schema artifacts (`docs/schema/{validation-result,lookup-result,cep-online-record}.schema.json`), catalog hash lock (`scripts/lib/battery-catalog.test.ts`), contract/docs regression tests (`scripts/lib/contracts.test.ts`) and expanded error-metadata docs.
@@ -36,6 +38,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Reference data refresh (daily bot) — **1.10.1 data #92**: 2 dataset(s) changed (+208 −0 ~1).
 - Staleness warnings now point to the official Bacen APIs (`Bacen SGS API (series 432)` and `Bacen PTAX API (Olinda)`) instead of unpublished adapter packages; `PNCP_ADAPTER_PACKAGE`/`TRANSPARENCIA_ADAPTER_PACKAGE` and endpoint registry values now describe unpublished adapters without fake package names; docs/RFCs reworded (issue #35).
 - Documented retired npm registry and legacy `v1.10.0-data.47` tag status in `docs/BRANCHING.md`/`docs/DATA-SOURCE-MAINTENANCE.md`; stale npm-publish docs refreshed (issue #32).
 - ISS coverage-gap report now includes a documented estimation-only decisions section; issues #20/#21 trackers superseded by the full 5,571-municipality lookup cascade report.

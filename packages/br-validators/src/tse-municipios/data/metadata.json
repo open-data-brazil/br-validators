@@ -5,8 +5,8 @@
   "endpoints": [
     "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip"
   ],
-  "capturadoEm": "2026-12-31",
-  "atualizadoEm": "2026-12-31T10:01:33.657Z",
+  "capturadoEm": "2027-01-01",
+  "atualizadoEm": "2027-01-01T10:32:31.777Z",
   "contagens": {
     "municipios": 5571
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-30"
+    "comparadoCom": "2026-12-31"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2026-12-31T10:01:33.657Z"
+    "ultimaExecucao": "2027-01-01T10:32:31.777Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#tse-municipios"
 }

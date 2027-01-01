@@ -5,7 +5,7 @@
     "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/cbo/servicos/downloads/cbo2002-ocupacao.csv"
   ],
   "attempts": 5,
-  "checkedAt": "2026-12-31T10:19:10.507Z",
-  "retainedEmbeddedDataFrom": "2026-12-31",
+  "checkedAt": "2027-01-01T10:50:00.425Z",
+  "retainedEmbeddedDataFrom": "2027-01-01",
   "message": "Official MTE CBO occupations CSV fetch succeeded."
 }

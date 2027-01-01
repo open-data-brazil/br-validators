@@ -1,6 +1,6 @@
 {
-  "executadoEm": "2026-12-31T10:19:19.670Z",
-  "runDate": "2026-12-31",
+  "executadoEm": "2027-01-01T10:50:08.868Z",
+  "runDate": "2027-01-01",
   "schedule": "diario",
   "agendamento": "diario",
   "datasets": [
@@ -11,7 +11,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "estados": 27,
@@ -20,19 +20,16 @@
     },
     {
       "id": "bancos",
-      "status": "changed",
+      "status": "unchanged",
       "alteracoes": {
         "adicionados": 0,
         "removidos": 0,
-        "alterados": 1,
-        "comparadoCom": "2026-12-30"
+        "alterados": 0,
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "bancos": 463
-      },
-      "camposAlterados": [
-        "participaCompe"
-      ]
+      }
     },
     {
       "id": "aeroportos",
@@ -41,7 +38,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "aeroportos": 533,
@@ -55,7 +52,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "municipios": 5571
@@ -68,7 +65,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "moedas": 154
@@ -81,7 +78,7 @@
         "adicionados": 10,
         "removidos": 10,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "cotacoes": 840,
@@ -96,7 +93,7 @@
         "adicionados": 1,
         "removidos": 1,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "observacoes": 90,
@@ -125,7 +122,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "paises": 253
@@ -138,7 +135,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "incoterms": 11
@@ -151,7 +148,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "ddds": 67
@@ -179,7 +176,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "cnaes": 1332
@@ -192,7 +189,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "cfop": 689
@@ -205,7 +202,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "naturezas": 90
@@ -218,7 +215,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "motivos": 61
@@ -231,7 +228,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "cargas": 12
@@ -257,7 +254,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "cest": 1018
@@ -327,7 +324,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-29"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "ncm": 10516
@@ -340,7 +337,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "cbo": 2694
@@ -379,7 +376,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "semanas": 1,
@@ -396,7 +393,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "modalidades": 20,
@@ -416,7 +413,7 @@
         "adicionados": 0,
         "removidos": 0,
         "alterados": 0,
-        "comparadoCom": "2026-12-30"
+        "comparadoCom": "2026-12-31"
       },
       "contagens": {
         "endpoints": 8,
@@ -435,7 +432,7 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-20",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 29
+      "consecutiveFailureDays": 30
     },
     {
       "datasetId": "portos",
@@ -447,15 +444,15 @@
       ],
       "retainedEmbeddedDataFrom": "2026-11-16",
       "documentationAction": "See docs/DATA-SOURCE-MAINTENANCE.md — update OFFICIAL-SOURCES.md, fetch script endpoint(s), and metadata.json, then run `pnpm data:refresh`.",
-      "consecutiveFailureDays": 29
+      "consecutiveFailureDays": 30
     }
   ],
   "resumo": {
     "datasetsVerificados": 30,
-    "datasetsAlterados": 3,
+    "datasetsAlterados": 2,
     "totalAdicionados": 208,
     "totalRemovidos": 0,
-    "totalAlterados": 2,
+    "totalAlterados": 1,
     "sourceAlerts": 2,
     "criticalAlerts": 2,
     "baselinesSelados": 0
