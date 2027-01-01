@@ -21,6 +21,7 @@ import {
   TITULO_ELEITOR_GOLDEN_PRIMARY,
 } from '@br-validators/core';
 import { dispatchArgv, parseArgv } from '../src/argv-dispatch.js';
+import packageJson from '../package.json' with { type: 'json' };
 import { EXIT } from '../src/constants.js';
 import vectors from '../../../packages/br-validators/tests/vectors/selic.official.json';
 import { PTAX_USD_OLDEST, PTAX_USD_SECOND_OLDEST } from './ptax-window.js';
@@ -114,6 +115,24 @@ describe('dispatchArgv', () => {
     const unknown = io();
     expect(dispatchArgv(['help', 'nope'], unknown)).toBe(EXIT.USAGE);
     expect(unknown.stderr[0]).toContain('Unknown command');
+
+    const subHelp = io();
+    expect(dispatchArgv(['cpf', '--help'], subHelp)).toBe(EXIT.OK);
+    expect(subHelp.stdout.join('\n')).toContain('validate | format | strip');
+
+    const cepHelp = io();
+    expect(dispatchArgv(['cep', '--help'], cepHelp)).toBe(EXIT.OK);
+    expect(cepHelp.stdout.join('\n')).toContain('faixa | online');
+
+    const topHelp = io();
+    expect(dispatchArgv(['--help'], topHelp)).toBe(EXIT.OK);
+    expect(topHelp.stdout.join('\n')).toContain('Commands:');
+  });
+
+  it('prints the version from package.json', () => {
+    const out = io();
+    expect(dispatchArgv(['--version'], out)).toBe(EXIT.OK);
+    expect(out.stdout[0]).toBe(packageJson.version);
   });
 
   it('prints version', () => {

@@ -652,6 +652,7 @@ export const pt = {
     city: 'Cidade / UF',
     ibge: 'IBGE',
     ddd: 'DDD',
+    source: 'Origem',
   },
 
 };

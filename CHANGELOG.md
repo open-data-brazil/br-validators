@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- CLI `--version` now reads the package version (both Commander and browser-safe dispatcher) instead of hardcoded alpha strings, with regression test; `--help` on subcommands (`cpf --help`, `cep --help`) routes to command help in the browser-safe dispatcher.
+- Online CEP docs guide (`apps/docs/guide/online-cep.md`, VitePress sidebar) and playground UX: changing the CEP clears stale lookup results, the result displays its provider `source`, and E2E covers the reset.
 - Shared JSON Schema artifacts (`docs/schema/{validation-result,lookup-result,cep-online-record}.schema.json`), catalog hash lock (`scripts/lib/battery-catalog.test.ts`), contract/docs regression tests (`scripts/lib/contracts.test.ts`) and expanded error-metadata docs.
 - Browser-safe CLI `help <command>` support in `dispatchArgv` (`apps/cli/src/command-help.ts`) with regression tests matching Commander help for `cpf`, `cep`, `rg` and `ibge`.
 - Playground E2E coverage for online CEP cache reuse and NOT_FOUND errors, plus `aria-busy` on the lookup card and `@br-validators/core/cep-online` documentation in `docs/LIBRARY-API.md`.

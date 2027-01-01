@@ -47,6 +47,13 @@ Shared contract for optional online CEP lookup in the TypeScript package
 - Provider payloads use ViaCEP field names (`logradouro`, `complemento`, `bairro`,
   `localidade`, `uf`, `ibge`, `ddd`); `{ "erro": true }` maps to `NOT_FOUND`.
 
+## Surfaces
+
+- TypeScript library: `@br-validators/core/cep-online` (`lookupCepOnline`, `clearCepOnlineCache`).
+- TypeScript playground: CEP document workspace **Look up address online** (loading, cached, error states).
+- Rust library: `br_validators::cep_online::CepOnlineClient` (feature `cep-online`).
+- Rust CLI: `br-validators cep online <cep> [--json] [--endpoint <template with {cep}>]`.
+
 ## Error codes
 
 | Code | Meaning |

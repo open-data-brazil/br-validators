@@ -1,4 +1,5 @@
 import { Command } from 'commander';
+import { CLI_VERSION } from './version.js';
 import { registerReferenceLookupCommands } from './commands/reference-lookup/register-program.js';
 import {
   handleBrCodeCli,
@@ -92,7 +93,7 @@ export function createProgram(): Command {
   program
     .name('br-validators')
     .description('100% open-source Brazilian document validators')
-    .version('0.10.0-alpha.0');
+    .version(CLI_VERSION);
 
   program
     .command('list')

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { validateCep } from '@br-validators/core';
 import { lookupCepOnline, type CepOnlineResult } from '@br-validators/core/cep-online';
 import { Button } from '@/components/atoms/Button';
@@ -16,6 +16,10 @@ export function CepOnlineLookup({ cep }: Props) {
   const copy = messages.cepOnline;
   const [result, setResult] = useState<CepOnlineResult | null>(null);
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    setResult(null);
+  }, [cep]);
   const validation = validateCep(cep.trim());
   const canLookup = validation.ok;
 
@@ -89,6 +93,10 @@ export function CepOnlineLookup({ cep }: Props) {
                 <dd>{result.value.ddd}</dd>
               </div>
             ) : null}
+            <div>
+              <dt>{copy.source}</dt>
+              <dd>{result.value.source}</dd>
+            </div>
           </dl>
         ) : (
           <p className={styles.onlineError} role="alert">

@@ -23,6 +23,7 @@ export default defineConfig({
           { text: 'Introduction', link: '/guide/' },
           { text: 'Install', link: '/guide/install' },
           { text: 'Framework adapters', link: '/guide/adapters' },
+          { text: 'Online CEP lookup', link: '/guide/online-cep' },
         ],
       },
       {

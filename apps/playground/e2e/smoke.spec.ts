@@ -71,6 +71,10 @@ test('CEP workspace online lookup uses ViaCEP adapter', async ({ page }) => {
   await page.getByRole('button', { name: 'Look up address online' }).click();
   await expect(page.getByText('Praça da Sé')).toBeVisible();
   await expect(page.getByText('São Paulo / SP')).toBeVisible();
+  await expect(page.getByText('viacep', { exact: true })).toBeVisible();
+
+  await page.getByLabel('Input').fill('20040-020');
+  await expect(page.getByText('Praça da Sé')).toBeHidden();
 });
 
 test('CEP workspace online lookup reuses cache on repeat and shows errors', async ({ page }) => {

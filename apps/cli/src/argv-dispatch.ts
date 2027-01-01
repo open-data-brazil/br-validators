@@ -1,5 +1,6 @@
 import { EXIT } from './constants.js';
 import { commandHelp, mainHelpLines } from './command-help.js';
+import { CLI_VERSION } from './version.js';
 import { isReferenceLookupCommand, isReferenceSearchCommand } from './commands/reference-lookup/registry.js';
 import { isReferenceValidateCommand } from './commands/reference-lookup/validate.js';
 import {
@@ -202,18 +203,8 @@ function dispatchStandard(
   return handler(action as 'validate' | 'format' | 'strip', value, opts, io);
 }
 
-export function dispatchArgv(tokens: string[], io: CliIo): number {
-  if (tokens.length === 0 || tokens.includes('--help') || tokens.includes('-h')) {
-    io.stdout.push(...mainHelpLines());
-    return EXIT.OK;
-  }
-
-  if (tokens[0] === 'help') {
-    const target = tokens[1];
-    if (!target) {
-      io.stdout.push(...mainHelpLines());
-      return EXIT.OK;
-    }
+function printHelp(io: CliIo, target: string | undefined): number {
+  if (target !== undefined) {
     const text = commandHelp(target);
     if (text === null) {
       return usage(io, `Unknown command: ${target}`);
@@ -221,9 +212,27 @@ export function dispatchArgv(tokens: string[], io: CliIo): number {
     io.stdout.push(...text.split('\n'));
     return EXIT.OK;
   }
+  io.stdout.push(...mainHelpLines());
+  return EXIT.OK;
+}
+
+export function dispatchArgv(tokens: string[], io: CliIo): number {
+  if (tokens.length === 0) {
+    return printHelp(io, undefined);
+  }
+
+  const helpFlag = tokens.includes('--help') || tokens.includes('-h');
+  if (helpFlag) {
+    const target = tokens.find((token) => !token.startsWith('-'));
+    return printHelp(io, target !== undefined && commandHelp(target) !== null ? target : undefined);
+  }
+
+  if (tokens[0] === 'help') {
+    return printHelp(io, tokens[1]);
+  }
 
   if (tokens.includes('--version') || tokens.includes('-V')) {
-    io.stdout.push('0.12.0-alpha.1');
+    io.stdout.push(CLI_VERSION);
     return EXIT.OK;
   }
 

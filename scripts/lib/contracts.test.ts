@@ -16,6 +16,7 @@ const REQUIRED_DOCS = [
   'docs/COVERAGE-GAPS.md',
   'docs/ISS-MUNICIPAL-DECISIONS.md',
   'docs/community/RG-GOOD-FIRST-ISSUES.md',
+  'apps/docs/guide/online-cep.md',
   'docs/schema/validation-result.schema.json',
   'docs/schema/lookup-result.schema.json',
   'docs/schema/cep-online-record.schema.json',
