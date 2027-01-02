@@ -5,8 +5,8 @@
   "endpoints": [
     "https://github.com/jonathands/dados-abertos-receita-cnpj/releases/download/2024.09/Motivos.zip"
   ],
-  "capturadoEm": "2027-01-01",
-  "atualizadoEm": "2027-01-01T10:47:12.265Z",
+  "capturadoEm": "2027-01-02",
+  "atualizadoEm": "2027-01-02T10:03:51.169Z",
   "contagens": {
     "motivos": 61
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-31"
+    "comparadoCom": "2027-01-01"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2027-01-01T10:47:12.265Z"
+    "ultimaExecucao": "2027-01-02T10:03:51.169Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#cnpj-motivos-situacao-cadastral"
 }

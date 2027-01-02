@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.1-data.93] - 2027-01-02
+
+### Changed
+
+- Reference data refresh (daily bot) — **1.10.1 data #93**: 2 dataset(s) changed (+208 −0 ~1).
+
 ### Added
 
 - Playground CEP lookup now ignores stale in-flight responses when the CEP changes, resets loading, and E2E covers delayed-route loading/`aria-busy` plus stale-result cancellation.

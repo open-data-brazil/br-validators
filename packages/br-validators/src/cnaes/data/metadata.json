@@ -5,8 +5,8 @@
   "endpoints": [
     "https://servicodados.ibge.gov.br/api/v2/cnae/subclasses"
   ],
-  "capturadoEm": "2027-01-01",
-  "atualizadoEm": "2027-01-01T10:32:43.766Z",
+  "capturadoEm": "2027-01-02",
+  "atualizadoEm": "2027-01-02T09:49:22.473Z",
   "contagens": {
     "cnaes": 1332
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-31"
+    "comparadoCom": "2027-01-01"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2027-01-01T10:32:43.766Z"
+    "ultimaExecucao": "2027-01-02T09:49:22.473Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#cnae-economic-activity"
 }

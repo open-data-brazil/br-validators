@@ -5,8 +5,8 @@
   "endpoints": [
     "https://iccwbo.org/resources-for-business/incoterms-rules/"
   ],
-  "capturadoEm": "2027-01-01",
-  "atualizadoEm": "2027-01-01T10:32:40.817Z",
+  "capturadoEm": "2027-01-02",
+  "atualizadoEm": "2027-01-02T09:49:19.517Z",
   "contagens": {
     "incoterms": 11
   },
@@ -14,12 +14,12 @@
     "adicionados": 0,
     "removidos": 0,
     "alterados": 0,
-    "comparadoCom": "2026-12-31"
+    "comparadoCom": "2027-01-01"
   },
   "verificacao": {
     "agendamento": "diario",
     "workflow": "data-refresh-bot.yml",
-    "ultimaExecucao": "2027-01-01T10:32:40.817Z"
+    "ultimaExecucao": "2027-01-02T09:49:19.517Z"
   },
   "documentacao": "docs/OFFICIAL-SOURCES.md#incoterms"
 }

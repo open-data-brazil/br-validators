@@ -8,9 +8,9 @@
   "consecutiveFailureDays": 0,
   "firstFailureDate": null,
   "lastFailureDate": null,
-  "lastSuccessDate": "2027-01-01",
+  "lastSuccessDate": "2027-01-02",
   "severity": "ok",
   "message": "Official source responded successfully.",
-  "retainedEmbeddedDataFrom": "2027-01-01",
+  "retainedEmbeddedDataFrom": "2027-01-02",
   "outcomeStatus": "ok"
 }
