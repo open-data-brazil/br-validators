@@ -21,6 +21,7 @@ import {
   TITULO_ELEITOR_GOLDEN_PRIMARY,
 } from '@br-validators/core';
 import { dispatchArgv, parseArgv } from '../src/argv-dispatch.js';
+import { mainHelpLines } from '../src/command-help.js';
 import packageJson from '../package.json' with { type: 'json' };
 import { EXIT } from '../src/constants.js';
 import vectors from '../../../packages/br-validators/tests/vectors/selic.official.json';
@@ -127,6 +128,18 @@ describe('dispatchArgv', () => {
     const topHelp = io();
     expect(dispatchArgv(['--help'], topHelp)).toBe(EXIT.OK);
     expect(topHelp.stdout.join('\n')).toContain('Commands:');
+  });
+
+  it('documents help for every command listed in the main help', () => {
+    const commandsLine = mainHelpLines().find((line) => line.startsWith('Commands:'));
+    expect(commandsLine).toBeDefined();
+    const commands = (commandsLine ?? '').replace('Commands: ', '').split(' · ');
+    expect(commands.length).toBeGreaterThan(40);
+    for (const command of commands) {
+      const out = io();
+      expect(dispatchArgv(['help', command], out), command).toBe(EXIT.OK);
+      expect(out.stdout.join('\n')).toContain('Usage: br-validators');
+    }
   });
 
   it('prints the version from package.json', () => {
