@@ -29,6 +29,7 @@ Machine-readable schemas live next to this document:
 - `docs/schema/validation-result.schema.json` — validation success/error envelope
 - `docs/schema/lookup-result.schema.json` — lookup success/error envelope
 - `docs/schema/cep-online-record.schema.json` — normalized online CEP record
+- `docs/schema/README.md` — schema index and combined SHA-256
 
 ## Versioned contract checks
 

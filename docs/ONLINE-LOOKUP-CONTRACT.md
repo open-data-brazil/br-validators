@@ -52,7 +52,7 @@ Shared contract for optional online CEP lookup in the TypeScript package
 - TypeScript library: `@br-validators/core/cep-online` (`lookupCepOnline`, `clearCepOnlineCache`).
 - TypeScript playground: CEP document workspace **Look up address online** (loading, cached, error states).
 - Rust library: `br_validators::cep_online::CepOnlineClient` (feature `cep-online`).
-- Rust CLI: `br-validators cep online <cep> [--json] [--endpoint <template with {cep}>]`.
+- Rust CLI: `br-validators cep online <cep> [--json] [--endpoint <template with {cep}>] [--timeout-ms N] [--retries N]`.
 
 ## Error codes
 

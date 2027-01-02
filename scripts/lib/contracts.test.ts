@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const read = (relative: string): string => readFileSync(path.join(root, relative), 'utf8');
 
 const BATTERY_SHA256 = '038f3e8f91a0474ff144cc399c0389dbb72084cbd16acd6775ca9ad8054bfbf6';
+const SCHEMA_SHA256 = 'cd632ff2a09c0e74e0a767718c270235ca44c72cf1c96f3f89180169178fd75c';
 const REQUIRED_DOCS = [
   'docs/CI-CONTRACT.md',
   'docs/JSON-CONTRACT.md',
@@ -20,6 +22,7 @@ const REQUIRED_DOCS = [
   'docs/schema/validation-result.schema.json',
   'docs/schema/lookup-result.schema.json',
   'docs/schema/cep-online-record.schema.json',
+  'docs/schema/README.md',
   'tools/battery/cases.json',
 ];
 
@@ -50,6 +53,15 @@ describe('shared contracts and docs', () => {
     for (const code of [...validationCodes, ...lookupCodes]) {
       expect(documented.has(code)).toBe(true);
     }
+    const combined = createHash('sha256');
+    for (const schema of [
+      'docs/schema/validation-result.schema.json',
+      'docs/schema/lookup-result.schema.json',
+      'docs/schema/cep-online-record.schema.json',
+    ]) {
+      combined.update(read(schema).replaceAll('\r\n', '\n'));
+    }
+    expect(combined.digest('hex')).toBe(SCHEMA_SHA256);
     expect(cep.required).toEqual([
       'cep',
       'street',
@@ -76,6 +88,7 @@ describe('shared contracts and docs', () => {
       'docs/schema/lookup-result.schema.json',
       'docs/schema/cep-online-record.schema.json',
       BATTERY_SHA256,
+      'docs/schema/README.md',
     ]) {
       expect(jsonContract).toContain(schema);
     }

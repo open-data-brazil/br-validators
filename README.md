@@ -394,6 +394,7 @@ Regenerate gap lists after ISS/IBGE updates: `pnpm generate:coverage-gaps`
 | [docs/OFFICIAL-SOURCES.md](docs/OFFICIAL-SOURCES.md) | RFB, Bacen, CONTRAN, SEFAZ sources |
 | [docs/ERROR-CODES.md](docs/ERROR-CODES.md) | Stable error code catalog shared with the Rust port |
 | [docs/JSON-CONTRACT.md](docs/JSON-CONTRACT.md) | Shared JSON wire contract and compatibility checks |
+| [apps/docs/guide/online-cep.md](apps/docs/guide/online-cep.md) | Interactive guide for the opt-in online CEP adapter |
 | [docs/ONLINE-LOOKUP-CONTRACT.md](docs/ONLINE-LOOKUP-CONTRACT.md) | Online CEP adapter contract (TS + Rust) |
 | [apps/docs/](apps/docs/) | VitePress site — [docs.br-validators.dev](https://docs.br-validators.dev/) (API synced from `LIBRARY-API.md`) |
 | [docs/community/RG-GOOD-FIRST-ISSUES.md](docs/community/RG-GOOD-FIRST-ISSUES.md) | RG 27/27 UFs shipped — DV algorithm upgrades (`good first issue`) |

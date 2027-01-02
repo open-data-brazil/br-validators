@@ -25,3 +25,5 @@ The root [README](https://github.com/AlexandreZanata/br-validators#readme) stays
 - [Install](/guide/install) — npm packages and subpath imports
 - [Framework adapters](/guide/adapters) — Zod, RHF, Express, Vue
 - [Library API](/api/library-api) — full function reference (synced from monorepo)
+
+- [Online CEP lookup](/guide/online-cep) — opt-in ViaCEP-compatible adapter and playground usage.
