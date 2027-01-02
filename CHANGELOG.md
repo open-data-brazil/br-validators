@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Playground CEP lookup now ignores stale in-flight responses when the CEP changes, resets loading, and E2E covers delayed-route loading/`aria-busy` plus stale-result cancellation.
+- CLI browser-safe dispatcher tests now verify `--version` and subcommand `--help` via `runCaptured`, and `help` completeness covers every command in the main help list.
+- Shared JSON Schema hash (`docs/schema/README.md`), combined SHA-256 lock, and `.gitattributes` LF rules for schemas.
+
 ## [1.10.1-data.92] - 2027-01-01
 
 ### Added
