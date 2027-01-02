@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { validateCep } from '@br-validators/core';
 import { lookupCepOnline, type CepOnlineResult } from '@br-validators/core/cep-online';
 import { Button } from '@/components/atoms/Button';
@@ -16,9 +16,12 @@ export function CepOnlineLookup({ cep }: Props) {
   const copy = messages.cepOnline;
   const [result, setResult] = useState<CepOnlineResult | null>(null);
   const [loading, setLoading] = useState(false);
+  const requestIdRef = useRef(0);
 
   useEffect(() => {
+    requestIdRef.current += 1;
     setResult(null);
+    setLoading(false);
   }, [cep]);
   const validation = validateCep(cep.trim());
   const canLookup = validation.ok;
@@ -27,9 +30,14 @@ export function CepOnlineLookup({ cep }: Props) {
     if (!validation.ok) {
       return;
     }
+    const requestId = requestIdRef.current + 1;
+    requestIdRef.current = requestId;
     setLoading(true);
     setResult(null);
     const next = await lookupCepOnline(validation.value);
+    if (requestId !== requestIdRef.current) {
+      return;
+    }
     setResult(next);
     setLoading(false);
   };

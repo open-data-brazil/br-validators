@@ -112,3 +112,27 @@ test('CEP workspace online lookup reuses cache on repeat and shows errors', asyn
   await page.getByRole('button', { name: 'Look up address online' }).click();
   await expect(page.getByText('CEP lookup failed: NOT_FOUND')).toBeVisible();
 });
+
+test('CEP workspace ignores stale in-flight lookup and exposes loading state', async ({ page }) => {
+  await page.route('https://viacep.com.br/ws/01001000/json/', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 400));
+    await route.fulfill({
+      status: 200,
+      headers: { 'content-type': 'application/json', 'access-control-allow-origin': '*' },
+      body: JSON.stringify({
+        cep: '01001-000',
+        logradouro: 'Praça da Sé',
+        localidade: 'São Paulo',
+        uf: 'SP',
+      }),
+    });
+  });
+  await page.goto('/cep?input=01001-000&uf=SP&tab=validate');
+  await page.getByRole('button', { name: 'Look up address online' }).click();
+  await expect(page.getByRole('button', { name: 'Looking up…' })).toBeDisabled();
+  await expect(page.locator('section[aria-busy="true"]')).toBeVisible();
+  await page.getByLabel('Input').fill('20040-020');
+  await expect(page.getByRole('button', { name: 'Look up address online' })).toBeEnabled();
+  await page.waitForTimeout(500);
+  await expect(page.getByText('Praça da Sé')).toBeHidden();
+});
